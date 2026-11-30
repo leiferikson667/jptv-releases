@@ -1,0 +1,43 @@
+JPTV Live Sports scan · Mon 30 Nov 2026, 18:47
+
+Games found per category
+  0  UK| DAZN PPV VIP   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| SERIE A TEAM PPV   [PPV / event category read]
+  2  Sport
+
+Leagues: ucl, uel, uecl, epl, spfl, scocup, laliga, seriea, bundes, ligue1, champ, eflcup, scolcup, facup, spfl2, unl, l1, l2, erediv, primeira, mls · today's fixtures: 5 (on now 1, still to come 4, finished 0)
+Channels looked at: 1545 (radio stations left out: 63)
+
+Learnt groups read for seriea, laliga, primeira (plus the broadcasters' and clubs' channels, always) (3)
+  UK| SERIE A TEAM PPV
+  UK| DAZN PPV VIP
+  UK| LA LIGA TEAM PPV
+Step 1: 310 sports channels, their guide read once: 145 listings around today's kick-offs
+Step 1, sports channels: 2 of 5 games found so far
+Provider groups: 38 could be read; 3 read (what's been learnt), 35 left out
+Step 2, competition groups: 2 of 5 games found so far
+Step 3, club channels: 2 of 5 games found so far
+
+Provider groups read (3)
+  UK| LA LIGA TEAM PPV  ·  0 channels
+  UK| SERIE A TEAM PPV  ·  0 channels
+  UK| DAZN PPV VIP  ·  0 channels
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 3 game(s) not found by then
+Step 4b: 1 game(s) still missing (seriea): 35 more group(s) read, 0 channel(s) found
+
+Today's games and where they were found
+  17:30  Lecce v Atalanta  (seriea)
+      not found on any of your channels
+  19:45  Cagliari v AC Milan  (seriea)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live Serie A: Cagliari v AC Milan
+  20:00  Espanyol v Getafe  (laliga)
+      1 broadcaster guide: Premier Sport 1 VIP HD  — Live LALIGA: Espanyol v Getafe
+  20:15  Benfica v FC Famalicao  (primeira)
+      not found on any of your channels
+  20:15  Casa Pia v Braga  (primeira)
+      not found on any of your channels
+
+Shown: 2 games on your channels (finished 0), 0 goals shows

@@ -3,7 +3,7 @@
   "channels": [
     {
       "number": 101,
-      "name": "BBC One ◉",
+      "name": "BBC One",
       "category": "Entertainment",
       "sky": "3000",
       "channels": ["UK: BBC ONE SCOT HD ◉", "UK: BBC ONE SCOTLAND ᴿᴬᵂ"],
@@ -12,7 +12,7 @@
     },
     {
       "number": 102,
-      "name": "BBC Two ◉",
+      "name": "BBC Two",
       "category": "Entertainment",
       "sky": null,
       "channels": ["UK: BBC 2 4K ◉"],
@@ -21,7 +21,7 @@
     },
     {
       "number": 103,
-      "name": "ITV 1 ◉",
+      "name": "ITV 1",
       "category": "Entertainment",
       "sky": "6504",
       "channels": ["UK: ITV 1 4K ◉"],
@@ -30,7 +30,7 @@
     },
     {
       "number": 104,
-      "name": "Channel 4 ◉",
+      "name": "Channel 4",
       "category": "Entertainment",
       "sky": "4075",
       "channels": ["UK: CHANNEL 4 4K ◉"],
@@ -39,7 +39,7 @@
     },
     {
       "number": 105,
-      "name": "Channel 5 ◉",
+      "name": "Channel 5",
       "category": "Entertainment",
       "sky": "4058",
       "channels": ["UK: CHANNEL 5 4K ◉"],
@@ -66,7 +66,7 @@
     },
     {
       "number": 108,
-      "name": "Sky Atlantic ◉",
+      "name": "Sky Atlantic",
       "category": "Entertainment",
       "sky": "4053",
       "channels": ["UK: SKY ATLANTIC 4K ◉"],
@@ -75,7 +75,7 @@
     },
     {
       "number": 109,
-      "name": "U&Alibi ◉",
+      "name": "U&Alibi",
       "category": "Entertainment",
       "sky": "3825",
       "channels": ["UK: ALIBI 4K ◉"],
@@ -84,7 +84,7 @@
     },
     {
       "number": 110,
-      "name": "U&Gold ◉",
+      "name": "U&Gold",
       "category": "Entertainment",
       "sky": "6513",
       "channels": ["UK: GOLD 4K ◉"],
@@ -93,7 +93,7 @@
     },
     {
       "number": 111,
-      "name": "U&Dave ◉",
+      "name": "U&Dave",
       "category": "Entertainment",
       "sky": "3809",
       "channels": ["UK: DAVE 4K ◉"],
@@ -102,7 +102,7 @@
     },
     {
       "number": 112,
-      "name": "Comedy Central ◉",
+      "name": "Comedy Central",
       "category": "Entertainment",
       "sky": "4056",
       "channels": ["UK: COMEDY CENTRAL 4K ◉"],
@@ -120,7 +120,7 @@
     },
     {
       "number": 114,
-      "name": "Sky Documentaries ◉",
+      "name": "Sky Documentaries",
       "category": "Documentaries",
       "sky": "1136",
       "channels": ["UK: SKY DOCUMENTARIES 4K ◉"],
@@ -138,7 +138,7 @@
     },
     {
       "number": 116,
-      "name": "BBC Four ◉",
+      "name": "BBC Four",
       "category": "Entertainment",
       "sky": "2086",
       "channels": ["UK: BBC 4 \/ CBEEBIES 4K ◉", "UK: BBC FOUR ᴿᴬᵂ", "UK: BBC 4 ◉"],
@@ -156,7 +156,7 @@
     },
     {
       "number": 119,
-      "name": "ITV 3 ◉",
+      "name": "ITV 3",
       "category": "Entertainment",
       "sky": "6533",
       "channels": ["UK: ITV 3 4K ◉"],
@@ -165,7 +165,7 @@
     },
     {
       "number": 120,
-      "name": "ITV 4 ◉",
+      "name": "ITV 4",
       "category": "Entertainment",
       "sky": "6534",
       "channels": ["UK: ITV 4 4K ◉"],
@@ -174,7 +174,7 @@
     },
     {
       "number": 121,
-      "name": "Sky Crime ◉",
+      "name": "Sky Crime",
       "category": "Entertainment",
       "sky": "1212",
       "channels": ["UK: SKY CRIME 4K ◉"],
@@ -183,7 +183,7 @@
     },
     {
       "number": 122,
-      "name": "Sky Arts ◉",
+      "name": "Sky Arts",
       "category": "Entertainment",
       "sky": "4063",
       "channels": ["UK: SKY ARTS 4K ◉", "NOW: SKY ARTS 1 ᴿᴬᵂ"],
@@ -201,7 +201,7 @@
     },
     {
       "number": 124,
-      "name": "Sky Nature ◉",
+      "name": "Sky Nature",
       "category": "Documentaries",
       "sky": "1165",
       "channels": ["UK: SKY NATURE 4K ◉"],
@@ -210,7 +210,7 @@
     },
     {
       "number": 125,
-      "name": "Discovery ◉",
+      "name": "Discovery",
       "category": "Documentaries",
       "sky": "4003",
       "channels": ["UK: DISCOVERY 4K ◉"],
@@ -237,7 +237,7 @@
     },
     {
       "number": 128,
-      "name": "5 STAR ◉",
+      "name": "5 STAR",
       "category": "Entertainment",
       "sky": "3023",
       "channels": ["UK: 5 STAR ◉"],
@@ -246,7 +246,7 @@
     },
     {
       "number": 129,
-      "name": "National Geographic ◉",
+      "name": "National Geographic",
       "category": "Documentaries",
       "sky": "4031",
       "channels": ["UK:: NATIONAL GEOGRAPHIC 4K ◉", "UK: NATIONAL GEO HEVC 4K"],
@@ -255,7 +255,7 @@
     },
     {
       "number": 130,
-      "name": "Challenge ◉",
+      "name": "Challenge",
       "category": "Entertainment",
       "sky": "2202",
       "channels": ["UK: CHALLENGE ◉"],
@@ -273,7 +273,7 @@
     },
     {
       "number": 132,
-      "name": "U&W ◉",
+      "name": "U&W",
       "category": "Entertainment",
       "sky": "2617",
       "channels": ["UK: W! - WATCH 4K ◉"],
@@ -291,7 +291,7 @@
     },
     {
       "number": 134,
-      "name": "S4C ◉",
+      "name": "S4C",
       "category": "Entertainment",
       "sky": "2296",
       "channels": [],
@@ -300,7 +300,7 @@
     },
     {
       "number": 135,
-      "name": "E4 ◉",
+      "name": "E4",
       "category": "Entertainment",
       "sky": "4076",
       "channels": ["UK: E4 4K ◉"],
@@ -312,7 +312,7 @@
     },
     {
       "number": 136,
-      "name": "More 4 ◉",
+      "name": "More 4",
       "category": "Entertainment",
       "sky": "4043",
       "channels": ["UK: MORE 4 4K ◉", "UK: MORE4 ◉"],
@@ -321,7 +321,7 @@
     },
     {
       "number": 137,
-      "name": "4SEVEN ◉",
+      "name": "4SEVEN",
       "category": "Entertainment",
       "sky": "3150",
       "channels": ["UK: 4SEVEN ◉"],
@@ -330,7 +330,7 @@
     },
     {
       "number": 138,
-      "name": "E4 Extra ◉",
+      "name": "E4 Extra",
       "category": "Entertainment",
       "sky": "1758",
       "channels": ["UK: E4 EXTRA ◉"],
@@ -339,7 +339,7 @@
     },
     {
       "number": 139,
-      "name": "Crime & Investigation ◉",
+      "name": "Crime & Investigation",
       "category": "Documentaries",
       "sky": "4088",
       "channels": ["UK: CRIME INVESTIGATION 4K ◉"],
@@ -348,7 +348,7 @@
     },
     {
       "number": 140,
-      "name": "Quest ◉",
+      "name": "Quest",
       "category": "Documentaries",
       "sky": "1128",
       "channels": ["UK: QUEST 4K ◉"],
@@ -357,7 +357,7 @@
     },
     {
       "number": 141,
-      "name": "5 USA ◉",
+      "name": "5 USA",
       "category": "Entertainment",
       "sky": "3022",
       "channels": ["UK: 5 USA ◉"],
@@ -366,7 +366,7 @@
     },
     {
       "number": 142,
-      "name": "Really ◉",
+      "name": "Really",
       "category": "Entertainment",
       "sky": "2325",
       "channels": ["UK: REALLY ◉"],
@@ -375,7 +375,7 @@
     },
     {
       "number": 143,
-      "name": "Drama ◉",
+      "name": "Drama",
       "category": "Entertainment",
       "sky": "2612",
       "channels": ["UK: DRAMA ◉"],
@@ -384,7 +384,7 @@
     },
     {
       "number": 144,
-      "name": "Food Network ◉",
+      "name": "Food Network",
       "category": "Entertainment",
       "sky": "3590",
       "channels": ["UK: FOOD NETWORK ◉"],
@@ -420,7 +420,7 @@
     },
     {
       "number": 148,
-      "name": "Legend ◉",
+      "name": "Legend",
       "category": "Entertainment",
       "sky": "4610",
       "channels": ["UK: LEGEND ◉"],
@@ -438,7 +438,7 @@
     },
     {
       "number": 150,
-      "name": "5 Action ◉",
+      "name": "5 Action",
       "category": "Entertainment",
       "sky": "1036",
       "channels": ["UK: 5 ACTION HD ◉"],
@@ -456,7 +456,7 @@
     },
     {
       "number": 153,
-      "name": "5 Select ◉",
+      "name": "5 Select",
       "category": "Entertainment",
       "sky": "3028",
       "channels": ["UK: 5 SELECT ◉"],
@@ -465,7 +465,7 @@
     },
     {
       "number": 154,
-      "name": "Investigation Discovery ◉",
+      "name": "Investigation Discovery",
       "category": "Documentaries",
       "sky": "2413",
       "channels": ["UK: INVESTIGATION DISCOVERY ◉"],
@@ -474,7 +474,7 @@
     },
     {
       "number": 155,
-      "name": "Yesterday ◉",
+      "name": "Yesterday",
       "category": "Documentaries",
       "sky": "2305",
       "channels": ["UK: YESTERDAY ◉"],
@@ -483,7 +483,7 @@
     },
     {
       "number": 156,
-      "name": "Blaze ◉",
+      "name": "Blaze",
       "category": "Documentaries",
       "sky": "1065",
       "channels": ["UK: BLAZE 4K ◉"],
@@ -492,7 +492,7 @@
     },
     {
       "number": 157,
-      "name": "Great! TV ◉",
+      "name": "Great! TV ",
       "category": "Entertainment",
       "sky": "4266",
       "channels": ["UK: GREAT TV ◉"],
@@ -501,7 +501,7 @@
     },
     {
       "number": 158,
-      "name": "Discovery Turbo ◉",
+      "name": "Discovery Turbo",
       "category": "Documentaries",
       "sky": "2409",
       "channels": ["UK: DISCOVERY TURBO ◉"],
@@ -510,7 +510,7 @@
     },
     {
       "number": 159,
-      "name": "DMAX ◉",
+      "name": "DMAX",
       "category": "Documentaries",
       "sky": "3618",
       "channels": ["UK: DMAX ◉"],
@@ -519,7 +519,7 @@
     },
     {
       "number": 161,
-      "name": "Discovery History ◉",
+      "name": "Discovery History",
       "category": "Documentaries",
       "sky": "2407",
       "channels": ["UK: DISCOVERY HISTORY ◉"],
@@ -528,7 +528,7 @@
     },
     {
       "number": 162,
-      "name": "Animal Planet ◉",
+      "name": "Animal Planet",
       "category": "Documentaries",
       "sky": "2402",
       "channels": ["UK: ANIMAL PLANET 4K ◉"],
@@ -546,7 +546,7 @@
     },
     {
       "number": 165,
-      "name": "National Geographic Wild ◉",
+      "name": "National Geographic Wild",
       "category": "Documentaries",
       "sky": "4025",
       "channels": ["UK: : NATIONAL GEOGRAPHIC WILD 4K ◉", "UK: NAT GEO WILD HEVC 4K"],
@@ -555,7 +555,7 @@
     },
     {
       "number": 166,
-      "name": "Eden ◉",
+      "name": "Eden",
       "category": "Documentaries",
       "sky": "2302",
       "channels": ["UK: EDEN 4K ◉"],
@@ -564,7 +564,7 @@
     },
     {
       "number": 167,
-      "name": "Discovery Science ◉",
+      "name": "Discovery Science",
       "category": "Documentaries",
       "sky": "2406",
       "channels": ["UK: DISCOVERY SCIENCE ◉"],
@@ -582,7 +582,7 @@
     },
     {
       "number": 170,
-      "name": "Together ◉",
+      "name": "Together",
       "category": "Documentaries",
       "sky": "1872",
       "channels": ["UK: TOGETHER ◉"],
@@ -591,7 +591,7 @@
     },
     {
       "number": 173,
-      "name": "PBS America ◉",
+      "name": "PBS America",
       "category": "Documentaries",
       "sky": "5500",
       "channels": ["UK: PBS AMERICA ◉"],
@@ -627,7 +627,7 @@
     },
     {
       "number": 203,
-      "name": "ITV 1 +1 ◉",
+      "name": "ITV 1 +1",
       "category": "Entertainment",
       "sky": "6155",
       "channels": ["UK: ITV 1 +1 ◉"],
@@ -636,7 +636,7 @@
     },
     {
       "number": 204,
-      "name": "Channel 4 +1 ◉",
+      "name": "Channel 4 +1",
       "category": "Entertainment",
       "sky": "1670",
       "channels": ["UK: CHANNEL 4 +1 ◉"],
@@ -645,7 +645,7 @@
     },
     {
       "number": 205,
-      "name": "Channel 5 +1 ◉",
+      "name": "Channel 5 +1",
       "category": "Entertainment",
       "sky": "1839",
       "channels": ["UK: CHANNEL 5 +1 ◉"],
@@ -654,7 +654,7 @@
     },
     {
       "number": 209,
-      "name": "Alibi +1 ◉",
+      "name": "Alibi +1",
       "category": "Entertainment",
       "sky": "2630",
       "channels": ["UK: ALIBI +1 ◉"],
@@ -663,7 +663,7 @@
     },
     {
       "number": 210,
-      "name": "GOLD +1 ◉",
+      "name": "GOLD +1",
       "category": "Entertainment",
       "sky": "2703",
       "channels": ["UK: GOLD +1 ◉"],
@@ -690,7 +690,7 @@
     },
     {
       "number": 218,
-      "name": "ITV 2+1 ◉",
+      "name": "ITV 2+1",
       "category": "Entertainment",
       "sky": "6241",
       "channels": ["UK: ITV 2+1 ◉"],
@@ -699,7 +699,7 @@
     },
     {
       "number": 219,
-      "name": "ITV 3+1 ◉",
+      "name": "ITV 3+1",
       "category": "Entertainment",
       "sky": "6261",
       "channels": ["UK: ITV 3+1 ◉"],
@@ -708,7 +708,7 @@
     },
     {
       "number": 220,
-      "name": "ITV 4+1 ◉",
+      "name": "ITV 4+1",
       "category": "Entertainment",
       "sky": "6274",
       "channels": ["UK: ITV 4+1 ◉"],
@@ -717,7 +717,7 @@
     },
     {
       "number": 225,
-      "name": "Discovery +1 ◉",
+      "name": "Discovery +1",
       "category": "Documentaries",
       "sky": "2404",
       "channels": ["UK: DISCOVERY +1 ◉"],
@@ -726,7 +726,7 @@
     },
     {
       "number": 228,
-      "name": "5Star +1 ◉",
+      "name": "5Star +1",
       "category": "Entertainment",
       "sky": "3024",
       "channels": ["UK: 5 STAR+1 ◉"],
@@ -753,7 +753,7 @@
     },
     {
       "number": 235,
-      "name": "E4 +1 ◉",
+      "name": "E4 +1",
       "category": "Entertainment",
       "sky": "3300",
       "channels": ["UK: E4 +1 ◉"],
@@ -771,7 +771,7 @@
     },
     {
       "number": 239,
-      "name": "Crime & Investigation +1 ◉",
+      "name": "Crime & Investigation +1",
       "category": "Documentaries",
       "sky": "3620",
       "channels": ["UK: CRIME INVESTIGATION +1 ◉"],
@@ -780,7 +780,7 @@
     },
     {
       "number": 240,
-      "name": "Quest +1 ◉",
+      "name": "Quest +1",
       "category": "Documentaries",
       "sky": "3621",
       "channels": ["UK: QUEST +1 ◉"],
@@ -789,7 +789,7 @@
     },
     {
       "number": 241,
-      "name": "5 USA +1 ◉",
+      "name": "5 USA +1",
       "category": "Entertainment",
       "sky": "3027",
       "channels": ["UK: 5 USA +1 ◉"],
@@ -807,7 +807,7 @@
     },
     {
       "number": 243,
-      "name": "Drama +1 ◉",
+      "name": "Drama +1",
       "category": "Entertainment",
       "sky": "1081",
       "channels": ["UK: DRAMA + 1 ◉"],
@@ -816,7 +816,7 @@
     },
     {
       "number": 244,
-      "name": "Food Network +1 ◉",
+      "name": "Food Network +1",
       "category": "Entertainment",
       "sky": "3592",
       "channels": ["UK: FOOD NETWORK +1 ◉"],
@@ -834,7 +834,7 @@
     },
     {
       "number": 249,
-      "name": "Quest Red +1 ◉",
+      "name": "Quest Red +1",
       "category": "Documentaries",
       "sky": "4547",
       "channels": ["UK: Quest Red +1 ◉"],
@@ -843,7 +843,7 @@
     },
     {
       "number": 254,
-      "name": "ID +1 ◉",
+      "name": "ID +1",
       "category": "Entertainment",
       "sky": "5452",
       "channels": ["UK: ID +1 ◉"],
@@ -861,7 +861,7 @@
     },
     {
       "number": 257,
-      "name": "Great! TV +1 ◉",
+      "name": "Great! TV +1",
       "category": "Entertainment",
       "sky": "5338",
       "channels": ["UK: GREAT TV CHANNEL +1 ◉"],
@@ -870,7 +870,7 @@
     },
     {
       "number": 258,
-      "name": "Discovery Turbo +1 ◉",
+      "name": "Discovery Turbo +1",
       "category": "Documentaries",
       "sky": "5245",
       "channels": ["UK: DISCOVERY TURBO +1 ◉"],
@@ -879,7 +879,7 @@
     },
     {
       "number": 259,
-      "name": "DMAX +1 ◉",
+      "name": "DMAX +1",
       "category": "Documentaries",
       "sky": "1865",
       "channels": ["UK: DMAX +1 ◉"],
@@ -897,7 +897,7 @@
     },
     {
       "number": 262,
-      "name": "Animal Planet +1 ◉",
+      "name": "Animal Planet +1",
       "category": "Entertainment",
       "sky": "1352",
       "channels": ["UK: ANIMAL PLNT +1 ◉"],
@@ -906,7 +906,7 @@
     },
     {
       "number": 266,
-      "name": "U&Eden +1 ◉",
+      "name": "U&Eden +1",
       "category": "Documentaries",
       "sky": "2307",
       "channels": ["UK: EDEN +1 ◉"],
@@ -1014,7 +1014,7 @@
     },
     {
       "number": 313,
-      "name": "Film 4 ◉",
+      "name": "Film 4",
       "category": "Movies",
       "sky": "4044",
       "channels": ["UK: FILM 4 4K ◉"],
@@ -1059,7 +1059,7 @@
     },
     {
       "number": 318,
-      "name": "Great Movies Action ◉",
+      "name": "Great Movies Action",
       "category": "Movies",
       "sky": "3708",
       "channels": ["UK: GREAT MOVIES ACTION ◉"],
@@ -1068,7 +1068,7 @@
     },
     {
       "number": 319,
-      "name": "Great! Action +1 ◉",
+      "name": "Great! Action +1",
       "category": "Movies",
       "sky": "3721",
       "channels": ["UK: GREAT MOVIES ACTION +1 ◉"],
@@ -1113,7 +1113,7 @@
     },
     {
       "number": 324,
-      "name": "Talking Pictures ◉",
+      "name": "Talking Pictures",
       "category": "Movies",
       "sky": "5252",
       "channels": ["UK: TALKING PICTURES ◉"],
@@ -1122,7 +1122,7 @@
     },
     {
       "number": 325,
-      "name": "U&W +1 ◉",
+      "name": "U&W +1",
       "category": "Entertainment",
       "sky": null,
       "channels": ["UK: WATCH +1 ◉"],
@@ -1374,7 +1374,7 @@
     },
     {
       "number": 423,
-      "name": "LFC TV ◉",
+      "name": "LFC TV",
       "category": "Sport",
       "sky": "3845",
       "channels": ["UK: LFC TV ᴴᴰ ◉"],
@@ -1446,7 +1446,7 @@
     },
     {
       "number": 504,
-      "name": "BBC Parliament ◉",
+      "name": "BBC Parliament",
       "category": "News",
       "sky": "3020",
       "channels": ["UK: BBC PARLAMENT ◉", "UK: BBC PARLIAMENT ᴿᴬᵂ"],
@@ -1455,7 +1455,7 @@
     },
     {
       "number": 505,
-      "name": "CNBC ◉",
+      "name": "CNBC",
       "category": "News",
       "sky": "1088",
       "channels": ["UK: CNBC ◉"],
@@ -1482,7 +1482,7 @@
     },
     {
       "number": 508,
-      "name": "Euronews ◉",
+      "name": "Euronews",
       "category": "News",
       "sky": "4604",
       "channels": ["UK: EURONEWS ◉"],
@@ -1500,7 +1500,7 @@
     },
     {
       "number": 510,
-      "name": "France 24 ◉",
+      "name": "France 24",
       "category": "News",
       "sky": "1121",
       "channels": ["UK: FRANCE 24 ◉"],
@@ -1509,7 +1509,7 @@
     },
     {
       "number": 511,
-      "name": "Al Jazeera ◉",
+      "name": "Al Jazeera",
       "category": "News",
       "sky": "1023",
       "channels": ["UK: AL JAZEERA EN HD ◉"],
@@ -1518,7 +1518,7 @@
     },
     {
       "number": 512,
-      "name": "GB News ◉",
+      "name": "GB News",
       "category": "News",
       "sky": "1196",
       "channels": ["UK: GB NEWS 4K ◉"],
@@ -1527,7 +1527,7 @@
     },
     {
       "number": 513,
-      "name": "TRT World ◉",
+      "name": "TRT World",
       "category": "News",
       "sky": "5071",
       "channels": ["UK: TRT WORLD ◉"],
@@ -1545,7 +1545,7 @@
     },
     {
       "number": 516,
-      "name": "Arise News ◉",
+      "name": "Arise News",
       "category": "News",
       "sky": "5040",
       "channels": ["UK: ARISE NEWS ◉"],
@@ -1563,7 +1563,7 @@
     },
     {
       "number": 520,
-      "name": "TVC News ◉",
+      "name": "TVC News",
       "category": "News",
       "sky": "5882",
       "channels": ["UK: TVC NEWS ◉"],
@@ -1590,7 +1590,7 @@
     },
     {
       "number": 580,
-      "name": "God Channel ◉",
+      "name": "God Channel",
       "category": "Entertainment",
       "sky": "3105",
       "channels": ["UK: GOD CHANNEL ◉"],
@@ -1617,7 +1617,7 @@
     },
     {
       "number": 583,
-      "name": "Daystar ◉",
+      "name": "Daystar",
       "category": "Entertainment",
       "sky": "5541",
       "channels": ["UK: DAYSTAR HD ◉"],
@@ -1626,7 +1626,7 @@
     },
     {
       "number": 585,
-      "name": "Love World ◉",
+      "name": "Love World",
       "category": "Entertainment",
       "sky": "1228",
       "channels": ["UK: LOVE WORLD 4K ◉"],
@@ -1716,7 +1716,7 @@
     },
     {
       "number": 607,
-      "name": "CBBC ◉",
+      "name": "CBBC",
       "category": "Kids",
       "sky": "2078",
       "channels": ["UK: CBBC 4K ◉"],
@@ -1806,7 +1806,7 @@
     },
     {
       "number": 640,
-      "name": "CNN ◉",
+      "name": "CNN",
       "category": "Kids",
       "sky": "5601",
       "channels": ["UK: CNN 4K ◉"],
@@ -1824,7 +1824,7 @@
     },
     {
       "number": 660,
-      "name": "QVC UK ◉",
+      "name": "QVC UK",
       "category": "Shopping",
       "sky": "1076",
       "channels": ["UK: QVC UK ◉"],
@@ -1842,7 +1842,7 @@
     },
     {
       "number": 662,
-      "name": "TJC ◉",
+      "name": "TJC",
       "category": "Shopping",
       "sky": "1113",
       "channels": [],
@@ -1851,7 +1851,7 @@
     },
     {
       "number": 663,
-      "name": "QVC Beauty ◉",
+      "name": "QVC Beauty",
       "category": "Shopping",
       "sky": "4105",
       "channels": ["UK: QVC BEAUTY ◉"],
@@ -1860,7 +1860,7 @@
     },
     {
       "number": 664,
-      "name": "QVC Style ◉",
+      "name": "QVC Style",
       "category": "Shopping",
       "sky": "1118",
       "channels": ["UK: QVC STYLE ◉"],
@@ -1878,7 +1878,7 @@
     },
     {
       "number": 666,
-      "name": "High Street TV 1 ◉",
+      "name": "High Street TV 1",
       "category": "Shopping",
       "sky": "3580",
       "channels": ["UK: HIGH STREET TV 1 ◉"],
@@ -1887,7 +1887,7 @@
     },
     {
       "number": 667,
-      "name": "High Street TV 2 ◉",
+      "name": "High Street TV 2",
       "category": "Shopping",
       "sky": "5706",
       "channels": ["UK: HIGH STREET TV 2 ◉"],
@@ -1896,7 +1896,7 @@
     },
     {
       "number": 668,
-      "name": "Ideal World ◉",
+      "name": "Ideal World",
       "category": "Shopping",
       "sky": "1101",
       "channels": ["UK: IDEAL WORLD 4K ◉"],
@@ -1905,7 +1905,7 @@
     },
     {
       "number": 669,
-      "name": "Best Direct ◉",
+      "name": "Best Direct",
       "category": "Shopping",
       "sky": "4100",
       "channels": ["UK: BEST DIRECT ◉"],
@@ -1914,7 +1914,7 @@
     },
     {
       "number": 670,
-      "name": "Hobby Maker ◉",
+      "name": "Hobby Maker",
       "category": "Shopping",
       "sky": "1169",
       "channels": ["UK: HOBBY MAKER ◉"],
@@ -1932,7 +1932,7 @@
     },
     {
       "number": 672,
-      "name": "High Street TV 3 ◉",
+      "name": "High Street TV 3",
       "category": "Shopping",
       "sky": "3404",
       "channels": ["UK: HIGH STREET TV 3 ◉"],
@@ -1941,7 +1941,7 @@
     },
     {
       "number": 673,
-      "name": "TV Warehouse ◉",
+      "name": "TV Warehouse",
       "category": "Entertainment",
       "sky": "3632",
       "channels": ["UK: TV WAREHOUSE ◉"],
@@ -2400,7 +2400,7 @@
     },
     {
       "number": 779,
-      "name": "ATN ◉",
+      "name": "ATN l",
       "category": "Entertainment",
       "sky": "6753",
       "channels": [],

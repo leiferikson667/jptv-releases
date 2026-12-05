@@ -421,7 +421,7 @@
     {
       "number": 148,
       "name": "Legend ◉",
-      "category": "Movies",
+      "category": "Entertainment",
       "sky": "4610",
       "channels": ["UK: LEGEND ◉"],
       "epg": "sky:4610",
@@ -439,7 +439,7 @@
     {
       "number": 150,
       "name": "5 Action ◉",
-      "category": "Movies",
+      "category": "Entertainment",
       "sky": "1036",
       "channels": ["UK: 5 ACTION HD ◉"],
       "epg": "sky:1036",
@@ -862,7 +862,7 @@
     {
       "number": 257,
       "name": "Great! TV +1 ◉",
-      "category": "Movies",
+      "category": "Entertainment",
       "sky": "5338",
       "channels": ["UK: GREAT TV CHANNEL +1 ◉"],
       "epg": "sky:5338",

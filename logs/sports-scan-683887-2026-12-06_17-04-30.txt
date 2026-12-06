@@ -1,0 +1,255 @@
+JPTV Live Sports scan · Sun 6 Dec 2026, 17:04
+
+Games found per category
+  3  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| DAZN PPV VIP   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| FA PLAYER PPV   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| LIGUE 1 PPV   [PPV / event category read]
+  0  UK| LIVE FOOTBALL PPV   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| SERIE A TEAM PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  12  Sport
+  4  Serie A Team PPV
+  4  LA Liga Team PPV
+  3  Now TV Sport
+  3  EPL Premier League PPV
+  1  Championship PPV
+  1  BBC Iplayer
+  1  General /
+  1  DAZN PPV
+
+Leagues: ucl, uel, uecl, epl, spfl, scocup, laliga, seriea, bundes, ligue1, champ, eflcup, scolcup, facup, spfl2, unl, l1, l2, erediv, primeira, mls · today's fixtures: 32 (on now 9, still to come 9, finished 14)
+Channels looked at: 1545 (radio stations left out: 63)
+
+Learnt groups read for mls, erediv, seriea, champ, facup, laliga, epl, ligue1, bundes, primeira (plus the broadcasters' and clubs' channels, always) (7)
+  UK| SERIE A TEAM PPV
+  UK| DAZN PPV VIP
+  UK| CHAMPIONSHIP PPV
+  UK| LIVE FOOTBALL PPV
+  UK| LA LIGA TEAM PPV
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ
+  UK| EPL PREMIER LEAGUE PPV
+Step 1: 310 sports channels, their guide read once: 304 listings around today's kick-offs
+Step 1, sports channels: 13 of 32 games found so far
+Provider groups: 38 could be read; 11 read (what's been learnt), 27 left out
+Step 2, competition groups: 16 of 32 games found so far
+Step 3, club channels: 16 of 32 games found so far
+
+Provider groups read (11)
+  UK| VIDIO EPL PPV  ·  36 channels
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  37 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  32 channels
+  UK| PREMIER LEAGUE+ PPV  ·  11 channels
+  UK| CHAMPIONSHIP PPV  ·  25 channels
+  UK| LA LIGA TEAM PPV  ·  23 channels
+  UK| LIGUE 1 PPV  ·  11 channels
+  UK| SERIE A TEAM PPV  ·  21 channels
+  UK| FA PLAYER PPV  ·  11 channels
+  UK| LIVE FOOTBALL PPV  ·  35 channels
+  UK| DAZN PPV VIP  ·  100 channels
+
+Event channels read (their own short guide) (100)
+  UK: VIDIO EVENT 1  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 2  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 3  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 4  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 5  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 6  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 7  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 8  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 9  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 10  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 11  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 12  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 13  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 14  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 15  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 16  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 17  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 18  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 19  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 20  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 21  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 22  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 23  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 24  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 25  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 26  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 27  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 28  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 29  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 30  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 31  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 32  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 33  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 34  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 35  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: EPL 01: 14:00 Everton vs Fulham  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 01: 14:00 Everton vs Fulham  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 01: 14:00 Everton vs Fulham  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02: 14:00 Newcastle United vs Sunderland  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02: 14:00 Newcastle United vs Sunderland  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02: 14:00 Newcastle United vs Sunderland  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03: 16:30 Tottenham Hotspur vs Arsenal  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03: 16:30 Tottenham Hotspur vs Arsenal  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03: 16:30 Tottenham Hotspur vs Arsenal  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL beIN ENGLISH 1 STABLE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL beIN ENGLISH 2 STABLE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL MANCHESTER UTD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL MANCHESTER CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LIVERPOOL  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL TOTTENHAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL ARSENAL  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL FULHAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL WEST HAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL EVERTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL CRYSTAL PALACE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL CHELSEA  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LEICESTER CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SOUTHAMPTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL IPSWICH  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL WOLVERHAMPTON WANDERERS  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL NOTTINGHAM FOREST  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL NEWCASTLE UTD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LUTON TOWN  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BURNLEY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL COVENTRY CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SHEFFIELD UNITED  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BRIGHTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BRENTFORD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL AFC BOURNEMOUTH  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL ASTON VILLA  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SUNDERLAND  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LEEDS  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL HULL CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+Step 4: the whole guide searched for 16 game(s) not found by then
+Step 5: 98 free-to-air broadcaster channels read for 4 international / FA Cup game(s): 4 listing(s) taken
+
+Today's games and where they were found
+  00:30  New England Revolution v Columbus Crew  (mls)
+      not found on any of your channels
+  11:15  Heerenveen v SC Cambuur  (erediv)
+      not found on any of your channels
+  11:30  Genoa v Torino  (seriea)
+      2 competition group: UK: SERIE A - TORINO 4K  [UK| SERIE A TEAM PPV]
+      2 competition group: UK: SERIE A - GENOA 4K  [UK| SERIE A TEAM PPV]
+  12:00  Burnley v Preston North End  (champ)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: Burnley v Preston NE
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live EFL: Burnley v Preston NE
+      2 competition group: UK: CHAMP: BURNLEY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: PRESTON NORTH END  [UK| CHAMPIONSHIP PPV]
+  12:15  Salisbury FC v Blackpool  (facup)
+      1 broadcaster guide: TNT Sports 2 HEVC 4K  — Live FA Cup: Salisbury v Blackpool
+      5 free-to-air guide: BBC Two Northern Ireland RAW  — MOTD Live: Salisbury FC v Blackpool
+      5 free-to-air guide: BBC Two Wales ◉ RAW  — MOTD Live: Salisbury FC v Blackpool
+      5 free-to-air guide: BBC Two 4K  — MOTD Live: Salisbury FC v Blackpool
+      5 free-to-air guide: UK: BBC TWO HD ◉  — MOTD Live: Salisbury FC v Blackpool
+  13:00  Osasuna v Elche  (laliga)
+      1 broadcaster guide: Premier Sport 1 VIP HD  — Live LALIGA: Osasuna v Elche
+      2 competition group: UK: LA LIGA - OSASUNA  [UK| LA LIGA TEAM PPV]
+  13:30  Ajax Amsterdam v FC Utrecht  (erediv)
+      not found on any of your channels
+  13:30  Go Ahead Eagles v FC Twente  (erediv)
+      not found on any of your channels
+  14:00  Everton v Fulham  (epl)
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live PL: Everton v Fulham
+      2 competition group: UK: EPL 01: 14:00 Everton vs Fulham  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]
+      2 competition group: UK: EPL FULHAM  [UK| EPL PREMIER LEAGUE PPV]
+      2 competition group: UK: EPL EVERTON  [UK| EPL PREMIER LEAGUE PPV]
+  14:00  Newcastle United v Sunderland  (epl)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live PL: Newcastle v Sunderland
+      2 competition group: UK: EPL 02: 14:00 Newcastle United vs Sunderland  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]
+      2 competition group: UK: EPL NEWCASTLE UTD  [UK| EPL PREMIER LEAGUE PPV]
+      2 competition group: UK: EPL SUNDERLAND  [UK| EPL PREMIER LEAGUE PPV]
+  14:00  Lazio v Atalanta  (seriea)
+      2 competition group: UK: SERIE A - ATALANTA 4K  [UK| SERIE A TEAM PPV]
+      2 competition group: UK: SERIE A - LAZIO 4K  [UK| SERIE A TEAM PPV]
+  14:00  Troyes v Lyon  (ligue1)
+      not found on any of your channels
+  14:30  Schalke 04 v Borussia Dortmund  (bundes)
+      not found on any of your channels
+  14:30  AFC Fylde v Luton Town  (facup)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live FA Cup: AFC Fylde v Luton
+  15:15  Athletic Club v Real Madrid  (laliga)
+      1 broadcaster guide: Premier Sport 1 VIP HD  — Live LALIGA: Athletic Club v Real Madrid
+      2 competition group: UK: LA LIGA - REAL MADRID  [UK| LA LIGA TEAM PPV]
+      2 competition group: UK: LA LIGA - ATHLETIC BILBAO  [UK| LA LIGA TEAM PPV]
+  15:15  Crewe Alexandra v Plymouth Argyle  (facup)
+      1 broadcaster guide: TNT Sports 2 HEVC 4K  — Live FA Cup: Crewe v Plymouth
+  15:30  Estrela v Gil Vicente  (primeira)
+      not found on any of your channels
+  15:30  Rio Ave v Casa Pia  (primeira)
+      not found on any of your channels
+  16:15  Stade Rennais v Brest  (ligue1)
+      not found on any of your channels
+  16:30  Tottenham Hotspur v Arsenal  (epl)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live PL: Spurs v Arsenal
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live PL: Spurs v Arsenal
+      2 competition group: UK: EPL 03: 16:30 Tottenham Hotspur vs Arsenal  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]
+      2 competition group: UK: EPL TOTTENHAM  [UK| EPL PREMIER LEAGUE PPV]
+      2 competition group: UK: EPL ARSENAL  [UK| EPL PREMIER LEAGUE PPV]
+      4 event: UK: EPL 03: 16:30 Tottenham Hotspur vs Arsenal
+  16:30  SV Elversberg v VfB Stuttgart  (bundes)
+      not found on any of your channels
+  17:00  Juventus v Udinese  (seriea)
+      2 competition group: UK: SERIE A - JUVENTUS 4K  [UK| SERIE A TEAM PPV]
+      2 competition group: UK: SERIE A - UDINESE 4K  [UK| SERIE A TEAM PPV]
+  17:00  Charlotte FC v FC Cincinnati  (mls)
+      not found on any of your channels
+  17:30  Getafe v Valencia  (laliga)
+      1 broadcaster guide: Premier Sport 1 VIP HD  — Live LALIGA: Getafe v Valencia
+      2 competition group: UK: LA LIGA - GETAFE  [UK| LA LIGA TEAM PPV]
+      2 competition group: UK: LA LIGA - VALENCIA  [UK| LA LIGA TEAM PPV]
+  17:30  Plymouth Parkway v Barnet  (facup)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live FA Cup: Plymouth P. v Barnet
+  18:00  Estoril v Vitória de Guimaraes  (primeira)
+      not found on any of your channels
+  19:45  AC Milan v Parma  (seriea)
+      1 broadcaster guide: TNT Sports 2 HEVC 4K  — Live Serie A: AC Milan v Parma
+      2 competition group: UK: SERIE A - AC MILAN 4K  [UK| SERIE A TEAM PPV]
+      4 PPV / event group: UK: Next | Milan vs. Parma | Lega Serie A | 2026-12-06 | 19:45 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 50  [UK| DAZN PPV VIP]
+  19:45  Marseille v Nice  (ligue1)
+      not found on any of your channels
+  20:00  Atlético Madrid v Real Betis  (laliga)
+      1 broadcaster guide: Premier Sport 1 VIP HD  — Live LALIGA: Atletico Madrid v Real Betis
+      2 competition group: UK: LA LIGA - ATLETICO MADRID  [UK| LA LIGA TEAM PPV]
+      2 competition group: UK: LA LIGA - REAL BETIS  [UK| LA LIGA TEAM PPV]
+  20:30  FC Famalicao v Académico de Viseu  (primeira)
+      not found on any of your channels
+  20:30  FC Dallas v St. Louis CITY SC  (mls)
+      not found on any of your channels
+  23:30  Vancouver Whitecaps v San Jose Earthquakes  (mls)
+      not found on any of your channels
+
+Shown: 16 games on your channels (finished 8), 0 goals shows

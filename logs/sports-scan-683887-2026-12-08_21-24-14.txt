@@ -1,0 +1,144 @@
+JPTV Live Sports scan · Tue 8 Dec 2026, 21:24
+
+Games found per category
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| UEFA PPV   [PPV / event category read]
+  9  UEFA PPV
+  8  Championship PPV
+  6  Sport
+  1  Now TV Sport
+
+Leagues: ucl, uel, uecl, epl, spfl, scocup, laliga, seriea, bundes, ligue1, champ, eflcup, scolcup, facup, spfl2, unl, l1, l2, erediv, primeira, mls · today's fixtures: 17 (on now 15, still to come 0, finished 2)
+Channels looked at: 2552 (radio stations left out: 63)
+
+Learnt groups read for ucl, champ (plus the broadcasters' and clubs' channels, always) (2)
+  UK| UEFA PPV
+  UK| CHAMPIONSHIP PPV
+Step 1: 329 sports channels, their guide read once: 39 listings around today's kick-offs
+
+Goals shows (their own entry, never a game's channel) (1)
+  19:30  UCL Goals Show Xtra  (ucl)  ·  TNT Sports 3 HEVC 4K
+Step 1, sports channels: 6 of 17 games found so far
+Provider groups: 38 could be read; 2 read (what's been learnt), 36 left out
+Step 2, competition groups: 17 of 17 games found so far
+Step 3, club channels: 17 of 17 games found so far
+
+Provider groups read (2)
+  UK| UEFA PPV  ·  38 channels
+  UK| CHAMPIONSHIP PPV  ·  25 channels
+
+Event channels read (their own short guide) (61)
+  UK: UEFA | 01 - Viking vs Feyenoord 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 02 - Villareal vs Sabah 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 03 - UCL GOALS SHOW 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 04 - Aek Athens vs Galatasaray 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 05 - Aston VIlla vs PSG 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 06 - Barcelona vs manchester City 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 07 - Bayern Munich vs Slavia Prague 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 08 - Manchester United vs RB Leipzig 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 09 - Napoli vs Club Brugge 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 10 - Roma vs Sporting CP 20:00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 14 - OFI Crete vs Anderlecht 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 18 - Torreense vs Celtic 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 19 - Kairat vs Mjällby 15:30pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 20 - Ajax vs Thun 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 21 - Brann vs AGF 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 25 - Iberia 1999 vs Getafe 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 26 - Lille v KÍ Klaksvík 20.00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 27 - Kauno Žalgiris vs Riga 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 28 - Pafos vs Midtjylland 17:45pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 30 - CSKA Sofia vs Trabzonspor 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 31 - Freiburg vs Twente 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 32 - Gent vs Red Star Belgrade 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 33 - Hajduk Split vs Sint-Truiden 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 34 - Inter Club d'Escaldes vs Copenhagen 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: FBL - 35 - Nordsjælland vs Panathinaikos 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: FBL - 36 - Sporting Braga vs KuPS 20:00pm  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 37 -  [UK| UEFA PPV]  ·  0 programmes
+  UK: CHAMP: BURNLEY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WREXHAM  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WOLVERHAMPTON WANDERERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WEST HAM UNITED  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WEST BROMWICH ALBION  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WATFORD  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SWANSEA CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: STOKE CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SOUTHAMPTON  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SHEFFIELD UNITED  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: QUEENS PARK RANGERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: PRESTON NORTH END  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: PORTSMOUTH  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: NORWICH CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: MILLWALL  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: MIDDLESBROUGH  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: LINCOLN CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: DERBY COUNTY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: CHARLTON ATHLETIC  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: CARDIFF CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BRISTOL CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BOLTON WANDERERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BLACKBURN ROVERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BIRMINGHAM CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+
+Today's games and where they were found
+  17:45  Viking FK v Feyenoord Rotterdam  (ucl)
+      2 competition group: UK: UEFA | 01 - Viking vs Feyenoord 17:45pm  [UK| UEFA PPV]
+  17:45  Villarreal v Sabah FK  (ucl)
+      1 broadcaster guide: TNT Sports 4 HEVC 4K  — Live UCL: Villarreal v Sabah
+      2 competition group: UK: UEFA | 02 - Villareal vs Sabah 17:45pm  [UK| UEFA PPV]
+  19:45  Blackburn Rovers v Norwich City  (champ)
+      2 competition group: UK: CHAMP: NORWICH CITY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BLACKBURN ROVERS  [UK| CHAMPIONSHIP PPV]
+  19:45  Millwall v Sheffield United  (champ)
+      2 competition group: UK: CHAMP: SHEFFIELD UNITED  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: MILLWALL  [UK| CHAMPIONSHIP PPV]
+  19:45  Queens Park Rangers v Wolverhampton Wanderers  (champ)
+      2 competition group: UK: CHAMP: WOLVERHAMPTON WANDERERS  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: QUEENS PARK RANGERS  [UK| CHAMPIONSHIP PPV]
+  19:45  Swansea City v Bolton Wanderers  (champ)
+      2 competition group: UK: CHAMP: SWANSEA CITY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BOLTON WANDERERS  [UK| CHAMPIONSHIP PPV]
+  19:45  West Bromwich Albion v Cardiff City  (champ)
+      1 broadcaster guide: Sky Sports + HEVC 4K  — Live EFL: West Brom v Cardiff City
+      2 competition group: UK: CHAMP: WEST BROMWICH ALBION  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: CARDIFF CITY  [UK| CHAMPIONSHIP PPV]
+  19:45  Wrexham v Charlton Athletic  (champ)
+      2 competition group: UK: CHAMP: WREXHAM  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: CHARLTON ATHLETIC  [UK| CHAMPIONSHIP PPV]
+  20:00  AEK Athens v Galatasaray  (ucl)
+      2 competition group: UK: UEFA | 04 - Aek Athens vs Galatasaray 20:00  [UK| UEFA PPV]
+  20:00  AS Roma v Sporting CP  (ucl)
+      2 competition group: UK: UEFA | 10 - Roma vs Sporting CP 20:00  [UK| UEFA PPV]
+  20:00  Aston Villa v Paris Saint-Germain  (ucl)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live UCL: Aston Villa v PSG
+      2 competition group: UK: UEFA | 05 - Aston VIlla vs PSG 20:00  [UK| UEFA PPV]
+  20:00  Barcelona v Manchester City  (ucl)
+      2 competition group: UK: UEFA | 06 - Barcelona vs manchester City 20:00  [UK| UEFA PPV]
+  20:00  Bayern Munich v Slavia Prague  (ucl)
+      1 broadcaster guide: TNT Sports 4 HEVC 4K  — Live UCL: Bayern v Slavia Prague
+      2 competition group: UK: UEFA | 07 - Bayern Munich vs Slavia Prague 20:00  [UK| UEFA PPV]
+  20:00  Manchester United v RB Leipzig  (ucl)
+      1 broadcaster guide: TNT Sports 2 HEVC 4K  — Live UCL: Man United v RB Leipzig
+      2 competition group: UK: UEFA | 08 - Manchester United vs RB Leipzig 20:00  [UK| UEFA PPV]
+  20:00  Napoli v Club Brugge  (ucl)
+      2 competition group: UK: UEFA | 09 - Napoli vs Club Brugge 20:00  [UK| UEFA PPV]
+  20:00  Birmingham City v Watford  (champ)
+      2 competition group: UK: CHAMP: WATFORD  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BIRMINGHAM CITY  [UK| CHAMPIONSHIP PPV]
+  20:00  West Ham United v Middlesbrough  (champ)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: West Ham v Middlesbrough
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live EFL: West Ham v Middlesbrough
+      2 competition group: UK: CHAMP: WEST HAM UNITED  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: MIDDLESBROUGH  [UK| CHAMPIONSHIP PPV]
+
+Shown: 17 games on your channels (finished 2), 1 goals shows

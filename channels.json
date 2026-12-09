@@ -1,0 +1,3392 @@
+{
+  "updated": "9 Dec 2026, 01:00",
+  "channels": [
+    {
+      "number": 421,
+      "name": "Premier Sports 1 Ireland",
+      "category": "Sport",
+      "sky": "1633",
+      "channels": ["UK: PREMIER SPORTS 1 IRELAND HEVC 4K", "UK: PREMIER SPORTS 1 IRELAND HEVC HD"],
+      "epg": "sky:1633",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-1-uk.png"
+    },
+    {
+      "number": 422,
+      "name": "Premier Sports 2 Ireland",
+      "category": "Sport",
+      "sky": "1635",
+      "channels": ["UK: PREMIER SPORTS 2 IRELAND HEVC 4K", "UK: PREMIER SPORTS 2 IRELAND HEVC HD"],
+      "epg": "sky:1635",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-2-uk.png"
+    },
+    {
+      "number": null,
+      "name": "4seven",
+      "category": "Entertainment",
+      "sky": "3150",
+      "channels": ["UK: 4SEVEN ◉"],
+      "epg": "sky:3150",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-seven-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5",
+      "category": "Entertainment",
+      "sky": "4058",
+      "channels": ["UK: CHANNEL 5 4K ◉", "UK: CHANNEL 5 HEVC 4K", "UK: CHANNEL 5 ◉", "UK: CHANNEL 5 HEVC HD"],
+      "epg": "sky:4058",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5+1",
+      "category": "Entertainment",
+      "sky": "1839",
+      "channels": ["UK: CHANNEL 5 +1 ◉"],
+      "epg": "sky:1839",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5Action",
+      "category": "Movies",
+      "sky": "1036",
+      "channels": ["UK: 5 Action HD ◉", "UK: 5 ACTION HD ◉"],
+      "epg": "sky:1036",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-action-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5Star",
+      "category": "Entertainment",
+      "sky": "3023",
+      "channels": ["UK: 5 STAR ◉"],
+      "epg": "sky:3023",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-star-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5Star +1",
+      "category": "",
+      "sky": "3024",
+      "channels": ["UK: 5 STAR+1 ◉"],
+      "epg": "sky:3024",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-star-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5USA",
+      "category": "Entertainment",
+      "sky": "3022",
+      "channels": ["UK: 5 USA ◉"],
+      "epg": "sky:3022",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-usa-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5USA +1",
+      "category": "Entertainment",
+      "sky": "3027",
+      "channels": ["UK: 5 USA +1 ◉"],
+      "epg": "sky:3027",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-usa-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Al Jazeera",
+      "category": "",
+      "sky": "1023",
+      "channels": ["UK: AL JAZEERA EN HD ◉"],
+      "epg": "sky:1023",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Alibi",
+      "category": "Entertainment",
+      "sky": "3825",
+      "channels": ["UK: ALIBI 4K ◉", "UK: ALIBI HEVC 4K", "UK: ALIBI HEVC HD", "NOW: ALIBI ᴿᴬᵂ", "NOW: ALIBI ᴴᴰ"],
+      "epg": "sky:3825",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Alibi +1",
+      "category": "Entertainment",
+      "sky": "2630",
+      "channels": ["UK: ALIBI +1 ◉"],
+      "epg": "sky:2630",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Animal Planet",
+      "category": "Documentaries",
+      "sky": "2402",
+      "channels": ["UK: ANIMAL PLANET 4K ◉", "UK: ANIMAL PLANET 4K"],
+      "epg": "sky:2402",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Animal Planet +1",
+      "category": "",
+      "sky": "1352",
+      "channels": ["UK: ANIMAL PLNT +1 ◉"],
+      "epg": "sky:1352",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Arise News",
+      "category": "News",
+      "sky": "5040",
+      "channels": ["UK: ARISE NEWS ◉"],
+      "epg": "sky:5040",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/arise-news-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ATN",
+      "category": "",
+      "sky": "6753",
+      "channels": ["UK: ATN ◉"],
+      "epg": "sky:6753",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "BabyTV",
+      "category": "Kids",
+      "sky": "3645",
+      "channels": ["UK: BABY TV 4K", "UK; Baby TV HEVC 4K", "UK: BABY TV ᴿᴬᵂ"],
+      "epg": "sky:3645",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/baby-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC ALBA",
+      "category": "Entertainment",
+      "sky": "3021",
+      "channels": ["UK: BBC ALBA ◉", "UK: BBC ALBA ᴿᴬᵂ"],
+      "epg": "sky:3021",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-alba-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Four",
+      "category": "Kids",
+      "sky": "2086",
+      "channels": ["UK: BBC 4 ◉", "UK: BBC FOUR ᴿᴬᵂ"],
+      "epg": "sky:2086",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC NEWS",
+      "category": "News",
+      "sky": "2085",
+      "channels": ["UK: BBC NEWS HEVC 4K", "UK: BBC NEWS ᴿᴬᵂ", "UK: BBC NEWS HEVC HD", "UK: BBC NEWS HEVC ◉"],
+      "epg": "sky:2085",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One",
+      "category": "Entertainment",
+      "sky": "3000",
+      "channels": ["UK: BBC ONE LONDON 4K ◉", "UK: BBC 1 4K ◉", "UK: BBC 1 HEVC 4K", "UK: BBC ONE LONDON ᴿᴬᵂ", "UK: BBC 1 HD ◉", "UK: BBC 1 HEVC HD"],
+      "regional": "default",
+      "slot": 101,
+      "epg": "sky:3000",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One CI",
+      "category": "",
+      "sky": "3018",
+      "channels": ["UK: BBC ONE CHANNEL ISLAND ◉", "UK: BBC ONE CHANNEL ISLANDS ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3018",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One East",
+      "category": "",
+      "sky": "3006",
+      "channels": ["UK: BBC ONE CAMBRIDGE ◉", "UK: BBC ONE EAST W ◉", "UK: BBC ONE EAST ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3006",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One EMid",
+      "category": "",
+      "sky": "3005",
+      "channels": ["UK: BBC ONE EAST MIDLANDS ◉", "UK: BBC ONE EAST MIDLANDS ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3005",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One NE",
+      "category": "",
+      "sky": "3009",
+      "channels": ["UK: BBC ONE NORTH EAST& CAM ◉", "UK: BBC ONE NORTH EAST & CUMBRIA ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3009",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Northern Ireland",
+      "category": "",
+      "sky": "2081",
+      "channels": ["IRL: BBC ONE NORTHERN 4K ◉", "UK: BBC ONE NI HD ◉", "UK: BBC ONE NI ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:2081",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-northern-ireland-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One NW",
+      "category": "",
+      "sky": "3007",
+      "channels": ["UK: BBC ONE NORTH WEST ◉", "UK: BBC ONE NORTH WEST ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3007",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Scotland",
+      "category": "",
+      "sky": "2082",
+      "channels": ["UK: BBC ONE SCOT HD ◉", "UK: BBC ONE SCOT ◉", "UK: BBC ONE SCOTLAND HD ◉", "UK: BBC ONE SCOTLAND ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:2082",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-scotland-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One SE",
+      "category": "",
+      "sky": "3008",
+      "channels": ["UK: BBC ONE SOUTH EAST ◉", "UK: BBC ONE SOUTH EAST ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3008",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Sth",
+      "category": "",
+      "sky": "3011",
+      "channels": ["UK: BBC ONE OXFORD ◉", "UK: BBC ONE SOUTH ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3011",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One SW",
+      "category": "",
+      "sky": "3014",
+      "channels": ["UK: BBC ONE SOUTH WEST ◉", "UK: BBC ONE SOUTH WEST ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3014",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Wales",
+      "category": "",
+      "sky": "2083",
+      "channels": ["UK: BBC ONE WALES 4K ◉", "UK: BBC ONE WALES HD ◉", "UK: BBC ONE WALES ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:2083",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-wales-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One WM",
+      "category": "",
+      "sky": "3003",
+      "channels": ["UK: BBC ONE WEST MIDLANDS ◉", "UK: BBC ONE WEST MIDLANDS ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3003",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Wst",
+      "category": "",
+      "sky": "3001",
+      "channels": ["UK: BBC ONE WEST ◉", "UK: BBC ONE WEST ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3001",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Y&L",
+      "category": "",
+      "sky": "3004",
+      "channels": ["UK: BBC ONE YK LI ◉", "UK: BBC ONE EAST YORKSHIRE & LINCOLNSHIRE ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3004",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC One Yks",
+      "category": "",
+      "sky": "3017",
+      "channels": ["UK: BBC ONE YORKS ◉", "UK: BBC ONE YORKSHIRE ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3017",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Parliament",
+      "category": "News",
+      "sky": "3020",
+      "channels": ["UK: BBC PARLIAMENT ᴿᴬᵂ", "UK: BBC PARLAMENT ◉"],
+      "epg": "sky:3020",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-parliament-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Red Button",
+      "category": "",
+      "sky": "2053",
+      "channels": ["UK: BBC RED BUTTON ᴿᴬᵂ"],
+      "epg": "sky:2053",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-red-button-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Scotland",
+      "category": "Entertainment",
+      "sky": "1138",
+      "channels": ["UK: BBC SCOTLAND HD ◉", "UK: BBC SCOTLAND ᴿᴬᵂ"],
+      "epg": "sky:1138",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-scotland-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Three",
+      "category": "",
+      "sky": "2080",
+      "channels": ["UK: BBC 3 4K ◉", "UK: BBC THREE ᴿᴬᵂ"],
+      "epg": "sky:2080",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-three-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Two",
+      "category": "Entertainment",
+      "sky": "2075",
+      "channels": ["UK: BBC 2 4K ◉", "UK: BBC 2 HEVC 4K", "UK: BBC 2 HD ◉", "UK: BBC 2 HEVC HD", "UK: BBC TWO HD ◉", "UK: BBC TWO SCOTLAND ◉", "UK: BBC TWO ENGLAND ᴿᴬᵂ"],
+      "regional": "default",
+      "slot": 102,
+      "epg": "sky:2075",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Two Northern Ireland",
+      "category": "",
+      "sky": "3019",
+      "channels": ["UK: BBC TWO NORTHERN IRELAND ◉", "UK: BBC TWO NI ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3019",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-northern-ireland-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BBC Two Wales",
+      "category": "",
+      "sky": "3015",
+      "channels": ["UK: BBC TWO WALES HD ◉", "UK: BBC TWO WALES ◉", "UK: BBC TWO WALES ᴿᴬᵂ"],
+      "regional": "region",
+      "epg": "sky:3015",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-wales-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Best Direct",
+      "category": "Entertainment",
+      "sky": "4100",
+      "channels": ["UK: BEST DIRECT ◉"],
+      "epg": "sky:4100",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/best-direct-uk.png"
+    },
+    {
+      "number": null,
+      "name": "BLAZE",
+      "category": "Documentaries",
+      "sky": "1065",
+      "channels": ["UK: BLAZE 4K ◉"],
+      "epg": "sky:1065",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/blaze-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Bloomberg",
+      "category": "News",
+      "sky": "1074",
+      "channels": ["UK: BLOOMBERG HEVC 4K", "UK: BLOOMBERG HD ◉", "UK: BLOOMBERG HEVC HD", "UK: BLOOMBERG HEVC ◉"],
+      "epg": "sky:1074",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bloomberg-television-us.png"
+    },
+    {
+      "number": null,
+      "name": "Boomerang",
+      "category": "Kids",
+      "sky": "5609",
+      "channels": ["UK: BOOMERANG HEVC 4K", "UK: BOOMERANG HEVC HD", "NOW: BOOMERANG ᴿᴬᵂ", "NOW: BOOMERANG ᴴᴰ"],
+      "epg": "sky:5609",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/boomerang-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Cartoon Network",
+      "category": "Kids",
+      "sky": "4077",
+      "channels": ["UK: CARTOON NETWORK 4K", "UK: CARTOON NETWORK HEVC 4K", "UK: CARTOON NETWORK HEVC HD", "NOW: CARTOON NETWORK ᴿᴬᵂ", "NOW: CARTOON NETWORK ᴴᴰ"],
+      "epg": "sky:4077",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoon-network-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Cartoonito",
+      "category": "Kids",
+      "sky": "1371",
+      "channels": ["UK: CARTOONITO"],
+      "epg": "sky:1371",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoonito-uk.png"
+    },
+    {
+      "number": null,
+      "name": "CBBC",
+      "category": "Kids",
+      "sky": "2078",
+      "channels": ["UK: CBBC 4K ◉"],
+      "epg": "sky:2078",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-cbbc-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Challenge",
+      "category": "Entertainment",
+      "sky": "2202",
+      "channels": ["UK: CHALLENGE ◉"],
+      "epg": "sky:2202",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/challenge-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "Entertainment",
+      "sky": "4075",
+      "channels": ["UK: CHANNEL 4 4K ◉", "UK: CHANNEL 4 HEVC 4K", "UK: CHANNEL 4 ◉", "UK: CHANNEL 4 HEVC HD", "UK: CHANNEL 4 LONDON ◉"],
+      "regional": "default",
+      "slot": 104,
+      "epg": "sky:4075",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "",
+      "sky": "1213",
+      "channels": ["UK: CHANNEL 4 MIDLANDS ◉"],
+      "regional": "region",
+      "epg": "sky:1213",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "",
+      "sky": "1249",
+      "channels": ["UK: CHANNEL 4 NORTH ◉"],
+      "regional": "region",
+      "epg": "sky:1249",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4 +1",
+      "category": "",
+      "sky": "1675",
+      "channels": ["UK: CHANNEL 4 SCOTLAND +1 ◉"],
+      "regional": "region",
+      "epg": "sky:1675",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4 +1",
+      "category": "",
+      "sky": "1671",
+      "channels": ["UK: CHANNEL 4 SOUTH & EAST +1 ◉"],
+      "regional": "region",
+      "epg": "sky:1671",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Channel 4+1",
+      "category": "",
+      "sky": "1670",
+      "channels": ["UK: CHANNEL 4 +1 ◉"],
+      "regional": "default",
+      "slot": 204,
+      "epg": "sky:1670",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "CNBC",
+      "category": "News",
+      "sky": "1088",
+      "channels": ["UK: CNBC ◉"],
+      "epg": "sky:1088",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnbc-us.png"
+    },
+    {
+      "number": null,
+      "name": "CNN",
+      "category": "Kids",
+      "sky": "1019",
+      "channels": ["UK: CNN 4K ◉"],
+      "epg": "sky:1019",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png"
+    },
+    {
+      "number": null,
+      "name": "Comedy Central",
+      "category": "",
+      "sky": "4056",
+      "channels": ["UK: COMEDY CENTRAL 4K ◉", "UK: COMEDY CENTRAL HEVC 4K", "UK: COMEDY CENTRAL ◉", "UK: COMEDY CENTRAL HEVC HD", "NOW: COMEDY CENTRAL ᴿᴬᵂ", "NOW: COMEDY CENTRAL ᴴᴰ"],
+      "epg": "sky:4056",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Crime & Investigation",
+      "category": "",
+      "sky": "4088",
+      "channels": ["UK: CRIME INVESTIGATION 4K ◉", "UK: CRIME INVESTIGATION HEVC 4K", "UK: CRIME INVESTIGATION HEVC HD"],
+      "epg": "sky:4088",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/crime-and-investigation-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Crime & Investigation +1",
+      "category": "",
+      "sky": "3620",
+      "channels": ["UK: CRIME INVESTIGATION +1 ◉"],
+      "epg": "sky:3620",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/crime-and-investigation-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Cruise 1st TV",
+      "category": "News",
+      "sky": "1018",
+      "channels": ["UK: CRUISE 1ST  TV"],
+      "epg": "sky:1018",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cruise-1st-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Dave",
+      "category": "Entertainment",
+      "sky": "3809",
+      "channels": ["UK: DAVE 4K ◉", "UK: DAVE ◉"],
+      "epg": "sky:3809",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dave-uk.png"
+    },
+    {
+      "number": null,
+      "name": "DAYSTAR",
+      "category": "",
+      "sky": "5541",
+      "channels": ["UK: DAYSTAR HD ◉"],
+      "epg": "sky:5541",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/daystar-us.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery",
+      "category": "Documentaries",
+      "sky": "4003",
+      "channels": ["UK: DISCOVERY 4K ◉", "UK: DISCOVERY HEVC 4K", "UK: DISCOVERY", "UK: DISCOVERY HEVC HD"],
+      "epg": "sky:4003",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery History",
+      "category": "Documentaries",
+      "sky": "2407",
+      "channels": ["UK: DISCOVERY HISTORY", "UK: DISCOVERY HISTORY ◉"],
+      "epg": "sky:2407",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-history-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery History +1",
+      "category": "Documentaries",
+      "sky": "3760",
+      "channels": ["UK: DISCOVERY HISTORY +1"],
+      "epg": "sky:3760",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-history-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery Science",
+      "category": "Documentaries",
+      "sky": "2406",
+      "channels": ["UK: DISCOVERY SCIENCE", "UK: DISCOVERY SCIENCE ◉"],
+      "epg": "sky:2406",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery Turbo",
+      "category": "Documentaries",
+      "sky": "2409",
+      "channels": ["UK: DISCOVERY TURBO", "UK: DISCOVERY TURBO ◉"],
+      "epg": "sky:2409",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery Turbo +1",
+      "category": "",
+      "sky": "5245",
+      "channels": ["UK: DISCOVERY TURBO +1 ◉"],
+      "epg": "sky:5245",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Discovery+1",
+      "category": "Documentaries",
+      "sky": "2404",
+      "channels": ["UK: DISCOVERY +1 ◉"],
+      "epg": "sky:2404",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Disney Jr",
+      "category": "Kids",
+      "sky": "1183",
+      "channels": ["UK: DISNEY JUNIOR 4K", "UK: DISNEY JR", "UK: DISNEY JR HD"],
+      "epg": "sky:1183",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-jr-uk.png"
+    },
+    {
+      "number": null,
+      "name": "DMAX",
+      "category": "Documentaries",
+      "sky": "3618",
+      "channels": ["UK: DMAX ◉", "UK: DMAX"],
+      "epg": "sky:3618",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png"
+    },
+    {
+      "number": null,
+      "name": "DMAX+1",
+      "category": "Documentaries",
+      "sky": "1865",
+      "channels": ["UK: DMAX +1 ◉"],
+      "epg": "sky:1865",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Drama",
+      "category": "Entertainment",
+      "sky": "2612",
+      "channels": ["UK: DRAMA ◉"],
+      "epg": "sky:2612",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/drama-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Drama +1",
+      "category": "",
+      "sky": "1081",
+      "channels": ["UK: DRAMA + 1 ◉"],
+      "epg": "sky:1081",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/drama-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "E4",
+      "category": "Entertainment",
+      "sky": "4076",
+      "channels": ["UK: E4 4K ◉", "UK: E4  HEVC 4K", "UK: E4 ◉", "UK: E4 HEVC HD"],
+      "epg": "sky:4076",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "E4 Extra",
+      "category": "",
+      "sky": "1758",
+      "channels": ["UK: E4 EXTRA ◉"],
+      "epg": "sky:1758",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-extra-uk.png"
+    },
+    {
+      "number": null,
+      "name": "E4+1",
+      "category": "Entertainment",
+      "sky": "3300",
+      "channels": ["UK: E4 +1 ◉"],
+      "epg": "sky:3300",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Eden",
+      "category": "",
+      "sky": "2302",
+      "channels": ["UK: EDEN 4K ◉", "UK: EDEN ◉"],
+      "epg": "sky:2302",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/eden-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Eden +1",
+      "category": "",
+      "sky": "2307",
+      "channels": ["UK: EDEN +1 ◉"],
+      "epg": "sky:2307",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/eden-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Euronews",
+      "category": "News",
+      "sky": "4604",
+      "channels": ["PRIME: EURONEWS ᴿᴬᵂ", "UK: EURONEWS ◉"],
+      "epg": "sky:4604",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/euro-news-int.png"
+    },
+    {
+      "number": null,
+      "name": "Film4",
+      "category": "",
+      "sky": "4044",
+      "channels": ["UK: FILM 4 4K ◉", "UK: FILM 4 HEVC 4K", "UK: FILM 4 HEVC HD"],
+      "epg": "sky:4044",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/film-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Food Network",
+      "category": "Entertainment",
+      "sky": "3590",
+      "channels": ["UK: FOOD NETWORK ◉", "UK: FOOD NETWORK"],
+      "epg": "sky:3590",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Food Network +1",
+      "category": "",
+      "sky": "3592",
+      "channels": ["UK: FOOD NETWORK +1 ◉"],
+      "epg": "sky:3592",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "FRANCE 24",
+      "category": "",
+      "sky": "1121",
+      "channels": ["UK: FRANCE 24 ◉"],
+      "epg": "sky:1121",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/france-24-int.png"
+    },
+    {
+      "number": null,
+      "name": "GB News",
+      "category": "",
+      "sky": "1196",
+      "channels": ["UK: GB NEWS 4K ◉", "UK: GB NEWS HEVC 4K", "UK: GB NEWS HEVC HD"],
+      "epg": "sky:1196",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gb-news-uk.png"
+    },
+    {
+      "number": null,
+      "name": "GOD Channel",
+      "category": "",
+      "sky": "3105",
+      "channels": ["UK: GOD CHANNEL ◉"],
+      "epg": "sky:3105",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/god-channel-int.png"
+    },
+    {
+      "number": null,
+      "name": "Gold",
+      "category": "Entertainment",
+      "sky": "6513",
+      "channels": ["UK: GOLD 4K ◉", "UK: GOLD HEVC 4K", "UK: GOLD HEVC HD", "NOW: GOLD ᴿᴬᵂ", "NOW: GOLD ᴴᴰ"],
+      "epg": "sky:6513",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Gold +1",
+      "category": "Entertainment",
+      "sky": "2703",
+      "channels": ["UK: GOLD +1 ◉"],
+      "epg": "sky:2703",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Great Action",
+      "category": "",
+      "sky": "3708",
+      "channels": ["UK: GREAT MOVIES ACTION ◉"],
+      "epg": "sky:3708",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-action-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Great Action +1",
+      "category": "",
+      "sky": "3721",
+      "channels": ["UK: GREAT MOVIES ACTION +1 ◉"],
+      "epg": "sky:3721",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-action-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Great Mystery",
+      "category": "Entertainment",
+      "sky": "3709",
+      "channels": ["UK: GREAT MYSTERY"],
+      "epg": "sky:3709",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-mystery-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Great TV",
+      "category": "",
+      "sky": "4266",
+      "channels": ["UK: GREAT TV ◉"],
+      "epg": "sky:4266",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Great TV +1",
+      "category": "",
+      "sky": "5338",
+      "channels": ["UK: GREAT TV CHANNEL +1 ◉"],
+      "epg": "sky:5338",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-tv-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "High Street TV 1",
+      "category": "Entertainment",
+      "sky": "3580",
+      "channels": ["UK: HIGH STREET TV 1 ◉"],
+      "epg": "sky:3580",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "High Street TV 2",
+      "category": "Entertainment",
+      "sky": "5706",
+      "channels": ["UK: HIGH STREET TV 2 ◉"],
+      "epg": "sky:5706",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "High Street TV 3",
+      "category": "Entertainment",
+      "sky": "3404",
+      "channels": ["UK: HIGH STREET TV 3 ◉"],
+      "epg": "sky:3404",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Hobby Maker",
+      "category": "",
+      "sky": "1169",
+      "channels": ["UK: HOBBY MAKER ◉"],
+      "epg": "sky:1169",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Ideal World",
+      "category": "Shopping",
+      "sky": "1101",
+      "channels": ["UK: IDEAL WORLD 4K ◉", "UK: IDEAL WORLD HD ◉", "UK: IDEAL WORLD ◉"],
+      "epg": "sky:1101",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ideal-world-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Investigation Discovery",
+      "category": "Documentaries",
+      "sky": "2413",
+      "channels": ["UK: ID", "UK: INVESTIGATION DISCOVERY ◉"],
+      "epg": "sky:2413",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/investigation-discovery-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Investigation Discovery +1",
+      "category": "",
+      "sky": "5452",
+      "channels": ["UK: ID +1 ◉", "UK: INVESTIGATION DISCOVERY +1 ◉"],
+      "epg": "sky:5452",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/investigation-discovery-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV Quiz",
+      "category": "Entertainment",
+      "sky": "3026",
+      "channels": ["UK : ITV QUIZ 4K"],
+      "epg": "sky:3026",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-quiz-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1",
+      "category": "Entertainment",
+      "sky": "6504",
+      "channels": ["UK: ITV 1 4K ◉", "UK: ITV 1 HEVC 4K", "UK: ITV LONDON 4K ◉", "UK: ITV 1 HD ◉", "UK: ITV 1 ◉", "UK: ITV 1 HEVC HD", "UK: ITV 1 ᴴᴰ", "UK: ITV LONDON"],
+      "regional": "default",
+      "slot": 103,
+      "epg": "sky:6504",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 +1",
+      "category": "Entertainment",
+      "sky": "6155",
+      "channels": ["UK: ITV 1 +1 ◉"],
+      "regional": "default",
+      "slot": 203,
+      "epg": "sky:6155",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Anglia East",
+      "category": "",
+      "sky": "1045",
+      "channels": ["UK: ITV ANGLIA EAST ◉"],
+      "regional": "region",
+      "epg": "sky:1045",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Anglia West",
+      "category": "",
+      "sky": "1217",
+      "channels": ["UK: ITV ANGLIA TV WEST ◉"],
+      "regional": "region",
+      "epg": "sky:1217",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Border Scotland",
+      "category": "",
+      "sky": "3063",
+      "channels": ["UK: ITV BORDER SCOTLAND ◉"],
+      "regional": "region",
+      "epg": "sky:3063",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Central East",
+      "category": "",
+      "sky": "1219",
+      "channels": ["UK: ITV CENTRAL EAST ◉"],
+      "regional": "region",
+      "epg": "sky:1219",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Central West",
+      "category": "",
+      "sky": "6503",
+      "channels": ["UK: ITV CENTRAL WEST ◉"],
+      "regional": "region",
+      "epg": "sky:6503",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Channel Islands",
+      "category": "",
+      "sky": "3062",
+      "channels": ["Uk:  ITV Channel Islands 4K ◉"],
+      "regional": "region",
+      "epg": "sky:3062",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Granada",
+      "category": "",
+      "sky": "6505",
+      "channels": ["UK: ITV GRANADA ◉"],
+      "regional": "region",
+      "epg": "sky:6505",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Meridian",
+      "category": "",
+      "sky": "1209",
+      "channels": ["UK: ITV MERIDIAN 4K"],
+      "regional": "region",
+      "epg": "sky:1209",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Tyne Tees",
+      "category": "",
+      "sky": "1043",
+      "channels": ["UK: ITV TYNE TEES ◉"],
+      "regional": "region",
+      "epg": "sky:1043",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Wales",
+      "category": "",
+      "sky": "6501",
+      "channels": ["UK: ITV WALES ◉"],
+      "regional": "region",
+      "epg": "sky:6501",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Westcountry",
+      "category": "",
+      "sky": "1062",
+      "channels": ["UK: ITV WESTCOUNTRY WEST ◉", "UK: ITV WESTCOUNTRY SOUTH WEST ◉"],
+      "regional": "region",
+      "epg": "sky:1062",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV1 Yorkshire",
+      "category": "",
+      "sky": "1044",
+      "channels": ["UK: ITV Yorkshire 4K"],
+      "regional": "region",
+      "epg": "sky:1044",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV2",
+      "category": "Entertainment",
+      "sky": "6532",
+      "channels": ["UK: ITV 2 4K ◉", "UK: ITV 2 HEVC 4K", "UK: ITV 2 HD ◉", "UK: ITV 2 ◉", "UK: ITV 2 HEVC HD", "UK: ITV 2 ᴴᴰ"],
+      "epg": "sky:6532",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV2+1",
+      "category": "Entertainment",
+      "sky": "6241",
+      "channels": ["UK: ITV 2+1 ◉"],
+      "epg": "sky:6241",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV3",
+      "category": "Entertainment",
+      "sky": "6533",
+      "channels": ["UK: ITV 3 4K ◉", "UK: ITV 3 HEVC 4K", "UK: ITV 3 HD ◉", "UK: ITV 3 HEVC HD", "UK: ITV 3 ᴴᴰ"],
+      "epg": "sky:6533",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV3+1",
+      "category": "Entertainment",
+      "sky": "6261",
+      "channels": ["UK: ITV 3+1 ◉"],
+      "epg": "sky:6261",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV4",
+      "category": "Entertainment",
+      "sky": "6534",
+      "channels": ["UK: ITV 4 4K ◉", "UK: ITV 4 HEVC 4K", "UK: ITV 4 HD ◉", "UK: ITV 4 HEVC HD", "UK: ITV 4 ᴴᴰ"],
+      "epg": "sky:6534",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "ITV4+1",
+      "category": "Entertainment",
+      "sky": "6274",
+      "channels": ["UK: ITV 4+1 ◉"],
+      "epg": "sky:6274",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "LEGEND",
+      "category": "Movies",
+      "sky": "4610",
+      "channels": ["UK: LEGEND ◉"],
+      "epg": "sky:4610",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/legend-uk.png"
+    },
+    {
+      "number": null,
+      "name": "LFCTV",
+      "category": "",
+      "sky": "3845",
+      "channels": ["VIP: LFC TV ᴴᴰ", "VIP: LFC TV ᴿᴬᵂ", "UK: LFC TV ᴴᴰ ◉", "UK: LFC TV ᴿᴬᵂ", "VIP: LFC TV SD"],
+      "epg": "sky:3845",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/lfctv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "LoveWorld",
+      "category": "Entertainment",
+      "sky": "1228",
+      "channels": ["UK: LOVE WORLD 4K ◉"],
+      "epg": "sky:1228",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/loveworld-uk.png"
+    },
+    {
+      "number": null,
+      "name": "More4",
+      "category": "",
+      "sky": "4043",
+      "channels": ["UK: MORE 4 4K ◉", "UK: MORE 4 HEVC 4K", "UK: MORE4 ◉", "UK: MORE 4 HEVC HD"],
+      "epg": "sky:4043",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png"
+    },
+    {
+      "number": null,
+      "name": "More4+1",
+      "category": "Entertainment",
+      "sky": "3310",
+      "channels": ["UK: MORE 4+1"],
+      "epg": "sky:3310",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "MTV",
+      "category": "",
+      "sky": "3831",
+      "channels": ["UK: MTV 4K", "NOW: MTV ᴿᴬᵂ", "NOW: MTV ᴴᴰ"],
+      "epg": "sky:3831",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "MUTV",
+      "category": "Sport",
+      "sky": "1003",
+      "channels": ["VIP: MUTV ᴴᴰ", "VIP: MUTV ᴿᴬᵂ", "UK: MUTV ᴿᴬᵂ"],
+      "epg": "sky:1003",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mutv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "National Geographic",
+      "category": "Documentaries",
+      "sky": "4031",
+      "channels": ["UK:: NATIONAL GEOGRAPHIC 4K ◉", "UK: NATIONAL GEO HEVC 4K", "UK: NATIONAL GEO HEVC HD"],
+      "epg": "sky:4031",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/national-geographic-uk.png"
+    },
+    {
+      "number": null,
+      "name": "National Geographic Wild",
+      "category": "Documentaries",
+      "sky": "4025",
+      "channels": ["UK: : NATIONAL GEOGRAPHIC WILD 4K ◉", "UK: NAT GEO WILD HEVC 4K", "UK: NAT GEO WILD HEVC HD"],
+      "epg": "sky:4025",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/national-geographic-wild-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nick Jr",
+      "category": "Kids",
+      "sky": "4039",
+      "channels": ["UK: NICK JR HEVC 4K", "UK: NICK JUNIOR", "UK: NICK JR HEVC HD", "NOW: NICK JR ᴿᴬᵂ", "NOW: NICK JR ᴴᴰ"],
+      "epg": "sky:4039",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nick Jr +1",
+      "category": "Kids",
+      "sky": "5089",
+      "channels": ["UK: NICK JUNIOR +1"],
+      "epg": "sky:5089",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nick Jr Too",
+      "category": "Kids",
+      "sky": "4340",
+      "channels": ["UK: NICK JUNIOR TOO"],
+      "epg": "sky:4340",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-too-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nickelodeon",
+      "category": "Kids",
+      "sky": "4069",
+      "channels": ["UK: NICKELODEON 4K", "UK: NICKELODEON", "NOW: NICKELODEON ᴿᴬᵂ", "NOW: NICKELODEON ᴴᴰ"],
+      "epg": "sky:4069",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nickelodeon+1",
+      "category": "Kids",
+      "sky": "1845",
+      "channels": ["UK: NICKELODEON +1"],
+      "epg": "sky:1845",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Nicktoons",
+      "category": "",
+      "sky": "1849",
+      "channels": ["UK: NICK TOONS", "NOW: NICKTOONS ᴿᴬᵂ", "NOW: NICKTOONS ᴴᴰ"],
+      "epg": "sky:1849",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-toons-uk.png"
+    },
+    {
+      "number": null,
+      "name": "NOW 70s",
+      "category": "Music",
+      "sky": "3403",
+      "channels": ["UK: NOW 70S"],
+      "epg": "sky:3403",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-70s-uk.png"
+    },
+    {
+      "number": null,
+      "name": "NOW 80s",
+      "category": "Music",
+      "sky": "4541",
+      "channels": ["UK: NOW 80S"],
+      "epg": "sky:4541",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-80s-uk.png"
+    },
+    {
+      "number": null,
+      "name": "NOW 90s",
+      "category": "",
+      "sky": "1103",
+      "channels": ["UK: NOW 90S"],
+      "epg": "sky:1103",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/now-90s-uk.png"
+    },
+    {
+      "number": null,
+      "name": "PBS America",
+      "category": "Documentaries",
+      "sky": "5500",
+      "channels": ["UK: PBS AMERICA ◉"],
+      "epg": "sky:5500",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/pbs-america-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Premier Sports 1",
+      "category": "Sport",
+      "sky": "1289",
+      "channels": ["IRL: PREMIER SPORTS 1 4K ◉", "PRIME: PREMIER SPORTS 1 ᴿᴬᵂ", "VIP: PREMIER SPORT 1 ᴴᴰ", "VIP: PREMIER SPORT 1 ᴿᴬᵂ", "VIP: PREMIER SPORT 1 SD"],
+      "epg": "sky:1289",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Premier Sports 2",
+      "category": "Sport",
+      "sky": "1290",
+      "channels": ["IRL: PREMIER SPORTS 2 4K ◉", "PRIME: PREMIER SPORTS 2 ᴿᴬᵂ", "VIP: PREMIER SPORT 2 ᴴᴰ", "VIP: PREMIER SPORT 2 ᴿᴬᵂ", "VIP: PREMIER SPORT 2 SD"],
+      "epg": "sky:1290",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-2-uk.png"
+    },
+    {
+      "number": null,
+      "name": "QUEST",
+      "category": "Documentaries",
+      "sky": "1128",
+      "channels": ["UK: QUEST 4K ◉"],
+      "epg": "sky:1128",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Quest Red",
+      "category": "Documentaries",
+      "sky": "2411",
+      "channels": ["UK: QUEST RED"],
+      "epg": "sky:2411",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-red-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Quest Red+1",
+      "category": "Documentaries",
+      "sky": "4547",
+      "channels": ["UK: Quest Red +1 ◉", "UK: QUEST RED +1 ◉"],
+      "epg": "sky:4547",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-red-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "QUEST+1",
+      "category": "Documentaries",
+      "sky": "3621",
+      "channels": ["UK: QUEST +1 ◉"],
+      "epg": "sky:3621",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "QVC",
+      "category": "Shopping",
+      "sky": "1076",
+      "channels": ["UK: QVC UK ◉"],
+      "epg": "sky:1076",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-uk.png"
+    },
+    {
+      "number": null,
+      "name": "QVC Beauty",
+      "category": "Shopping",
+      "sky": "4105",
+      "channels": ["UK: QVC BEAUTY ◉"],
+      "epg": "sky:4105",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-beauty-uk.png"
+    },
+    {
+      "number": null,
+      "name": "QVC Style",
+      "category": "Shopping",
+      "sky": "1118",
+      "channels": ["UK: QVC STYLE ◉"],
+      "epg": "sky:1118",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-style-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Racing TV",
+      "category": "Sport",
+      "sky": "5272",
+      "channels": ["VIP: RACING TV ᴴᴰ", "VIP: RACING TV SD"],
+      "epg": "sky:5272",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/racing-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Really",
+      "category": "Entertainment",
+      "sky": "2325",
+      "channels": ["UK: REALLY ◉", "UK: REALLY"],
+      "epg": "sky:2325",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/really-uk.png"
+    },
+    {
+      "number": null,
+      "name": "S4C",
+      "category": "Entertainment",
+      "sky": "2296",
+      "channels": ["UK: S4C ◉"],
+      "epg": "sky:2296",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/s4c-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Arts",
+      "category": "Entertainment",
+      "sky": "4063",
+      "channels": ["UK: SKY ARTS 4K ◉", "UK: SKY ARTS HEVC 4K", "UK: SKY ARTS HEVC HD", "NOW: SKY ARTS 1 ᴿᴬᵂ", "NOW: SKY ARTS 1 ᴴᴰ"],
+      "epg": "sky:4063",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Atlantic",
+      "category": "Entertainment",
+      "sky": "4053",
+      "channels": ["UK: SKY ATLANTIC 4K ◉", "UK: SKY ATLANTIC HEVC 4K", "UK: SKY ATLANTIC HEVC HD", "NOW: SKY ATLANTIC ᴿᴬᵂ", "NOW: SKY ATLANTIC ᴴᴰ"],
+      "epg": "sky:4053",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-atlantic-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Action",
+      "category": "Entertainment",
+      "sky": "4014",
+      "channels": ["UK: SKY CINEMA ACTION 4K", "UK: SKY CINEMA ACTION HEVC 4K", "UK: SKY CINEMA ACTION HD ◉", "UK: SKY CINEMA ACTION ◉", "UK: SKY CINEMA ACTION HEVC HD", "NOW: SKY ACTION ᴿᴬᵂ", "NOW: SKY ACTION ᴴᴰ"],
+      "epg": "sky:4014",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Animation",
+      "category": "",
+      "sky": "4033",
+      "channels": ["UK: SKY CINEMA ANIMATION 4K", "UK: SKY CINEMA ANIMATION HEVC 4K", "UK: SKY CINEMA ANIMATION HEVC HD"],
+      "epg": "sky:4033",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-animation-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Comedy",
+      "category": "",
+      "sky": "4019",
+      "channels": ["UK: SKY CINEMA COMEDY 4K", "UK: SKY CINEMA COMEDY HEVC 4K", "UK: SKY CINEMA COMEDY ◉", "UK: SKY CINEMA COMEDY HEVC HD"],
+      "epg": "sky:4019",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-comedy-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Drama",
+      "category": "Movies",
+      "sky": "4016",
+      "channels": ["UK: SKY CINEMA DRAMA 4K", "UK: SKY CINEMA DRAMA/CHRISTMAS HEVC 4K", "UK: SKY CINEMA DRAMA ◉", "UK: SKY CINEMA DRAMA/CHRISTMAS HEVC HD", "NOW: SKY DRAMA ᴿᴬᵂ", "NOW: SKY DRAMA ᴴᴰ"],
+      "epg": "sky:4016",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-drama-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Family",
+      "category": "Movies",
+      "sky": "4018",
+      "channels": ["UK: SKY CINEMA FAMILY 4K", "UK: SKY CINEMA FAMILY HEVC 4K", "UK: SKY CINEMA FAMILY HEVC HD"],
+      "epg": "sky:4018",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-family-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Greats",
+      "category": "Movies",
+      "sky": "4015",
+      "channels": ["UK: SKY CINEMA GREATS 4K", "UK: SKY CINEMA GREATS HEVC 4K", "UK: SKY CINEMA GREATS ◉", "UK: SKY CINEMA GREATS HEVC HD", "NOW: SKY GREATS ᴿᴬᵂ", "NOW: SKY GREATS ᴴᴰ"],
+      "epg": "sky:4015",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-greats-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Premiere",
+      "category": "Movies",
+      "sky": "4021",
+      "channels": ["UK: SKY CINEMA PREMIERE 4K", "UK: SKY CINEMA PREMIER 4K", "UK: SKY CINEMA PREMIER HEVC 4K", "UK: SKY CINEMA PREMIERE ◉", "NOW: SKY CINEMA PREMIERE ᴿᴬᵂ", "NOW: SKY CINEMA PREMIERE ᴴᴰ", "UK: SKY CINEMA PREMIER HEVC HD"],
+      "epg": "sky:4021",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-premiere-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Sci-Fi & Horror",
+      "category": "",
+      "sky": "4017",
+      "channels": ["UK: SKY CINEMA SCI-FI 4K", "UK: SKY CINEMA SCIFI HORROR 4K", "UK: SKY CINEMA SCIFI/HORROR HEVC 4K", "UK: SKY CINEMA SCI-FI ◉", "UK: SKY CINEMA SCIFI/HORROR HEVC HD", "NOW: SKY SCFI/HOR ᴿᴬᵂ", "NOW: SKY SCFI/HOR ᴴᴰ"],
+      "epg": "sky:4017",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-sci-fi-and-horror-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Cinema Thriller",
+      "category": "Movies",
+      "sky": "4062",
+      "channels": ["UK: SKY CINEMA THRILLER 4K", "UK: SKY CINEMA THRILLER HEVC 4K", "UK: SKY CINEMA THRILLER", "UK: SKY CINEMA THRILLER HEVC HD", "NOW: SKY THRILLER ᴿᴬᵂ", "NOW: SKY THRILLER ᴴᴰ"],
+      "epg": "sky:4062",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-thriller-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Comedy",
+      "category": "Movies",
+      "sky": "1143",
+      "channels": ["UK: SKY COMEDY 4K", "UK: SKY COMEDY HEVC 4K", "UK: SKY COMEDY HEVC HD", "NOW: SKY COMEDY ᴿᴬᵂ", "NOW: SKY COMEDY ᴴᴰ"],
+      "epg": "sky:1143",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-comedy-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Crime",
+      "category": "Movies",
+      "sky": "1212",
+      "channels": ["UK: SKY CRIME 4K ◉", "UK: SKY CRIME HEVC 4K", "UK: SKY CRIME HEVC HD", "NOW: SKY CRIME ᴿᴬᵂ", "NOW: SKY CRIME ᴴᴰ"],
+      "epg": "sky:1212",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-crime-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Documentaries",
+      "category": "Documentaries",
+      "sky": "1136",
+      "channels": ["UK: SKY DOCUMENTARIES 4K ◉", "NOW: SKY DOCUMENTARIES ᴿᴬᵂ", "NOW: SKY DOCUMENTARIES ᴴᴰ"],
+      "epg": "sky:1136",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-documentaries-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky History",
+      "category": "Documentaries",
+      "sky": "4086",
+      "channels": ["UK: HISTORY 4K ◉", "UK: HISTORY HEVC 4K", "UK: HISTORY HEVC HD", "NOW: SKY HISTORY ᴿᴬᵂ", "NOW: SKY HISTORY ᴴᴰ"],
+      "epg": "sky:4086",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-history-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Kids",
+      "category": "Kids",
+      "sky": "1147",
+      "channels": ["UK: SKY KIDS HEVC 4K", "UK: SKY KIDS 4K", "UK: SKY KIDS HEVC HD", "NOW: SKY KIDS ᴿᴬᵂ", "NOW: SKY KIDS ᴴᴰ"],
+      "epg": "sky:1147",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Nature",
+      "category": "Documentaries",
+      "sky": "1165",
+      "channels": ["UK: SKY NATURE HEVC 4K", "UK: SKY NATURE 4K ◉", "UK: SKY NATURE HEVC HD", "NOW: SKY NATURE ᴿᴬᵂ", "NOW: SKY NATURE ᴴᴰ"],
+      "epg": "sky:1165",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-nature-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky News",
+      "category": "News",
+      "sky": "4050",
+      "channels": ["UK: SKY NEWS HEVC 4K", "UK: SKY NEWS HD ◉", "UK: SKY NEWS HEVC HD"],
+      "epg": "sky:4050",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky One",
+      "category": "Movies",
+      "sky": "4061",
+      "channels": ["UK: SKY ONE 4K", "UK: UK: SKY ONE HEVC 4K", "UK: SKY ONE HD", "UK: SKY ONE", "UK: SKY ONE HEVC HD"],
+      "epg": "sky:4061",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-one-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sci-Fi",
+      "category": "Entertainment",
+      "sky": "4074",
+      "channels": ["NOW: SKY SCI-FI ᴿᴬᵂ", "NOW: SKY SCI-FI ᴴᴰ"],
+      "epg": "sky:4074",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sci-fi-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Box Office",
+      "category": "Sport",
+      "sky": "1035",
+      "channels": ["VIP: SKY SPORTS BOX OFFICE ᴴᴰ", "VIP: SKY SPORTS BOX OFFICE ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS BOX OFFICE ᴿᴬᵂ", "VIP: SKY SPORTS BOX OFFICE ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS BOX OFFICE ᴿᴬᵂ ᴿᴬᵂ", "VIP: SKY SPORTS BOX OFFICE SD", "VIP: SKY SPORTS BOX OFFICE SD ʰᵉᵛᶜ"],
+      "epg": "sky:1035",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-box-office-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Cricket",
+      "category": "Sport",
+      "sky": "4081",
+      "channels": ["UK: SKY SPORTS CRICKET HEVC 4K", "NOW: SKY SPORTS CRICKET ᴿᴬᵂ", "NOW: SKY SPORTS CRICKET ᴴᴰ", "VIP: SKY SPORTS CRICKET ᴴᴰ", "VIP: SKY SPORTS CRICKET ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS CRICKET ᴿᴬᵂ", "VIP: SKY SPORTS CRICKET ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS CRICKET ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS CRICKET ᴴᴰ ◉", "UK: SKY SPORTS CRICKET ᴿᴬᵂ", "UK: SKY SPORTS CRICKET HEVC HD", "VIP: SKY SPORTS CRICKET SD", "VIP: SKY SPORTS CRICKET SD ʰᵉᵛᶜ", "UK: SKY SPORTS CRICKET SD"],
+      "epg": "sky:4081",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports F1",
+      "category": "Sport",
+      "sky": "3835",
+      "channels": ["UK: SKY SPORTS F1 HEVC 4K", "UK: SKY SPORTS DARTS HEVC 4K", "NOW: SKY SPORTS F1 ᴿᴬᵂ", "NOW: SKY SPORTS F1 ᴴᴰ", "NOW: SKY SPORTS F1 ᵁᴴᴰ ³⁸⁴⁰ᴾ", "VIP: SKY SPORTS F1 ᴴᴰ", "VIP: SKY SPORTS F1 ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS F1 ⁴ᵏ & ³⁸⁴⁰ᴾ", "VIP: SKY SPORTS F1 ᴿᴬᵂ", "VIP: SKY SPORTS F1 ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS F1 ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS F1 ᴴᴰ ◉", "UK: SKY SPORTS F1 ᴿᴬᵂ", "UK: SKY SPORTS F1 HEVC HD", "UK: SKY SPORTS DARTS  ᴴᴰ ◉", "UK: SKY SPORTS DARTS  ᵁᴴᴰ ³⁸⁴⁰ᴾ", "UK: SKY SPORTS DARTS ᴿᴬᵂ", "UK: SKY SPORTS DARTS HEVC HD", "UK: SKY SPORTS F1  50FPS ᴿᴬᵂ", "VIP: SKY SPORTS F1 SD", "VIP: SKY SPORTS F1 SD ʰᵉᵛᶜ", "UK: SKY SPORTS F1 SD", "UK: SKY SPORTS DARTS SD"],
+      "epg": "sky:3835",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-f1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Football",
+      "category": "Sport",
+      "sky": "3939",
+      "channels": ["UK: SKY SPORTS FOOTBALL HEVC 4K", "NOW: SKY SPORTS FOOTBALL ᴿᴬᵂ", "NOW: SKY SPORTS FOOTBALL ᴴᴰ", "VIP: SKY SPORTS FOOTBALL ᴴᴰ", "VIP: SKY SPORTS FOOTBALL ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS FOOTBALL ᴿᴬᵂ", "VIP: SKY SPORTS FOOTBALL ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS FOOTBALL ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS FOOTBALL ᴴᴰ ◉", "UK: SKY SPORTS FOOTBALL ᴿᴬᵂ", "UK: SKY SPORTS FOOTBALL HEVC HD", "VIP: SKY SPORTS FOOTBALL SD", "VIP: SKY SPORTS FOOTBALL SD ʰᵉᵛᶜ", "UK: SKY SPORTS FOOTBALL SD"],
+      "epg": "sky:3939",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-football-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Golf",
+      "category": "Sport",
+      "sky": "4026",
+      "channels": ["UK: SKY SPORTS GOLF HEVC 4K", "NOW: SKY SPORTS GOLF ᴿᴬᵂ", "NOW: SKY SPORTS GOLF ᴴᴰ", "VIP: SKY SPORTS GOLF ᴴᴰ", "VIP: SKY SPORTS GOLF ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS GOLF ᴿᴬᵂ", "VIP: SKY SPORTS GOLF ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS GOLF ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS GOLF ᴴᴰ ◉", "UK: SKY SPORTS GOLF ᴿᴬᵂ", "UK: SKY SPORTS GOLF HEVC HD", "VIP: SKY SPORTS GOLF SD", "VIP: SKY SPORTS GOLF SD ʰᵉᵛᶜ", "UK: SKY SPORTS GOLF SD"],
+      "epg": "sky:4026",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-golf-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Main Event",
+      "category": "Sport",
+      "sky": "4002",
+      "channels": ["UK: SKY SPORTS MAIN EVENTS HEVC 4K", "NOW: SKY SPORTS MAIN EVENT ᴿᴬᵂ", "NOW: SKY SPORTS MAIN EVENT ᴴᴰ", "NOW: SKY SPORTS MAIN EVENT ᵁᴴᴰ ³⁸⁴⁰ᴾ", "VIP: SKY SPORTS MAIN EVENT ᴴᴰ", "VIP: SKY SPORTS MAIN EVENT ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS MAIN EVENT ⁴ᵏ & ³⁸⁴⁰ᴾ", "VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ", "VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉", "UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ", "UK: SKY SPORTS MAIN EVENT ᴿᴬᵂ", "UK: SKY SPORTS MAIN EVENTS HEVC HD", "VIP: SKY SPORTS MAIN EVENT SD", "VIP: SKY SPORTS MAIN EVENT SD ʰᵉᵛᶜ", "UK: SKY SPORTS MAIN EVENT SD"],
+      "epg": "sky:4002",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-main-event-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Mix",
+      "category": "Sport",
+      "sky": "4090",
+      "channels": ["UK: SKY SPORTS MIX HEVC 4K", "NOW: SKY SPORTS MIX ᴿᴬᵂ", "NOW: SKY SPORTS MIX ᴴᴰ", "VIP: SKY SPORTS MIX ᴴᴰ", "VIP: SKY SPORTS MIX ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS MIX ᴿᴬᵂ", "VIP: SKY SPORTS MIX ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS MIX ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS MIX ᴴᴰ ◉", "UK: SKY SPORTS MIX ᴿᴬᵂ", "UK: SKY SPORTS MIX HEVC HD", "VIP: SKY SPORTS MIX SD", "VIP: SKY SPORTS MIX SD ʰᵉᵛᶜ", "UK: SKY SPORTS MIX SD"],
+      "epg": "sky:4090",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-mix-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports News",
+      "category": "Sport",
+      "sky": "4049",
+      "channels": ["UK: SKY SPORTS NEWS HEVC 4K", "NOW: SKY SPORTS NEWS HQ ᴿᴬᵂ", "NOW: SKY SPORTS NEWS HQ ᴴᴰ", "VIP: SKY SPORTS NEWS ᴴᴰ", "VIP: SKY SPORTS NEWS ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS NEWS ᴿᴬᵂ", "VIP: SKY SPORTS NEWS ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS NEWS ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS NEWS ᴴᴰ ◉", "UK: SKY SPORTS NEWS ᴿᴬᵂ", "UK: SKY SPORTS NEWS HEVC HD", "VIP: SKY SPORTS NEWS SD", "VIP: SKY SPORTS NEWS SD ʰᵉᵛᶜ", "UK: SKY SPORTS NEWS SD"],
+      "epg": "sky:4049",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-news-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports NFL",
+      "category": "Sport",
+      "sky": "4022",
+      "channels": ["UK: SKY SPORTS ACTION HEVC 4K", "NOW: SKY SPORTS ACTION ᴿᴬᵂ", "NOW: SKY SPORTS ACTION ᴴᴰ", "VIP: SKY SPORTS ACTION ᴴᴰ", "VIP: SKY SPORTS ACTION ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS ACTION ᴿᴬᵂ", "VIP: SKY SPORTS ACTION ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS ACTION ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS ACTION ᴴᴰ ◉", "UK: SKY SPORTS ACTION ᴿᴬᵂ", "UK: SKY SPORTS ACTION HEVC HD", "VIP: SKY SPORTS ACTION SD", "VIP: SKY SPORTS ACTION SD ʰᵉᵛᶜ", "UK: SKY SPORTS ACTION SD"],
+      "epg": "sky:4022",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-nfl-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Premier League",
+      "category": "Sport",
+      "sky": "4010",
+      "channels": ["UK: SKY SPORTS PREMIER LEAGUE HEVC 4K", "NOW: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ", "NOW: SKY SPORTS PREMIER LEAGUE ᴴᴰ", "VIP: SKY SPORTS PREMIER LEAGUE ᴴᴰ", "VIP: SKY SPORTS PREMIER LEAGUE ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ", "VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ", "UK: SKY SPORTS PREMIER LEAGUE HEVC HD", "UK: SKY SPORTS PL ᴴᴰ ◉", "UK: SKY SPORTS PL ᴿᴬᵂ", "VIP: SKY SPORTS PREMIER LEAGUE SD", "VIP: SKY SPORTS PREMIER LEAGUE SD ʰᵉᵛᶜ", "VIP: SKY SPORTS PREMIER LEAGUE ⁽ᴮᴷ²⁾ SD ʰᵉᵛᶜ"],
+      "epg": "sky:4010",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-premier-league-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Racing",
+      "category": "Sport",
+      "sky": "4032",
+      "channels": ["UK: SKY SPORTS RACING HEVC 4K", "NOW: SKY SPORTS RACING ᴿᴬᵂ", "NOW: SKY SPORTS RACING ᴴᴰ", "VIP: SKY SPORTS RACING ᴴᴰ", "VIP: SKY SPORTS RACING ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS RACING ᴿᴬᵂ", "VIP: SKY SPORTS RACING ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS RACING ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS RACING ᴴᴰ ◉", "UK: SKY SPORTS RACING ᴿᴬᵂ", "UK: SKY SPORTS RACING HEVC HD", "VIP: SKY SPORTS RACING SD", "VIP: SKY SPORTS RACING SD ʰᵉᵛᶜ", "UK: SKY SPORTS RACING SD"],
+      "epg": "sky:4032",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-racing-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports Tennis",
+      "category": "Sport",
+      "sky": "1284",
+      "channels": ["UK: SKY SPORTS TENNIS HEVC 4K", "NOW: SKY SPORTS TENNIS ᴿᴬᵂ", "NOW: SKY SPORTS TENNIS ᴴᴰ", "VIP: SKY SPORTS TENNIS ᴴᴰ", "VIP: SKY SPORTS TENNIS ᴿᴬᵂ", "UK: SKY SPORTS TENNIS ᴴᴰ ◉", "UK: SKY SPORTS TENNIS ᴿᴬᵂ", "UK: SKY SPORTS TENNIS HEVC HD", "VIP: SKY SPORTS TENNIS SD", "UK: SKY SPORTS TENNIS SD"],
+      "epg": "sky:1284",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-tennis-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Sports+",
+      "category": "Sport",
+      "sky": "3940",
+      "channels": ["UK: SKY SPORTS + HEVC 4K", "NOW: SKY SPORTS+ ᴿᴬᵂ", "NOW: SKY SPORTS+ ᴴᴰ", "VIP: SKY SPORTS + ᴴᴰ", "VIP: SKY SPORTS + ᴴᴰ ʰᵉᵛᶜ", "VIP: SKY SPORTS + ᴿᴬᵂ", "VIP: SKY SPORTS + ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: SKY SPORTS + ᴿᴬᵂ ᴿᴬᵂ", "UK: SKY SPORTS + ᴴᴰ ◉", "UK: SKY SPORTS + ᴿᴬᵂ", "UK: SKY SPORTS + HEVC HD", "VIP: SKY SPORTS + SD", "VIP: SKY SPORTS + SD ʰᵉᵛᶜ", "UK: SKY SPORTS + SD"],
+      "epg": "sky:3940",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-plus-hz-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Sky Witness",
+      "category": "Movies",
+      "sky": "4066",
+      "channels": ["UK: SKY WITNESS HEVC 4K", "UK: SKY WITNESS HD ◉", "UK: SKY WITNESS  HEVC HD", "NOW: SKY WITNESS ᴿᴬᵂ", "NOW: SKY WITNESS ᴴᴰ"],
+      "epg": "sky:4066",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-witness-uk.png"
+    },
+    {
+      "number": null,
+      "name": "SonLife",
+      "category": "Music",
+      "sky": "3392",
+      "channels": ["UK: SON LIFE"],
+      "epg": "sky:3392",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "STV",
+      "category": "",
+      "sky": "6371",
+      "channels": ["UK: STV 4K ◉"],
+      "regional": "region",
+      "epg": "sky:6371",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/stv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "STV North",
+      "category": "",
+      "sky": "6210",
+      "channels": ["UK: STV NORTH ◉"],
+      "regional": "region",
+      "epg": "sky:6210",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/stv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Talking Pictures TV",
+      "category": "Movies",
+      "sky": "5252",
+      "channels": ["UK: TALKING PICTURES ◉"],
+      "epg": "sky:5252",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/talking-pictures-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TJC",
+      "category": "Shopping",
+      "sky": "1113",
+      "channels": ["UK: TJC ◉"],
+      "epg": "sky:1113",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tjc-the-jewellery-channel-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TLC",
+      "category": "Entertainment",
+      "sky": "5450",
+      "channels": ["UK: TLC 4K", "UK: TLC HEVC 4K", "UK: TLC HEVC HD"],
+      "epg": "sky:5450",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TNT Sports 1",
+      "category": "Sport",
+      "sky": "3625",
+      "channels": ["UK: TNT SPORTS 1 HEVC 4K", "NOW: TNT SPORT 1 ᴿᴬᵂ", "NOW: TNT SPORT 1 ᴴᴰ", "VIP: TNT SPORT 1 ᴴᴰ", "VIP: TNT SPORT 1 ᴴᴰ ʰᵉᵛᶜ", "VIP: TNT SPORTS 1 ᴿᴬᵂ ⁵⁰ FPS", "VIP: TNT SPORT 1 ᴿᴬᵂ", "VIP: TNT SPORT 1 ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: TNT SPORT 1 ᴿᴬᵂ ᴿᴬᵂ", "UK: TNT SPORTS 1 ᴴᴰ ◉", "UK: TNT SPORTS 1 ᴿᴬᵂ", "UK: TNT SPORTS 1 HEVC HD", "VIP: TNT SPORT 1 SD", "VIP: TNT SPORT 1 SD ʰᵉᵛᶜ", "VIP: TNT SPORT 1 SD ᴿᴬᵂ", "UK: TNT SPORTS 1 SD"],
+      "epg": "sky:3625",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tnt-sports-1-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TNT Sports 2",
+      "category": "Sport",
+      "sky": "3627",
+      "channels": ["UK: TNT SPORTS 2 HEVC 4K", "NOW: TNT SPORT 2 ᴿᴬᵂ", "NOW: TNT SPORT 2 ᴴᴰ", "VIP: TNT SPORT 2 ᴴᴰ", "VIP: TNT SPORT 2 ᴴᴰ ʰᵉᵛᶜ", "VIP: TNT SPORTS 2 ᴿᴬᵂ ⁵⁰ FPS", "VIP: TNT SPORT 2 ᴿᴬᵂ", "VIP: TNT SPORT 2 ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: TNT SPORT 2 ᴿᴬᵂ ᴿᴬᵂ", "UK: TNT SPORTS 2 ᴴᴰ ◉", "UK: TNT SPORTS 2 ᴿᴬᵂ", "UK: TNT SPORTS 2 HEVC HD", "VIP: TNT SPORT 2 SD", "VIP: TNT SPORT 2 SD ʰᵉᵛᶜ", "VIP: TNT SPORT 2 SD ᴿᴬᵂ", "UK: TNT SPORTS 2 SD"],
+      "epg": "sky:3627",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tnt-sports-2-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TNT Sports 3",
+      "category": "Sport",
+      "sky": "3629",
+      "channels": ["UK: TNT SPORTS 3 HEVC 4K", "NOW: TNT SPORT 3 ᴿᴬᵂ", "NOW: TNT SPORT 3 ᴴᴰ", "VIP: TNT SPORT 3 ᴴᴰ", "VIP: TNT SPORT 3 ᴴᴰ ʰᵉᵛᶜ", "VIP: TNT SPORTS 3 ᴿᴬᵂ ⁵⁰ FPS", "VIP: TNT SPORT 3 ᴿᴬᵂ", "VIP: TNT SPORT 3 ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: TNT SPORT 3 ᴿᴬᵂ ᴿᴬᵂ", "UK: TNT SPORTS 3 ᴴᴰ ◉", "UK: TNT SPORTS 3 ᴿᴬᵂ", "UK: TNT SPORTS 3 HEVC HD", "VIP: TNT SPORT 3 SD", "VIP: TNT SPORT 3 SD ʰᵉᵛᶜ", "VIP: TNT SPORT 3 SD ᴿᴬᵂ", "UK: TNT SPORTS 3 SD"],
+      "epg": "sky:3629",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tnt-sports-3-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TNT Sports 4",
+      "category": "Sport",
+      "sky": "4040",
+      "channels": ["UK: TNT SPORTS 4 HEVC 4K", "PRIME: TNT SPORTS 4 ᴿᴬᵂ", "NOW: TNT SPORTS 4 ᴿᴬᵂ", "NOW: TNT SPORTS 4 ᴴᴰ", "VIP: TNT SPORT 4 ᴴᴰ", "VIP: TNT SPORT 4 ᴴᴰ ʰᵉᵛᶜ", "VIP: TNT SPORTS 4 ᴿᴬᵂ ⁵⁰ FPS", "VIP: TNT SPORT 4 ᴿᴬᵂ", "VIP: TNT SPORT 4 ᴿᴬᵂ ʰᵉᵛᶜ", "VIP: TNT SPORT 4 ᴿᴬᵂ ᴿᴬᵂ", "UK: TNT SPORTS 4 ᴴᴰ ◉", "UK: TNT SPORTS 4 ᴿᴬᵂ", "UK: TNT SPORTS 4 HEVC HD", "VIP: TNT SPORT 4 SD", "VIP: TNT SPORT 4 SD ʰᵉᵛᶜ", "VIP: TNT SPORT 4 SD ᴿᴬᵂ", "UK: TNT SPORTS 4 SD"],
+      "epg": "sky:4040",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tnt-sports-4-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Together",
+      "category": "Documentaries",
+      "sky": "1872",
+      "channels": ["UK: TOGETHER ◉"],
+      "epg": "sky:1872",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/together-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TRT World",
+      "category": "",
+      "sky": "5071",
+      "channels": ["UK: TRT WORLD ◉"],
+      "epg": "sky:5071",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-world-tr.png"
+    },
+    {
+      "number": null,
+      "name": "TV Warehouse",
+      "category": "Entertainment",
+      "sky": "3632",
+      "channels": ["UK: TV WAREHOUSE ◉"],
+      "epg": "sky:3632",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tv-warehouse-uk.png"
+    },
+    {
+      "number": null,
+      "name": "TVC News",
+      "category": "News",
+      "sky": "5882",
+      "channels": ["UK: TVC NEWS ◉"],
+      "epg": "sky:5882",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-africa/tvc-news-afr.png"
+    },
+    {
+      "number": null,
+      "name": "UTV",
+      "category": "",
+      "sky": "6510",
+      "channels": ["UK: UTV 4K ◉", "IRL: UTV 4K ◉", "UK: UTV HD ◉", "IRL: UTV HD ◉"],
+      "regional": "region",
+      "epg": "sky:6510",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-tv-uk.png"
+    },
+    {
+      "number": null,
+      "name": "W",
+      "category": "",
+      "sky": "2617",
+      "channels": ["UK: WATCH HEVC 4K", "UK: W! - WATCH 4K ◉", "UK: WATCH HEVC HD"],
+      "epg": "sky:2617",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-and-w-uk.png"
+    },
+    {
+      "number": null,
+      "name": "W +1",
+      "category": "",
+      "sky": "2616",
+      "channels": ["UK: WATCH +1 ◉"],
+      "epg": "sky:2616",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-and-w-plus-uk.png"
+    },
+    {
+      "number": null,
+      "name": "Yesterday",
+      "category": "",
+      "sky": "2305",
+      "channels": ["UK: YESTERDAY ◉"],
+      "epg": "sky:2305",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/yesterday-uk.png"
+    },
+    {
+      "number": null,
+      "name": "5DRAMA",
+      "category": "",
+      "sky": "3028",
+      "channels": [],
+      "epg": "sky:3028",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "AAJ TAK",
+      "category": "",
+      "sky": "3255",
+      "channels": [],
+      "epg": "sky:3255",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Aastha",
+      "category": "",
+      "sky": "3594",
+      "channels": [],
+      "epg": "sky:3594",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Adult Channel",
+      "category": "",
+      "sky": "4195",
+      "channels": [],
+      "epg": "sky:4195",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Ahlebait TV",
+      "category": "",
+      "sky": "6765",
+      "channels": [],
+      "epg": "sky:6765",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Akaal Channel",
+      "category": "",
+      "sky": "5087",
+      "channels": [],
+      "epg": "sky:5087",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "APNA MA TV",
+      "category": "",
+      "sky": "3401",
+      "channels": [],
+      "epg": "sky:3401",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Arirang TV",
+      "category": "",
+      "sky": "1066",
+      "channels": [],
+      "epg": "sky:1066",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ARY Digital",
+      "category": "",
+      "sky": "4265",
+      "channels": [],
+      "epg": "sky:4265",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ARY World",
+      "category": "",
+      "sky": "1026",
+      "channels": [],
+      "epg": "sky:1026",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "B4U Movies",
+      "category": "",
+      "sky": "5703",
+      "channels": [],
+      "epg": "sky:5703",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "B4U Music",
+      "category": "",
+      "sky": "5708",
+      "channels": [],
+      "epg": "sky:5708",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Babenation",
+      "category": "",
+      "sky": "3400",
+      "channels": [],
+      "epg": "sky:3400",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "babes&brazzers",
+      "category": "",
+      "sky": "4197",
+      "channels": [],
+      "epg": "sky:4197",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Boomerang+1",
+      "category": "",
+      "sky": "5603",
+      "channels": [],
+      "epg": "sky:5603",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Cartoon Netwrk",
+      "category": "",
+      "sky": "5601",
+      "channels": [],
+      "epg": "sky:5601",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "CBeebies",
+      "category": "",
+      "sky": "2088",
+      "channels": [],
+      "epg": "sky:2088",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "",
+      "sky": "1202",
+      "channels": [],
+      "epg": "sky:1202",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "",
+      "sky": "1248",
+      "channels": [],
+      "epg": "sky:1248",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Channel 4",
+      "category": "",
+      "sky": "1246",
+      "channels": [],
+      "epg": "sky:1246",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Channel 4+1",
+      "category": "",
+      "sky": "1673",
+      "channels": [],
+      "epg": "sky:1673",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Channels 24",
+      "category": "",
+      "sky": "5520",
+      "channels": [],
+      "epg": "sky:5520",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Chl Line-up",
+      "category": "",
+      "sky": "1850",
+      "channels": [],
+      "epg": "sky:1850",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Christmas 24",
+      "category": "",
+      "sky": "4420",
+      "channels": [],
+      "epg": "sky:4420",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Christmas 24+",
+      "category": "",
+      "sky": "4421",
+      "channels": [],
+      "epg": "sky:4421",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "CHSTV",
+      "category": "",
+      "sky": "3815",
+      "channels": [],
+      "epg": "sky:3815",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "CN+1",
+      "category": "",
+      "sky": "5610",
+      "channels": [],
+      "epg": "sky:5610",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "COLORS",
+      "category": "",
+      "sky": "1372",
+      "channels": [],
+      "epg": "sky:1372",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "COLORS",
+      "category": "",
+      "sky": "3714",
+      "channels": [],
+      "epg": "sky:3714",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Colors Cineplex",
+      "category": "",
+      "sky": "1105",
+      "channels": [],
+      "epg": "sky:1105",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Colors Gujarati",
+      "category": "",
+      "sky": "1090",
+      "channels": [],
+      "epg": "sky:1090",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Colors Rishtey",
+      "category": "",
+      "sky": "3916",
+      "channels": [],
+      "epg": "sky:3916",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Comedy Cent+1",
+      "category": "",
+      "sky": "3802",
+      "channels": [],
+      "epg": "sky:3802",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Comedy Central",
+      "category": "",
+      "sky": "2510",
+      "channels": [],
+      "epg": "sky:2510",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Comedy Xtra",
+      "category": "",
+      "sky": "1813",
+      "channels": [],
+      "epg": "sky:1813",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Crime+Inv",
+      "category": "",
+      "sky": "1448",
+      "channels": [],
+      "epg": "sky:1448",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Cúla 4",
+      "category": "",
+      "sky": "1861",
+      "channels": [],
+      "epg": "sky:1861",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Deen TV",
+      "category": "",
+      "sky": "1235",
+      "channels": [],
+      "epg": "sky:1235",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Disc.Sci+1",
+      "category": "",
+      "sky": "1351",
+      "channels": [],
+      "epg": "sky:1351",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Discovery",
+      "category": "",
+      "sky": "2401",
+      "channels": [],
+      "epg": "sky:2401",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Disney+Cine",
+      "category": "",
+      "sky": "1190",
+      "channels": [],
+      "epg": "sky:1190",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "DM News English",
+      "category": "",
+      "sky": "1189",
+      "channels": [],
+      "epg": "sky:1189",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "E4",
+      "category": "",
+      "sky": "1628",
+      "channels": [],
+      "epg": "sky:1628",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Eman Channel",
+      "category": "",
+      "sky": "3111",
+      "channels": [],
+      "epg": "sky:3111",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "EWTN Catholic",
+      "category": "",
+      "sky": "3117",
+      "channels": [],
+      "epg": "sky:3117",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Faith World TV",
+      "category": "",
+      "sky": "4404",
+      "channels": [],
+      "epg": "sky:4404",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Film 4",
+      "category": "",
+      "sky": "1627",
+      "channels": [],
+      "epg": "sky:1627",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Film 4+1",
+      "category": "",
+      "sky": "1629",
+      "channels": [],
+      "epg": "sky:1629",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "G! Mystery+1",
+      "category": "",
+      "sky": "3771",
+      "channels": [],
+      "epg": "sky:3771",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Gemporia",
+      "category": "",
+      "sky": "1042",
+      "channels": [],
+      "epg": "sky:1042",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "GEO News",
+      "category": "",
+      "sky": "4407",
+      "channels": [],
+      "epg": "sky:4407",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "GEO TV",
+      "category": "",
+      "sky": "4110",
+      "channels": [],
+      "epg": "sky:4110",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Great! Xmas+1",
+      "category": "",
+      "sky": "3751",
+      "channels": [],
+      "epg": "sky:3751",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Great!Christmas",
+      "category": "",
+      "sky": "3643",
+      "channels": [],
+      "epg": "sky:3643",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "GTC Punjabi",
+      "category": "",
+      "sky": "1070",
+      "channels": [],
+      "epg": "sky:1070",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "HUM EUROPE",
+      "category": "",
+      "sky": "5205",
+      "channels": [],
+      "epg": "sky:5205",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "HUM News",
+      "category": "",
+      "sky": "1069",
+      "channels": [],
+      "epg": "sky:1069",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "i ON TV",
+      "category": "",
+      "sky": "4461",
+      "channels": [],
+      "epg": "sky:4461",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "IQRA Bangla",
+      "category": "",
+      "sky": "3914",
+      "channels": [],
+      "epg": "sky:3914",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "IQRA TV",
+      "category": "",
+      "sky": "6754",
+      "channels": [],
+      "epg": "sky:6754",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Islam Ch Urdu",
+      "category": "",
+      "sky": "5211",
+      "channels": [],
+      "epg": "sky:5211",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Islam Channel",
+      "category": "",
+      "sky": "3214",
+      "channels": [],
+      "epg": "sky:3214",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Islam TV",
+      "category": "",
+      "sky": "4403",
+      "channels": [],
+      "epg": "sky:4403",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ITV1",
+      "category": "",
+      "sky": "1061",
+      "channels": [],
+      "epg": "sky:1061",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ITV1+1",
+      "category": "",
+      "sky": "6365",
+      "channels": [],
+      "epg": "sky:6365",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ITV1+1",
+      "category": "",
+      "sky": "6145",
+      "channels": [],
+      "epg": "sky:6145",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "ITV1+1",
+      "category": "",
+      "sky": "6355",
+      "channels": [],
+      "epg": "sky:6355",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Jewellery Maker",
+      "category": "",
+      "sky": "3354",
+      "channels": [],
+      "epg": "sky:3354",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Kanshi TV",
+      "category": "",
+      "sky": "3753",
+      "channels": [],
+      "epg": "sky:3753",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "LEGEND XTRA",
+      "category": "",
+      "sky": "3605",
+      "channels": [],
+      "epg": "sky:3605",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "LEGEND XTRA+1",
+      "category": "",
+      "sky": "4502",
+      "channels": [],
+      "epg": "sky:4502",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Madani Chnl",
+      "category": "",
+      "sky": "4460",
+      "channels": [],
+      "epg": "sky:4460",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "More 4",
+      "category": "",
+      "sky": "3340",
+      "channels": [],
+      "epg": "sky:3340",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Mst Hve Ideas",
+      "category": "",
+      "sky": "1089",
+      "channels": [],
+      "epg": "sky:1089",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "MTA1 World",
+      "category": "",
+      "sky": "3202",
+      "channels": [],
+      "epg": "sky:3202",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "MTV",
+      "category": "",
+      "sky": "2501",
+      "channels": [],
+      "epg": "sky:2501",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Mystery X",
+      "category": "",
+      "sky": "1879",
+      "channels": [],
+      "epg": "sky:1879",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Nat Geo",
+      "category": "",
+      "sky": "1806",
+      "channels": [],
+      "epg": "sky:1806",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Nat Geo Wild",
+      "category": "",
+      "sky": "1847",
+      "channels": [],
+      "epg": "sky:1847",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NDTV World",
+      "category": "",
+      "sky": "1821",
+      "channels": [],
+      "epg": "sky:1821",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NHK World",
+      "category": "",
+      "sky": "3147",
+      "channels": [],
+      "epg": "sky:3147",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Nick Jr.",
+      "category": "",
+      "sky": "1857",
+      "channels": [],
+      "epg": "sky:1857",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Nickelodeon",
+      "category": "",
+      "sky": "1846",
+      "channels": [],
+      "epg": "sky:1846",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Noor TV",
+      "category": "",
+      "sky": "3715",
+      "channels": [],
+      "epg": "sky:3715",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NOW ROCK",
+      "category": "",
+      "sky": "3682",
+      "channels": [],
+      "epg": "sky:3682",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NOW XMAS",
+      "category": "",
+      "sky": "4505",
+      "channels": [],
+      "epg": "sky:4505",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NTD",
+      "category": "",
+      "sky": "3731",
+      "channels": [],
+      "epg": "sky:3731",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "NTV",
+      "category": "",
+      "sky": "4540",
+      "channels": [],
+      "epg": "sky:4540",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Panjab TV",
+      "category": "",
+      "sky": "1041",
+      "channels": [],
+      "epg": "sky:1041",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "PBC",
+      "category": "",
+      "sky": "1011",
+      "channels": [],
+      "epg": "sky:1011",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "PCNE Chinese",
+      "category": "",
+      "sky": "1140",
+      "channels": [],
+      "epg": "sky:1140",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Pitaara",
+      "category": "",
+      "sky": "1260",
+      "channels": [],
+      "epg": "sky:1260",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Politics Punjab",
+      "category": "",
+      "sky": "3421",
+      "channels": [],
+      "epg": "sky:3421",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "PTC PUNJABI",
+      "category": "",
+      "sky": "5715",
+      "channels": [],
+      "epg": "sky:5715",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "QTV Religious",
+      "category": "",
+      "sky": "1009",
+      "channels": [],
+      "epg": "sky:1009",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "QVC Christmas",
+      "category": "",
+      "sky": "3359",
+      "channels": [],
+      "epg": "sky:3359",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Really+1",
+      "category": "",
+      "sky": "1015",
+      "channels": [],
+      "epg": "sky:1015",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "revelation",
+      "category": "",
+      "sky": "3116",
+      "channels": [],
+      "epg": "sky:3116",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Rewind TV",
+      "category": "",
+      "sky": "1030",
+      "channels": [],
+      "epg": "sky:1030",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "RTÉ KIDSjr",
+      "category": "",
+      "sky": "1256",
+      "channels": [],
+      "epg": "sky:1256",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "RTÉ One",
+      "category": "",
+      "sky": "2816",
+      "channels": [],
+      "epg": "sky:2816",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "RTÉ2",
+      "category": "",
+      "sky": "1270",
+      "channels": [],
+      "epg": "sky:1270",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sangat",
+      "category": "",
+      "sky": "3355",
+      "channels": [],
+      "epg": "sky:3355",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sanskar",
+      "category": "",
+      "sky": "1100",
+      "channels": [],
+      "epg": "sky:1100",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sikh Channel",
+      "category": "",
+      "sky": "3650",
+      "channels": [],
+      "epg": "sky:3650",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Arts",
+      "category": "",
+      "sky": "1752",
+      "channels": [],
+      "epg": "sky:1752",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Atlantic",
+      "category": "",
+      "sky": "1412",
+      "channels": [],
+      "epg": "sky:1412",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Atlantic+1",
+      "category": "",
+      "sky": "1413",
+      "channels": [],
+      "epg": "sky:1413",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Christmas",
+      "category": "",
+      "sky": "4020",
+      "channels": [],
+      "epg": "sky:4020",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Comedy",
+      "category": "",
+      "sky": "1177",
+      "channels": [],
+      "epg": "sky:1177",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Crime",
+      "category": "",
+      "sky": "2207",
+      "channels": [],
+      "epg": "sky:2207",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Crime+1",
+      "category": "",
+      "sky": "4330",
+      "channels": [],
+      "epg": "sky:4330",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Documntrs",
+      "category": "",
+      "sky": "1127",
+      "channels": [],
+      "epg": "sky:1127",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky History",
+      "category": "",
+      "sky": "1875",
+      "channels": [],
+      "epg": "sky:1875",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Mix",
+      "category": "",
+      "sky": "1831",
+      "channels": [],
+      "epg": "sky:1831",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Nature",
+      "category": "",
+      "sky": "1194",
+      "channels": [],
+      "epg": "sky:1194",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky News",
+      "category": "",
+      "sky": "1404",
+      "channels": [],
+      "epg": "sky:1404",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky News Arabia",
+      "category": "",
+      "sky": "4645",
+      "channels": [],
+      "epg": "sky:4645",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky One",
+      "category": "",
+      "sky": "1402",
+      "channels": [],
+      "epg": "sky:1402",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Sci-Fi",
+      "category": "",
+      "sky": "2505",
+      "channels": [],
+      "epg": "sky:2505",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Sp Mix",
+      "category": "",
+      "sky": "4091",
+      "channels": [],
+      "epg": "sky:4091",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Sp News",
+      "category": "",
+      "sky": "1314",
+      "channels": [],
+      "epg": "sky:1314",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Witness",
+      "category": "",
+      "sky": "2201",
+      "channels": [],
+      "epg": "sky:2201",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Sky Witness+1",
+      "category": "",
+      "sky": "2205",
+      "channels": [],
+      "epg": "sky:2205",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY MAX",
+      "category": "",
+      "sky": "4046",
+      "channels": [],
+      "epg": "sky:4046",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY MAX",
+      "category": "",
+      "sky": "2603",
+      "channels": [],
+      "epg": "sky:2603",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY MAX 2",
+      "category": "",
+      "sky": "5431",
+      "channels": [],
+      "epg": "sky:5431",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY SAB",
+      "category": "",
+      "sky": "3631",
+      "channels": [],
+      "epg": "sky:3631",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY TV",
+      "category": "",
+      "sky": "4045",
+      "channels": [],
+      "epg": "sky:4045",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "SONY TV",
+      "category": "",
+      "sky": "2601",
+      "channels": [],
+      "epg": "sky:2601",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Star Bharat",
+      "category": "",
+      "sky": "3608",
+      "channels": [],
+      "epg": "sky:3608",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Star Gold",
+      "category": "",
+      "sky": "4047",
+      "channels": [],
+      "epg": "sky:4047",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Star Gold",
+      "category": "",
+      "sky": "3613",
+      "channels": [],
+      "epg": "sky:3613",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Star Plus",
+      "category": "",
+      "sky": "5300",
+      "channels": [],
+      "epg": "sky:5300",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Star Plus",
+      "category": "",
+      "sky": "1771",
+      "channels": [],
+      "epg": "sky:1771",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "STV",
+      "category": "",
+      "sky": "1168",
+      "channels": [],
+      "epg": "sky:1168",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "STV",
+      "category": "",
+      "sky": "4055",
+      "channels": [],
+      "epg": "sky:4055",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Takbeer TV",
+      "category": "",
+      "sky": "4408",
+      "channels": [],
+      "epg": "sky:4408",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TBN UK",
+      "category": "",
+      "sky": "3109",
+      "channels": [],
+      "epg": "sky:3109",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Television X",
+      "category": "",
+      "sky": "4192",
+      "channels": [],
+      "epg": "sky:4192",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TG4",
+      "category": "",
+      "sky": "4034",
+      "channels": [],
+      "epg": "sky:4034",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TLC",
+      "category": "",
+      "sky": "3812",
+      "channels": [],
+      "epg": "sky:3812",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TLC+1",
+      "category": "",
+      "sky": "5451",
+      "channels": [],
+      "epg": "sky:5451",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TNTSBox Off",
+      "category": "",
+      "sky": "1210",
+      "channels": [],
+      "epg": "sky:1210",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TNTSBox Off 2HD",
+      "category": "",
+      "sky": "1099",
+      "channels": [],
+      "epg": "sky:1099",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Travelxp",
+      "category": "",
+      "sky": "1226",
+      "channels": [],
+      "epg": "sky:1226",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TRT World",
+      "category": "",
+      "sky": "5237",
+      "channels": [],
+      "epg": "sky:5237",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TRUE CRIME",
+      "category": "",
+      "sky": "3352",
+      "channels": [],
+      "epg": "sky:3352",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TRUE CRIME X",
+      "category": "",
+      "sky": "3617",
+      "channels": [],
+      "epg": "sky:3617",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TRUE CRIME+1",
+      "category": "",
+      "sky": "3602",
+      "channels": [],
+      "epg": "sky:3602",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TV One",
+      "category": "",
+      "sky": "5426",
+      "channels": [],
+      "epg": "sky:5426",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "TVX 40+",
+      "category": "",
+      "sky": "1031",
+      "channels": [],
+      "epg": "sky:1031",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "U&Alibi",
+      "category": "",
+      "sky": "2303",
+      "channels": [],
+      "epg": "sky:2303",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "U&Dave",
+      "category": "",
+      "sky": "2306",
+      "channels": [],
+      "epg": "sky:2306",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "U&Dave Ja Vu",
+      "category": "",
+      "sky": "2320",
+      "channels": [],
+      "epg": "sky:2320",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "U&Gold",
+      "category": "",
+      "sky": "2304",
+      "channels": [],
+      "epg": "sky:2304",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "U&Yesterday+1",
+      "category": "",
+      "sky": "2615",
+      "channels": [],
+      "epg": "sky:2615",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Xpanded TV",
+      "category": "",
+      "sky": "4191",
+      "channels": [],
+      "epg": "sky:4191",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "XXX Girl Girl",
+      "category": "",
+      "sky": "1029",
+      "channels": [],
+      "epg": "sky:1029",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Zee Cinema",
+      "category": "",
+      "sky": "2608",
+      "channels": [],
+      "epg": "sky:2608",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Zee Punjabi",
+      "category": "",
+      "sky": "1188",
+      "channels": [],
+      "epg": "sky:1188",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Zee TV",
+      "category": "",
+      "sky": "1016",
+      "channels": [],
+      "epg": "sky:1016",
+      "logo": ""
+    },
+    {
+      "number": null,
+      "name": "Zee TV",
+      "category": "",
+      "sky": "2607",
+      "channels": [],
+      "epg": "sky:2607",
+      "logo": ""
+    }
+  ]
+}

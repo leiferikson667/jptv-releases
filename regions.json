@@ -1,0 +1,154 @@
+{
+  "note": "Sine's regions (item 519): the Sky channel list a Sky box in each region uses (bouquet/sub-bouquet) and the channel keys that show a provider has that region's channels. Only regions found on the provider are offered.",
+  "regions": [
+    {
+      "name": "STV Central",
+      "group": "Scotland",
+      "list": "4102/37",
+      "channels": [
+        "stv",
+        "stvcentral",
+        "stvglasgow",
+        "stvedinburgh"
+      ]
+    },
+    {
+      "name": "STV North",
+      "group": "Scotland",
+      "list": "4102/35",
+      "channels": [
+        "stvnorth",
+        "stvaberdeen",
+        "stvdundee"
+      ]
+    },
+    {
+      "name": "ITV Border Scotland",
+      "group": "Scotland",
+      "list": "4102/36",
+      "channels": [
+        "itvborderscotland",
+        "itv1borderscotland"
+      ]
+    },
+    {
+      "name": "ITV London",
+      "group": "England",
+      "list": "4101/1",
+      "channels": [
+        "itvlondon",
+        "itv1london"
+      ]
+    },
+    {
+      "name": "ITV Granada",
+      "group": "England",
+      "list": "4101/7",
+      "channels": [
+        "itvgranada",
+        "itv1granada"
+      ]
+    },
+    {
+      "name": "ITV Anglia East",
+      "group": "England",
+      "list": "4101/2",
+      "channels": [
+        "itvangliaeast",
+        "itv1angliaeast"
+      ]
+    },
+    {
+      "name": "ITV Anglia West",
+      "group": "England",
+      "list": "4101/25",
+      "channels": [
+        "itvangliatvwest",
+        "itvangliawest",
+        "itv1angliawest"
+      ]
+    },
+    {
+      "name": "ITV Central East",
+      "group": "England",
+      "list": "4101/20",
+      "channels": [
+        "itvcentraleast",
+        "itv1centraleast"
+      ]
+    },
+    {
+      "name": "ITV Central West",
+      "group": "England",
+      "list": "4101/3",
+      "channels": [
+        "itvcentralwest",
+        "itv1centralwest"
+      ]
+    },
+    {
+      "name": "ITV Meridian",
+      "group": "England",
+      "list": "4101/5",
+      "channels": [
+        "itvmeridian",
+        "itv1meridian"
+      ]
+    },
+    {
+      "name": "ITV Tyne Tees",
+      "group": "England",
+      "list": "4101/13",
+      "channels": [
+        "itvtynetees",
+        "itv1tynetees"
+      ]
+    },
+    {
+      "name": "ITV Westcountry",
+      "group": "England",
+      "list": "4101/6",
+      "channels": [
+        "itvwestcountry",
+        "itvwestcountrywest",
+        "itvwestcountrysouthwest",
+        "itv1westcountry"
+      ]
+    },
+    {
+      "name": "ITV Yorkshire",
+      "group": "England",
+      "list": "4101/8",
+      "channels": [
+        "itvyorkshire",
+        "itv1yorkshire"
+      ]
+    },
+    {
+      "name": "ITV Wales",
+      "group": "Wales",
+      "list": "4104/32",
+      "channels": [
+        "itvwales",
+        "itv1wales"
+      ]
+    },
+    {
+      "name": "UTV",
+      "group": "Northern Ireland",
+      "list": "4104/33",
+      "channels": [
+        "utv"
+      ]
+    },
+    {
+      "name": "ITV Channel Islands",
+      "group": "Channel Islands",
+      "list": "4104/34",
+      "channels": [
+        "itvchannelislands",
+        "itv1channelislands"
+      ]
+    }
+  ]
+}

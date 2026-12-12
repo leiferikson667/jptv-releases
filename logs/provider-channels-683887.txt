@@ -1,4 +1,4 @@
-JPTV provider channel list · Sun 6 Dec 2026, 07:42
+JPTV provider channel list · Sat 12 Dec 2026, 12:01
 95 live categories, 3317 channels.
 [LIVE SPORTS READS] = a PPV / event category Live Sports reads itself; [RADIO: SKIPPED] = never looked at.
 Other categories count for Live Sports only through your TV guide (their channels' listings) or a club's own channel.
@@ -1913,60 +1913,60 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| MAX PPV (101)   [LIVE SPORTS READS] ==
   ####### MAX PPV #######
-  ENDED | WESTERN SYDNEY WANDERERS - PERTH GLORY | Sat 05 Dec 08:40 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 1
-  ENDED | INNSBRUCK | TWO-MAN BOBSLEIGH | Sat 05 Dec 10:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 2
-  ENDED | TRONDHEIM | WOMEN'S 5KM MASS START | Sat 05 Dec 08:24 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 3
-  ENDED | TRONDHEIM | SPRINT FREESTYLE | Sat 05 Dec 11:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 4
-  ENDED | BEIJING | BIG AIR | Sat 05 Dec 10:20 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 5
-  ENDED | MULTIVIEW | Sat 05 Dec 14:45 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 6
-  ENDED | HOCHFILZEN | WOMEN'S PURSUIT | Sat 05 Dec 11:09 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 7
-  ENDED | TRONDHEIM | MEN'S 10KM MASS START | Sat 05 Dec 10:39 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 8
-  ENDED | CHELSEA - LIVERPOOL | Sat 05 Dec 11:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 9
-  ENDED | WISLA | WOMEN'S HS 134 | Sat 05 Dec 11:35 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 10
-  ENDED | INNSBRUCK | WOMEN'S MONOBOB  | Sat 05 Dec 12:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 11
-  ENDED | HOCHFILZEN | MEN'S PURSUIT | Sat 05 Dec 13:23 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 12
-  ENDED | UK CHAMPIONSHIP | Sat 05 Dec 13:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 13
-  ENDED | INNSBRUCK | WOMEN'S MONOBOB | Sat 05 Dec 14:05 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 14
-  ENDED | ABU DHABI KNIGHT RIDERS - GULF GIANTS | Sat 05 Dec 14:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 15
-  ENDED | TRONDHEIM | MEN'S HS 102 | Sat 05 Dec 14:05 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 16
-  ENDED | WISLA | MEN'S HS 134 | Sat 05 Dec 14:45 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 17
-  ENDED | GLOUCESTER RUGBY - NEWCASTLE RED BULLS | Sat 05 Dec 14:50 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 18
-  ENDED | CHELSEA - LIVERPOOL | XTRA TIME | Sat 05 Dec 14:57 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 19
-  ENDED | HARLEQUINS - LEICESTER TIGERS | Sat 05 Dec 15:01 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 20
-  ENDED | TRONDHEIM | WOMEN'S HS 102 | Sat 05 Dec 15:20 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 21
-  ENDED | UFC FIGHT NIGHT | ADESANYA - KOPYLOV | Sat 05 Dec 18:07 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 22
-  ENDED | DOVER ATHLETIC - LEICESTER CITY | Sat 05 Dec 16:59 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 23
-  ENDED | CHANG BINGYU - JUDD TRUMP | Sat 05 Dec 12:59 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 24
-  ENDED | BEAVER CREEK | MEN'S SUPER-G | Sat 05 Dec 17:15 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 25
-  ENDED | SARACENS - NORTHAMPTON SAINTS | Sat 05 Dec 17:09 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 26
-  ENDED | ZHANG ANDA - WU YIZE | Sat 05 Dec 18:59 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 27
-  ENDED | BARROW - KIDDERMINSTER HARRIERS | Sat 05 Dec 19:32 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 28
-  ENDED | NAPOLI - LECCE | Sat 05 Dec 19:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 29
-  ENDED | WELLINGTON PHOENIX - ADELAIDE UNITED | Sun 06 Dec 01:55 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 30
-  ENDED | MYLIN | PARALLEL GIANT SLALOM | Sun 06 Dec 03:49 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 31
-  LIVE | SYDNEY FC - MELBOURNE VICTORY | Sun 06 Dec 05:55 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 32
-  LIVE | VALENCIA MARATHON  | Sun 06 Dec 07:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 33
-  NEXT | TRONDHEIM | MEN'S HS 102 | Sun 06 Dec 08:15 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 34
-  NEXT | TRONDHEIM | MEN'S HS 138 | Sun 06 Dec 08:20 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 35
-  NEXT | INNSBRUCK | TWO-WOMAN BOBSLEIGH | Sun 06 Dec 09:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 36
-  NEXT | TRONDHEIM | MEN'S SKIATHLON | Sun 06 Dec 09:15 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 37
-  NEXT | MI EMIRATES - SHARJAH WARRIORZ | Sun 06 Dec 09:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 38
-  NEXT | HOCHFILZEN | WOMEN'S RELAY | Sun 06 Dec 09:45 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 39
-  NEXT | TRONDHEIM | WOMEN'S SKIATHLON | Sun 06 Dec 11:15 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 40
-  NEXT | LOUGHBOROUGH LIGHTNING - EXETER CHIEFS | Sun 06 Dec 12:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 41
-  NEXT | SALISBURY - BLACKPOOL | Sun 06 Dec 12:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 42
-  NEXT | HOCHFILZEN | MEN'S RELAY | Sun 06 Dec 12:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 43
-  NEXT | SUPERPRESTIGE | RUDDERVOORDE | Sun 06 Dec 12:37 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 44
-  NEXT | TRONDHEIM | MEN'S 10KM GUNDERSEN | Sun 06 Dec 12:40 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 45
-  NEXT | WISLA | MEN'S HS 134 | Sun 06 Dec 12:55 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 46
-  NEXT | UK CHAMPIONSHIP | Sun 06 Dec 13:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 47
-  NEXT | INNSBRUCK | FOUR-MAN BOBSLEIGH | Sun 06 Dec 13:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 48
-  NEXT | AFC FYLDE - LUTON TOWN | Sun 06 Dec 14:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 49
-  NEXT | DESERT VIPERS - DUBAI CAPITALS | Sun 06 Dec 14:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 50
-  NEXT | CREWE ALEXANDRA - PLYMOUTH ARGYLE | Sun 06 Dec 14:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 51
-  NEXT | BEAVER CREEK | MEN'S GIANT SLALOM | Sun 06 Dec 16:45 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 52
-  NEXT | PLYMOUTH PARKWAY - BARNET | Sun 06 Dec 17:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 53
-  NEXT | AC MILAN - PARMA | Sun 06 Dec 19:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 54
+  LIVE | AUSTRALIA - NEW ZEALAND  | Thu 10 Dec 02:17 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 1
+  NEXT | VAL THORENS | SKI CROSS | Thu 10 Dec 11:15 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 2
+  NEXT | LE GRAND BORNAND | WOMEN'S SPRINT | Thu 10 Dec 12:20 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 3
+  NEXT | SHOOT OUT | Thu 10 Dec 13:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 4
+  NEXT | DUBAI CAPITALS - GULF GIANTS | Thu 10 Dec 14:00 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 5
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 6
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 7
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 8
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 9
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 10
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 11
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 12
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 13
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 14
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 15
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 16
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 17
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 18
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 19
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 20
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 21
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 22
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 23
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 24
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 25
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 26
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 27
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 28
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 29
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 30
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 31
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 32
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 33
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 34
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 35
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 36
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 37
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 38
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 39
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 40
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 41
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 42
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 43
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 44
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 45
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 46
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 47
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 48
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 49
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 50
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 51
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 52
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 53
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 54
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 55
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 56
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MAX PPV 57
@@ -2049,7 +2049,7 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| LIVE FOOTBALL PPV (35)   [LIVE SPORTS READS] ==
   ##### LIVE FOOTBALL PPV #####
-  Live Football 01 : Dover  v Leicester 17:15pm uk
+  Live Football 01 : Chelsea v  London City 12:45 pm
   Live Football 02 : Barrow vs Kidderminster  20:00 pm
   Live Football 03 : Georgia vs Hungary 17:00 pm
   Live Football 04 : Portugal vs Denmark 19:45 pm
@@ -2086,7 +2086,7 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| APPLE TV F1 PPV (21) ==
   #### APPLE TV F1 PPV ####
-  NEXT | ABU DHABI: RACE | Sun 06 Dec 11:50 UTC (UK) | 8K EXCLUSIVE | UK: APPLE TV F1 PPV 1
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: APPLE TV F1 PPV 1
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: APPLE TV F1 PPV 2
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: APPLE TV F1 PPV 3
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: APPLE TV F1 PPV 4
@@ -2146,67 +2146,67 @@ Other categories count for Live Sports only through your TV guide (their channel
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 6
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 7
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 8
-  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 9
-  Next | Zambia U17 vs. Eswatini U17 | COSAFA U17 Girls Championship - Africa | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 10
-  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 11
-  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 12
-  Next | Girls | Day 3 | CAF African Schools Football Championship - COSAFA Qualifiers | 2026-12-06 | 08:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 13
-  Next | Boys | Day 3 | CAF African Schools Football Championship - COSAFA Qualifiers | 2026-12-06 | 09:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 14
-  Next | Esperanca vs. Atletic Escaldes | 1a Divisió - Andorra | 2026-12-06 | 10:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 15
-  Next | Forever Girls vs. Kamonyi WFC | Women's Super League - Rwanda | 2026-12-06 | 10:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 16
-  Next | IAA SC vs. Stand United FC | Championship League - Tanzania | 2026-12-06 | 11:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 17
-  Next | Genoa vs. Torino | Lega Serie A | 2026-12-06 | 11:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 18
-  Next | Police WFC vs. Rayon Sports WFC | Women's Super League - Rwanda | 2026-12-06 | 12:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 19
-  Next | KF Iliria vs. KS Korabi | 1st Division - Albania | 2026-12-06 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 20
-  Next | KS Pogradeci vs. FK Kukësi | 1st Division - Albania | 2026-12-06 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 21
-  Next | KF Oriku vs. KF Besa | 1st Division - Albania | 2026-12-06 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 22
-  Next | KF Sopoti vs. KS Burreli | 1st Division - Albania | 2026-12-06 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 23
-  Next | Palm City vs. Dibba Al Fujairah | Division 1 - UAE | 2026-12-06 | 12:40 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 24
-  Next | Al Bataeh vs. Dubai City | Division 1 - UAE | 2026-12-06 | 12:40 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 25
-  Next | Bney Sakhnin vs. Beitar Tubruk | Liga Noar Leumit U18 - Israel | 2026-12-06 | 12:45 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 26
-  Next | Ekhaya FC vs. Mighty Wanderers | FDH Bank Premiership - Malawi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 27
-  Next | Olympic Star vs. Kayanza United | Ligue A - Burundi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 28
-  Next | Dedza Dynamos FC vs. MAFCO FC | FDH Bank Premiership - Malawi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 29
-  Next | Musongati vs. Aigle Noir | Ligue A - Burundi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 30
-  Next | Silver Strikers vs. Civil Service United | FDH Bank Premiership - Malawi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 31
-  Next | Never Give Up vs. Bumamuru | Ligue A - Burundi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 32
-  Next | Le Messager vs. Rukinzo | Ligue A - Burundi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 33
-  Next | Chitipa United vs. Red Lions | FDH Bank Premiership - Malawi | 2026-12-06 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 34
-  Next | Lazio vs. Atalanta | Lega Serie A | 2026-12-06 | 14:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 35
-  Next | Folgore vs. Cosmos | Campionato - San Marino | 2026-12-06 | 14:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 36
-  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 37
-  Next | PPL Miami - Day 4 | Pro Padel League | 2026-12-06 | 14:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 38
-  Next | Mozambique U17 vs. Zimbabwe U17 | COSAFA U17 Girls Championship - Africa | 2026-12-06 | 16:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 39
-  Next | KF Tirana vs. FK Partizani | Superliga - Albania | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 40
-  Next | AS FAN vs. JS Tahoua | Niger Super Ligue 1 - Niger | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 41
-  Next | Flamurtari FC vs. KS Kastrioti | 1st Division - Albania | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 42
-  Next | Buffles FC v Hodio FC | Championnat National - Benin | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 43
-  Next | Bristol Flyers vs. Surrey 89ers | Super League Basketball | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 44
-  Next | KF Egnatia vs. KF Laçi | Superliga - Albania | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 45
-  Next | Damissa FC vs. Espoir FC | Championnat National - Benin | 2026-12-06 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 46
-  Next | AS Maaya vs. Majestic FC | Ligue 1 - Burkina Faso | 2026-12-06 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 47
-  Next | AS Douanes vs. US Forces Armées | Ligue 1 - Burkina Faso | 2026-12-06 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 48
-  Next | Sheffield Sharks v Newcastle Eagles | Super League Basketball | 2026-12-06 | 16:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 49
-  Next | AS Kayes vs. Binga FC | Première Division - Mali | 2026-12-06 | 16:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 50
-  Next | Kamboi Eagles vs. Bhantal FC | Premier League - Sierra Leone | 2026-12-06 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 51
-  Next | Ports Authority FC vs. Western United FC | Premier League - Sierra Leone | 2026-12-06 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 52
-  Next | Star Sport Academy vs. Waterloo FC | Premier League - Sierra Leone | 2026-12-06 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 53
-  Next | FC Kallon vs. Bo Rangers | Premier League - Sierra Leone | 2026-12-06 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 54
-  Next | Redstall vs. Brankaer | Top Tier | 2026-12-06 | 16:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 55
-  Next | Juventus vs. Udinese | Lega Serie A | 2026-12-06 | 17:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 56
-  Next | Thunder Bay, ON - Day 6 - Men’s Final | Grand Slam of Curling | 2026-12-06 | 17:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 57
-  Next | Cheshire Phoenix vs. Liverpool | Super League Basketball | 2026-12-06 | 17:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 58
-  Next | Paget Lions vs. PHC Zebras | Premier League - Bermuda | 2026-12-06 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 59
-  Next | MLTT - Week 7: New York Slice vs. Princeton Revolution | Major League Table Tennis | 2026-12-06 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 60
-  Next | St. George's Colts vs. Somerset Trojans | Premier League - Bermuda | 2026-12-06 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 61
-  Next | Leo Victor vs. Inter Moengotapoe | Major League - Suriname | 2026-12-06 | 19:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 62
-  Next | Milan vs. Parma | Lega Serie A | 2026-12-06 | 19:45 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 63
-  Next | Thunder Bay, ON - Day 6 - Women’s Final | Grand Slam of Curling | 2026-12-06 | 21:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 64
-  Next | Final: 2nd Leg | Barquisimeto SC vs. Deportivo Lara | Segunda División - Venezuela | 2026-12-06 | 22:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 65
-  Next | Robinhood vs. Transvaal | Major League - Suriname | 2026-12-06 | 22:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 66
-  Next | One Love FC vs. Wolues FC | National League - British Virgin Islands | 2026-12-06 | 22:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 67
-  Next | MLTT - Week 7: Texas Smash vs. Bay Area Blasters | Major League Table Tennis | 2026-12-06 | 22:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 68
-  Next | Devonshire Cougars vs. Dandy Town Hornets | Premier League - Bermuda | 2026-12-06 | 22:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 69
+  Next | RWS Superfight: Mungkornlek vs. Petchsila | Rajadamnern World Series Muay Thai | 2026-12-12 | 12:10 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 9
+  Next | KF Bylis vs. KF Iliria | 1st Division - Albania | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 10
+  Next | KS Kastrioti vs. KF Sopoti | 1st Division - Albania | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 11
+  Next | Mighty Wanderers vs. Mitundu Baptist FC | FDH Bank Premiership - Malawi | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 12
+  Next | Dessie vs. Menge | Higher League - Ethiopia | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 13
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 14
+  Next | KS Burreli vs. KF Oriku | 1st Division - Albania | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 15
+  Next | Blue Eagles vs. Dedza Dynamos FC | FDH Bank Premiership - Malawi | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 16
+  Next | KF Laçi vs. KF Tirana | Superliga - Albania | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 17
+  Next | MAFCO FC vs. Karonga United | FDH Bank Premiership - Malawi | 2026-12-12 | 12:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 18
+  Next | Dubai City vs. Al Orooba | Division 1 - UAE | 2026-12-12 | 12:40 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 19
+  Next | Dibba Al Fujairah vs. Fujairah | Division 1 - UAE | 2026-12-12 | 12:40 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 20
+  Next | Al Ittifaq vs. Forte Virtus | Division 1 - UAE | 2026-12-12 | 12:45 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 21
+  Next | Transit Camp FC vs. Kigamboni United FC | Championship League - Tanzania | 2026-12-12 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 22
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 23
+  Next | Inter Club vs. AS BNG | Championnat National Direct Ligue 1 | 2026-12-12 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 24
+  Next | Rayon Sports WFC vs. APR WFC | Women's Super League - Rwanda | 2026-12-12 | 13:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 25
+  Next | JCSA Board of Directors Cup | Riyadh Season Horse Racing | 2026-12-12 | 13:05 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 26
+  Next | LDF FC vs. Matlama FC | Premier League - Lesotho | 2026-12-12 | 13:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 27
+  Next | Al Wahda vs. Al Taliya | First Division League - Oman | 2026-12-12 | 13:50 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 28
+  Next | Final | Zambia U17 vs. Malawi U17 | COSAFA U17 Girls Championship - Africa | 2026-12-12 | 14:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 29
+  Next | Panthères FC vs. USS Kraké | Championnat National - Benin | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 30
+  Next | JS Talangaï vs. Étoile du Congo | Championnat National Direct Ligue 1 | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 31
+  Next | USS Berkane vs. Phoenix Marrakesh | Championnat Féminine D1 - Morocco | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 32
+  Next | AF Elbasani vs. KF Skënderbeu | Superliga - Albania | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 33
+  Next | Loto Popo FC vs. ASVO FC | Championnat National - Benin | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 34
+  Next | Yeka vs. Debre Birhan | Higher League - Ethiopia | 2026-12-12 | 15:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 35
+  Next | ASFA Yennenga vs. RC Kadiogo | Ligue 1 - Burkina Faso | 2026-12-12 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 36
+  Next | US Comoé vs. AS Maaya | Ligue 1 - Burkina Faso | 2026-12-12 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 37
+  Next | Majestic FC vs. Salitas FC | Ligue 1 - Burkina Faso | 2026-12-12 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 38
+  Next | Vitesse FC vs. Rahimo FC | Ligue 1 - Burkina Faso | 2026-12-12 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 39
+  Next | US Forces Armées vs. FocuSport FC | Ligue 1 - Burkina Faso | 2026-12-12 | 15:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 40
+  Next | Djoliba AC vs. ASKO | Première Division - Mali | 2026-12-12 | 16:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 41
+  Next | US Bougouba vs. FC Diarra | Première Division - Mali | 2026-12-12 | 16:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 42
+  Next | Bivol vs. Smith & Soro vs. Liddard | Matchroom Boxing | 2026-12-12 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 43
+  Next | Western United FC vs. Star Sport Academy | Premier League - Sierra Leone | 2026-12-12 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 44
+  Next | Bullom Stars FC vs. FC Kallon | Premier League - Sierra Leone | 2026-12-12 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 45
+  Next | Wusum Stars FC vs. Waterloo FC | Premier League - Sierra Leone | 2026-12-12 | 16:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 46
+  Next | Texas A&M @ Nebraska | NCAA Women's Basketball | 2026-12-12 | 17:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 47
+  Next | GLORY Collision 10: Prelims (Free to Watch) | GLORY Collision 10 | 2026-12-12 | 17:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 48
+  Next | Lecce vs. Sassuolo | Lega Serie A | 2026-12-12 | 17:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 49
+  Next | Challenger Cup | Palmeiras vs. Mamelodi Sundowns FC | FIFA Intercontinental Cup™ | 2026-12-12 | 17:15 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 50
+  Next | KF Teuta vs. FC Dinamo | Superliga - Albania | 2026-12-12 | 17:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 51
+  Next | Proven Girls SC vs. Federal United FC | Jamaica Women's Premier League | 2026-12-12 | 18:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 52
+  Next | Afrique Football Elite vs.Onze Créateurs | Première Division - Mali | 2026-12-12 | 18:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 53
+  Next | Derby Académie vs. AS Real | Première Division - Mali | 2026-12-12 | 18:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 54
+  Next | YMSC vs. Devonshire Cougars | Premier League - Bermuda | 2026-12-12 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 55
+  Next | AS FAR vs. Naegohyang Women's FC | FIFA Women's Champions Cup 2026™ | 2026-12-12 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 56
+  Next | Como vs. Bologna | Lega Serie A | 2026-12-12 | 19:45 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 57
+  Next | Wi-Fi United FC vs. Mile Gully FC | Jamaica Women's Premier League | 2026-12-12 | 20:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 58
+  Next | Jets @ Wild | NHL.TV | 2026-12-12 | 20:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 59
+  Next | River Plate Aruba vs. Sporting Aruba | Division di Honor - Aruba | 2026-12-12 | 22:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 60
+  Next | Centro Barber vs. Banda Abou | Promé Divishon - Curaçao | 2026-12-12 | 23:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 61
+  Next | Women's Volleyball Championship - Regional Final: Florida vs. Pittsburgh | NCAA Division I Women's Volleyball | 2026-12-12 | 23:30 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 62
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 63
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 64
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 65
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 66
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 67
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 68
+  NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 69
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 70
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 71
   NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 72
@@ -2385,18 +2385,18 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| NATIONAL LEAGUE PPV (39)   [LIVE SPORTS READS] ==
   #### NATIONAL LEAGUE PPV ####
-  National League 1 | Gateshead vs Hornchurch // UK Sat 5 Dec 12:30pm // ET Sat 5 Dec 7:30am
-  National League 2 | Southend vs Harrogate // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 3 | Aldershot vs Forest Green // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 4 | Solihull Moors vs Eastleigh // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 5 | Tamworth vs Altrincham // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 6 | Yeovil vs Hartlepool // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 7 | Worthing vs Boston // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 8 | Dagenham & Redbridge vs Folkestone Invicta // UK Sat 5 Dec 3:00pm // ET Sat 5 Dec 10:00am
-  National League 9 | Carlisle vs Sutton // UK Sat 28 Nov 3:00pm // ET Sat 28 Nov 10:00am
-  National League 10 | Hornchurch vs Solihull Moors // UK Sat 28 Nov 3:00pm // ET Sat 28 Nov 10:00am
-  National League 11 | Salisbury vs Dagenham & Redbridge // UK Sat 28 Nov 3:00pm // ET Sat 28 Nov 10:00am
-  National League 12 | Hartlepool vs Southend // UK Sat 28 Nov 5:30pm // ET Sat 28 Nov 12:30pm
+  National League 1 | Boreham Wood vs Sutton // UK Tue 8 Dec 7:00pm // ET Tue 8 Dec 2:00pm
+  National League 2 | Southend vs Boston // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 3 | Eastleigh vs Hornchurch // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 4 | Solihull Moors vs Worthing // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 5 | Aldershot vs Altrincham // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 6 | Kidderminster vs Carlisle // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 7 | Hartlepool vs Forest Green // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 8 | Harrogate vs Woking // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 9 | South Shields vs Scarborough // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 10 | Hereford vs Buxton // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 11 | Horsham vs Torquay // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
+  National League 12 | Dagenham & Redbridge vs Dorking // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
   National League 12 | Boston vs Scunthorpe // UK Sat 31 Oct 5:30pm // ET Sat 31 Oct 1:30pm
   National League 13 | Maidstone United vs Ebbsfleet United // UK Tue 27 Oct 7:45pm // ET Tue 27 Oct 3:45pm
   National League 14 | Morecambe vs Darlington // UK Tue 27 Oct 7:45pm // ET Tue 27 Oct 3:45pm
@@ -2507,18 +2507,18 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ (37)   [LIVE SPORTS READS] ==
   ####### EPL PPV ⱽᴵᴾ #######
-  EPL 01: 14:00 Everton vs Fulham
-  EPL 01: 14:00 Everton vs Fulham
-  EPL 01: 14:00 Everton vs Fulham
-  EPL 02: 14:00 Newcastle United vs Sunderland
-  EPL 02: 14:00 Newcastle United vs Sunderland
-  EPL 02: 14:00 Newcastle United vs Sunderland
-  EPL 03: 16:30 Tottenham Hotspur vs Arsenal
-  EPL 03: 16:30 Tottenham Hotspur vs Arsenal
-  EPL 03: 16:30 Tottenham Hotspur vs Arsenal
-  EPL 04:
-  EPL 04:
-  EPL 04:
+  EPL 01: 15:00 Fulham vs Brentford
+  EPL 01: 15:00 Fulham vs Brentford
+  EPL 01: 15:00 Fulham vs Brentford
+  EPL 02: 15:00 Ipswich Town vs Newcastle United
+  EPL 02: 15:00 Ipswich Town vs Newcastle United
+  EPL 02: 15:00 Ipswich Town vs Newcastle United
+  EPL 03: 15:00 Liverpool vs Leeds United
+  EPL 03: 15:00 Liverpool vs Leeds United
+  EPL 03: 15:00 Liverpool vs Leeds United
+  EPL 04: 17:30 Manchester City vs Chelsea
+  EPL 04: 17:30 Manchester City vs Chelsea
+  EPL 04: 17:30 Manchester City vs Chelsea
   EPL 05:
   EPL 05:
   EPL 05:
@@ -2706,42 +2706,42 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| UEFA PPV (38)   [LIVE SPORTS READS] ==
   ###### UEFA PPV ######
-  UEFA | 01 - Beşiktaş vs Hapoel Be'er Sheva 17:45pm
-  UEFA | 02 - Celta Vigo vs Bournemouth 17:45pm
-  UEFA | 03 - Dinamo Zagreb vs Bayer 04 Leverkusen 17:45pm
-  UEFA | 04 - Marseille vs Levski Sofia 17:45pm
-  UEFA | 05 - Olympiakos vs AC Milan 17:45pm
-  UEFA | 06 - Red Bull Salzburg vs Ararat-Armenia 17:45pm
-  UEFA | 07 - Union Saint-Gilloise vs Lech Poznań 17:45pm
-  UEFA | 08 - Viktoria Plzeň vs Benfica 17:45pm
-  UEFA | 09 - Crystal Palace vs Real Sociedad 20:00pm
-  UEFA | 10 - Ferencváros vs Celje 20:00pm
-  UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm
-  UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm
-  UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm
-  UEFA | 14 - OFI Crete vs Anderlecht 20:00pm
-  UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm
-  UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm
-  UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm
-  UEFA | 18 - Torreense vs Celtic 20:00pm
-  UEFA | 19 - Kairat vs Mjällby 15:30pm
-  UEFA | 20 - Ajax vs Thun 17:45pm
-  UEFA | 21 - Brann vs AGF 17:45pm
-  UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm
-  UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm
-  UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm
-  UEFA | 25 - Iberia 1999 vs Getafe 17:45pm
+  UEFA - 01 AZ Alkmaar vs Sturm Graz 5:45 PM
+  UEFA - 02 Anderlecht vs Hoffenheim 5:45 PM
+  UEFA - 03 Ararat-Armenia vs NEC Nijmegen 5:45 PM
+  UEFA - 04 Celje vs Olympiakos 5:45 PM
+  UEFA - 05 Hapoel Be'er Sheva vs Juventus 5:45 PM
+  UEFA - 06 Jagiellonia Białystok vs Crystal Palace 5:45 PM
+  UEFA - 07 Marseille vs Celta Vigo 5:45 PM
+  UEFA - 08 Omonia Nicosia vs Celtic 5:45 PM
+  UEFA - 09 Rennes vs Dinamo Zagreb 5:45 PM
+  UEFA - 10 AC Milan vs Sunderland 8:00 PM
+  UEFA - 11 Bayer 04 Leverkusen vs Beşiktaş 8:00 PM
+  UEFA - 12 Benfica vs OFI Crete 8:00 PM
+  UEFA - 13 Bournemouth vs Viktoria Plzeň 8:00 PM
+  UEFA - 14 Lech Poznań vs Ferencváros 8:00 PM
+  UEFA - 15 Levski Sofia vs Lillestrøm 8:00 PM
+  UEFA - 16 Olympique Lyonnais vs Union Saint-Gilloise 8:00 PM
+  UEFA - 17 Real Sociedad vs Torreense 8:00 PM
+  UEFA - 18 Red Bull Salzburg vs Sparta Prague 8:00 PM
+  UEFA - 19 Kairat vs Universitatea Craiova 3:30 PM
+  UEFA - 20 Brann vs Sporting Braga 5:45 PM
+  UEFA - 21 Copenhagen vs Lugano 5:45 PM
+  UEFA - 22 Freiburg vs Panathinaikos 5:45 PM
+  UEFA - 23 Getafe vs Inter Club d'Escaldes 5:45 PM
+  UEFA - 24 Iberia 1999 vs Red Star Belgrade 5:45 PM
+  UEFA - 25 KuPS vs CSKA Sofia 5:45 PM
   UEFA | 26 - Lille v KÍ Klaksvík 20.00
-  UEFA | 27 - Kauno Žalgiris vs Riga 17:45pm
-  UEFA | 28 - Pafos vs Midtjylland 17:45pm
-  UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm
-  UEFA | 30 - CSKA Sofia vs Trabzonspor 20:00pm
-  UEFA | 31 - Freiburg vs Twente 20:00pm
-  UEFA | 32 - Gent vs Red Star Belgrade 20:00pm
-  UEFA | 33 - Hajduk Split vs Sint-Truiden 20:00pm
-  UEFA | 34 - Inter Club d'Escaldes vs Copenhagen 20:00pm
-  FBL - 35 - Nordsjælland vs Panathinaikos 20:00pm
-  FBL - 36 - Sporting Braga vs KuPS 20:00pm
+  UEFA - 27 Riga vs Atalanta 5:45 PM
+  UEFA - 28 Trabzonspor vs Jablonec 5:45 PM
+  UEFA - 29 AGF vs Twente 8:00 PM
+  UEFA - 30 Brighton & Hove Albion vs Monaco 8:00 PM
+  UEFA - 31 Egnatia Rrogozhinë vs Kauno Žalgiris 8:00 PM
+  UEFA - 32 Hajduk Split vs Nordsjælland 8:00 PM
+  UEFA - 33 Heart of Midlothian vs Borac Banja Luka 8:00 PM
+  UEFA - 34 Mjällby vs Pafos 8:00 PM
+  UEFA - 35 Sint-Truiden vs Ajax 8:00 PM
+  UEFA - 36 Thun vs Gent 8:00 PM
   UEFA | 37 -
 
 == UK| EU GAME PASS PPV (21)   [LIVE SPORTS READS] ==
@@ -2787,8 +2787,8 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| PDC BOARD PPV (9) ==
   ##### PDC BOARD PPV #####
-  PDC Board 01 |
-  PDC Board 02 |
+  PDC Event 01 : 2026/27 World Championships | Day 2 - Afternoon Session Watch live the 2026/27 Paddy Power World Darts Championship – start:2026-12-12 12:30:00 stop:2026-12-12 17:30:00
+  PDC Event 02 : 2026/27 World Championships | Day 2 - Evening Session Watch live the 2026/27 Paddy Power World Darts Championship – start:2026-12-12 19:00:00 stop:2026-12-12 23:30:00
   PDC Board 03 :
   PDC Board 04 :
   PDC Board 05 :
@@ -2806,24 +2806,24 @@ Other categories count for Live Sports only through your TV guide (their channel
   UK: TNT SPORTS BOX OFFICE SD
   UK: TNT SPORTS BOX OFFICE HEVC
   UK: TNT SPORTS BOX OFFICE 4K
-  Boxing 1 | BKb 61 7PM
-  Boxing 2 | BKb 61 7PM
-  Boxing 3 | Canelo vs Mbilli     UK 2:00pm
-  Boxing 4  | Canelo vs Mbilli UK 2:00pm
+  BOXING 01 : Tyson fury vs Anthony joshua FHD 20:00pm
+  BOXING 02 : Tyson fury vs Anthony joshua FHD Backup 20:00pm
+  BOXING 03 | Tyson Fury vs Anthony Joshua 20:00 HD Feed
+  BOXING  04 | Tyson Fury vs Anthony Joshua 20:00 SD Feed
   Boxing  05  :  Canelo vs Mbilli UK 2:00pm
   Boxing 6: Canelo vs Mbilli UK 2:00pm
   Boxing 7: Jake Paul vs Anthony Joshua
   Boxing 8: Jake Paul vs Anthony Joshua
-  LIVE EVENT 01 - 9am Snowbird Outlaw Nationals Brandenton
-  LIVE EVENT 02 - 12pm Snowball Derby Five Flags
-  LIVE EVENT 03 - 12pm Redstall v Brankaer
-  LIVE EVENT 04 - 5:30pm Fury FC
-  LIVE EVENT 05 - 9pm 559 Fights 129
-  LIVE EVENT 06 - NO EVENT
-  LIVE EVENT 07 - NO EVENT
-  LIVE EVENT 08 - NO EVENT
-  LIVE EVENT 09 - NO EVENT
-  LIVE EVENT 10 - NO EVENT
+  LIVE EVENT 01 - 8:30am ONE Friday Fights 182 Dedduanglek v Dotsenko
+  LIVE EVENT 02 - (HD) UFC 335 Oliveira v Lopes
+  LIVE EVENT 03 - 7am WWE Wrestlepalooza
+  LIVE EVENT 04 - 11:15am Soro v Liddard
+  LIVE EVENT 05 - 12/2pm Glory Collision 10
+  LIVE EVENT 06 - 3pm WOW 35
+  LIVE EVENT 07 - 7pm GCW Deck the Halls with Light Tubes
+  LIVE EVENT 08 - 7pm Prelims Lara v Tszyu
+  LIVE EVENT 09 - 9pm Lara v Tszyu
+  LIVE EVENT 10 - 8pm Championship Enduro Series
   LIVE EVENT 11 - NO EVENT
   LIVE EVENT 12 - NO EVENT
   LIVE EVENT 13 - NO EVENT
@@ -2839,7 +2839,7 @@ Other categories count for Live Sports only through your TV guide (their channel
   LIVE EVENT 23 - NO EVENT
   LIVE EVENT 24 - NO EVENT
   LIVE EVENT 25 - NO EVENT
-  LIVE EVENT 26 - MAIN STAGE Live From Coachella 2026
+  LIVE EVENT 26 - MAINSTAGE  Tomorrowland 2026
   LIVE EVENT 27 - FREEDOM STAGE Tomorrowland 2026
   LIVE EVENT 28 - ONE WORLD RADIO Live from Tomorrowland 2026
   LIVE EVENT 29 - MAINSTAGE SHORTS Tomorrowland 2026
@@ -2868,23 +2868,23 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| PPV EVENT ⁽ᴮᴷ⁾ (71)   [LIVE SPORTS READS] ==
   ###### PPV EVENT ⁽ᴮᴷ⁾ ######
-  PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)
-  PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)
-  PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
-  PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
-  PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)
-  PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)
-  PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)
-  PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)
-  PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)
-  PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)
-  PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)
-  PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)
-  PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)
-  PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)
-  PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)
-  PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)
-  PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)
+  PPV EVENT 01: Fury vs. Joshua (12.11 6:00 PM ET)
+  PPV EVENT 02: Fury vs. Joshua (12.11 6:00 PM ET)
+  PPV EVENT 03: Fury vs. Joshua (12.11 6:00 PM ET)
+  PPV EVENT 04: Prelims BKFC 97 (12.11 7:00 PM ET)
+  PPV EVENT 05: BKFC 97 Henry vs. Collard (12.11 8:00 PM ET)
+  PPV EVENT 06: Lucas Oil Late Model Dirt Series Banquet (12.11 7:00 PM ET)
+  PPV EVENT 07: USAC Night of Champions (12.11 7:30 PM ET)
+  PPV EVENT 08: Gamebred FC (12.11 9:00 PM ET)
+  PPV EVENT 09: Goosemas (12.11 8:00 PM ET)
+  PPV EVENT 10
+  PPV EVENT 11
+  PPV EVENT 12
+  PPV EVENT 13
+  PPV EVENT 14
+  PPV EVENT 15
+  PPV EVENT 16
+  PPV EVENT 17
   PPV EVENT 18
   PPV EVENT 19
   PPV EVENT 20
@@ -2941,9 +2941,9 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| UFC PPV (12) ==
   ###### UFC PPV #######
-  UFC 00 :  UFC FIGHT NIGHT PREVIEW SHOW: ADESANYA VS MAGOMEDOV start:2026-12-04 13:55:00 stop:2026-12-04 15:00:00
-  UFC 01 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00
-  UFC 02 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00
+  UFC event 00 : WOW 35 start:2026-12-12 20:55:00 stop:2026-12-13 02:00:00
+  UFC event 01 : UFC 335: FIGHT PASS PRELIMS start:2026-12-12 22:55:00 stop:2026-12-13 01:00:00
+  UFC event 02 : (ESPAÑOL) UFC 335: FIGHT PASS PRELIMINARES start:2026-12-12 22:55:00 stop:2026-12-13 01:00:00
   UFC 03 : TUFF-N-UFF 159 start:2026-12-05 03:55:00 stop:2026-12-05 09:00:00
   UFC 04 :
   UFC 05 :
@@ -3249,10 +3249,10 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == UK| ULTIMATE POOL PPV (11) ==
   ##### ULTIMATE POOL PPV #####
-  NEXT | 7TH DECEMBER 2026 MIXED PAIRS - WEEK 6 | Mon 07 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 1
-  NEXT | 10TH-13TH DEC 2026 - PRO SERIES GRAND FINALS | Thu 10 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 2
-  NEXT | 14TH DECEMBER 2026 MIXED PAIRS - WEEK 7 | Mon 14 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 3
-  NEXT | 21ST DECEMBER 2026 MIXED PAIRS - FINAL NIGHT | Mon 21 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 4
+  NEXT | 14TH DECEMBER 2026 MIXED PAIRS - WEEK 7 | Mon 14 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 1
+  NEXT | 21ST DECEMBER 2026 MIXED PAIRS - FINAL NIGHT | Mon 21 Dec 18:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 2
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 3
+  - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 4
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 5
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 6
   - NO EVENT STREAMING - | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 7
@@ -3423,9 +3423,9 @@ Other categories count for Live Sports only through your TV guide (their channel
 
 == IE| GAAGO++ PPV (16) ==
   ####### GAAGO++ PPV #######
-  Gaa++ Fixtures 01: Ardagh v Headford   13:00
-  Gaa++ Fixtures 02: Ballyhale v Shelmaliers  15:15
-  Gaa++ Fixtures 03: Cuala v Wolfe Tones    17:15
+  Gaa++ Fixtures 01:
+  Gaa++ Fixtures 02:
+  Gaa++ Fixtures 03:
   Gaa++ Fixtures 04:
   Gaa++ Fixtures 05:
   Gaa++ Fixtures 06:

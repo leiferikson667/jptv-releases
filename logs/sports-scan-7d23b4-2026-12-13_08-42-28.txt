@@ -1,0 +1,42 @@
+JPTV Live Sports scan · Sun 13 Dec 2026, 08:42
+
+Games found per category
+  5  Sport
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup · today's fixtures: 7 (on now 0, still to come 7, finished 0)
+Channels looked at: 1837 (radio stations left out: 63)
+
+Learnt groups read for epl, champ, spfl (plus the broadcasters' and clubs' channels, always) (4)
+  UK| EPL PREMIER LEAGUE PPV
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ
+  UK| CHAMPIONSHIP PPV
+  UK| SPFL/SCOTTISH PPV
+Step 1: 328 sports channels, their guide read once: 173 listings around today's kick-offs
+Step 1, sports channels: 5 of 7 games found so far
+Provider groups: 0 could be read; 0 read (what's been learnt), 0 left out
+Step 2, competition groups: 5 of 7 games found so far
+Step 3, club channels: 5 of 7 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 2 game(s) not found by then
+
+Today's games and where they were found
+  14:00  Arsenal v AFC Bournemouth  (epl)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live PL: Arsenal v Bournemouth
+  14:00  Brighton & Hove Albion v Everton  (epl)
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live PL: Brighton v Everton
+  14:00  Sunderland v Nottingham Forest  (epl)
+      1 broadcaster guide: Sky Sports+ HEVC 4K  — Live PL:Sunderland v Nott'm Forest
+  14:00  Lincoln City v Norwich City  (champ)
+      not found on any of your channels
+  15:00  Heart of Midlothian v Motherwell  (spfl)
+      not found on any of your channels
+  16:30  Coventry City v Aston Villa  (epl)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live PL: Coventry v Aston Villa
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live PL: Coventry v Aston Villa
+  19:00  Crystal Palace v Manchester United  (epl)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live PL: Crystal Palace v Man Utd
+
+Shown: 5 games on your channels (finished 0), 0 goals shows

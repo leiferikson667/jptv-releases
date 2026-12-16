@@ -1,0 +1,40 @@
+JPTV Live Sports scan · Wed 16 Dec 2026, 21:49
+
+Games found per category
+  2  Sport
+  1  General /
+  1  UK| SPORT ᴴᴰ
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup · today's fixtures: 2 (on now 1, still to come 0, finished 1)
+Channels looked at: 1836 (radio stations left out: 63)
+
+Learnt groups read for eflcup (plus the broadcasters' and clubs' channels, always) (1)
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K
+Step 1: 328 sports channels, their guide read once: 73 listings around today's kick-offs
+Step 1, sports channels: 2 of 2 games found so far
+Provider groups: 38 could be read; 0 read (what's been learnt), 38 left out
+Step 2, competition groups: 2 of 2 games found so far
+Step 3, club channels: 2 of 2 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (4)
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+
+Learning (1)
+  eflcup: learnt UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+
+Today's games and where they were found
+  19:30  Crystal Palace v Sunderland  (eflcup)
+      1 broadcaster guide: Sky Sports+ HEVC 4K  — Live EFL Cup: C. Palace v Sun'land
+  20:00  Liverpool v AFC Bournemouth  (eflcup)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL Cup: Liverpool v B'mouth
+      1 broadcaster guide: ITV1 4K  — Liverpool v Bournemouth: EFL Carabao Cup Live
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL Cup: Liverpool v B'mouth
+      4 event: UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+      4 event: UK: SKY SPORTS MAIN EVENTS HEVC 4K
+
+Shown: 2 games on your channels (finished 1), 0 goals shows

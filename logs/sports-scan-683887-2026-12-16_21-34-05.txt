@@ -1,0 +1,210 @@
+JPTV Live Sports scan · Wed 16 Dec 2026, 21:34
+
+Games found per category
+  0  IE| CLUBBER PPV   [PPV / event category read]
+  0  IE| LOI PPV   [PPV / event category read]
+  0  IE| NIFL PREMIERSHIP PPV   [PPV / event category read]
+  0  IE| SETANTA PPV   [PPV / event category read]
+  0  UK| AMAZON PRIME PPV   [PPV / event category read]
+  0  UK| BBC STREAM PPV   [PPV / event category read]
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| CYMRU FOOTBALL PPV   [PPV / event category read]
+  0  UK| DAZN PPV   [PPV / event category read]
+  0  UK| DAZN PPV VIP   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| ESPN+ PPV   [PPV / event category read]
+  0  UK| EU GAME PASS PPV   [PPV / event category read]
+  0  UK| FA PLAYER PPV   [PPV / event category read]
+  0  UK| HBO MAX PPV   [PPV / event category read]
+  0  UK| HUB PREMIER PPV   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| LEAGUE ONE PPV   [PPV / event category read]
+  0  UK| LEAGUE TWO PPV   [PPV / event category read]
+  0  UK| LIGUE 1 PPV   [PPV / event category read]
+  0  UK| LIVE FOOTBALL PPV   [PPV / event category read]
+  0  UK| MAX PPV   [PPV / event category read]
+  0  UK| MONO MAX PPV   [PPV / event category read]
+  0  UK| NATIONAL LEAGUE PPV   [PPV / event category read]
+  0  UK| NETFLIX PPV   [PPV / event category read]
+  0  UK| PPV EVENT   [PPV / event category read]
+  0  UK| PPV EVENT ⁽ᴮᴷ⁾   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| PSF PPV   [PPV / event category read]
+  0  UK| SCOTTISH CUP PPV   [PPV / event category read]
+  0  UK| SERIE A TEAM PPV   [PPV / event category read]
+  0  UK| SKY SPORT+ PPV ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SOCCER REPLAY ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SPFL/SCOTTISH PPV   [PPV / event category read]
+  0  UK| TNT SPORT EVENT   [PPV / event category read]
+  0  UK| UEFA PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  2  Sport
+  1  General /
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup · today's fixtures: 2 (on now 1, still to come 0, finished 1)
+Channels looked at: 1836 (radio stations left out: 63)
+Full scan (every candidate group): eflcup: no group has had its games yet
+Step 1: 328 sports channels, their guide read once: 73 listings around today's kick-offs
+Step 1, sports channels: 2 of 2 games found so far
+Provider groups: 38 could be read; all of them read (a full scan)
+Step 2, competition groups: 2 of 2 games found so far
+Step 3, club channels: 2 of 2 games found so far
+
+Provider groups read (38)
+  UK| UEFA PPV  ·  38 channels
+  UK| CHAMPIONSHIP PPV  ·  25 channels
+  UK| LEAGUE ONE PPV  ·  25 channels
+  UK| LEAGUE TWO PPV  ·  25 channels
+  UK| DAZN PPV VIP  ·  100 channels
+  UK| DAZN PPV  ·  64 channels
+  UK| VIDIO EPL PPV  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  0 channels
+  UK| PREMIER LEAGUE+ PPV  ·  0 channels
+  UK| SPFL/SCOTTISH PPV  ·  0 channels
+  UK| SCOTTISH CUP PPV  ·  0 channels
+  UK| LA LIGA TEAM PPV  ·  0 channels
+  UK| LIGUE 1 PPV  ·  0 channels
+  UK| SERIE A TEAM PPV  ·  0 channels
+  UK| SOCCER REPLAY ᴿᴬᵂ  ·  0 channels
+  UK| LIVE FOOTBALL PPV  ·  0 channels
+  UK| CYMRU FOOTBALL PPV  ·  0 channels
+  UK| SKY SPORT+ PPV ᴿᴬᵂ  ·  0 channels
+  UK| TNT SPORT EVENT  ·  0 channels
+  UK| MAX PPV  ·  0 channels
+  UK| HBO MAX PPV  ·  0 channels
+  UK| AMAZON PRIME PPV  ·  0 channels
+  UK| NATIONAL LEAGUE PPV  ·  0 channels
+  UK| HUB PREMIER PPV  ·  0 channels
+  UK| EU GAME PASS PPV  ·  0 channels
+  UK| PPV EVENT  ·  0 channels
+  UK| PPV EVENT ⁽ᴮᴷ⁾  ·  0 channels
+  UK| NETFLIX PPV  ·  0 channels
+  UK| ESPN+ PPV  ·  0 channels
+  UK| FA PLAYER PPV  ·  0 channels
+  UK| MONO MAX PPV  ·  0 channels
+  UK| BBC STREAM PPV  ·  0 channels
+  UK| PSF PPV  ·  0 channels
+  IE| LOI PPV  ·  0 channels
+  IE| SETANTA PPV  ·  0 channels
+  IE| NIFL PREMIERSHIP PPV  ·  0 channels
+  IE| CLUBBER PPV  ·  0 channels
+
+Event channels read (their own short guide) (102)
+  UK: UEFA - 01 AZ Alkmaar vs Sturm Graz 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 02 Anderlecht vs Hoffenheim 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 03 Ararat-Armenia vs NEC Nijmegen 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 04 Celje vs Olympiakos 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 05 Hapoel Be'er Sheva vs Juventus 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 06 Jagiellonia Białystok vs Crystal Palace 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 07 Marseille vs Celta Vigo 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 08 Omonia Nicosia vs Celtic 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 09 Rennes vs Dinamo Zagreb 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 10 AC Milan vs Sunderland 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 11 Bayer 04 Leverkusen vs Beşiktaş 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 12 Benfica vs OFI Crete 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 13 Bournemouth vs Viktoria Plzeň 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 14 Lech Poznań vs Ferencváros 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 15 Levski Sofia vs Lillestrøm 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 16 Olympique Lyonnais vs Union Saint-Gilloise 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 17 Real Sociedad vs Torreense 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 18 Red Bull Salzburg vs Sparta Prague 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 19 Kairat vs Universitatea Craiova 3:30 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 20 Brann vs Sporting Braga 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 21 Copenhagen vs Lugano 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 22 Freiburg vs Panathinaikos 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 23 Getafe vs Inter Club d'Escaldes 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 24 Iberia 1999 vs Red Star Belgrade 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 25 KuPS vs CSKA Sofia 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 26 - Lille v KÍ Klaksvík 20.00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 27 Riga vs Atalanta 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 28 Trabzonspor vs Jablonec 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 29 AGF vs Twente 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 30 Brighton & Hove Albion vs Monaco 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 31 Egnatia Rrogozhinë vs Kauno Žalgiris 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 32 Hajduk Split vs Nordsjælland 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 33 Heart of Midlothian vs Borac Banja Luka 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 34 Mjällby vs Pafos 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 35 Sint-Truiden vs Ajax 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 36 Thun vs Gent 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 37 -  [UK| UEFA PPV]  ·  0 programmes
+  UK: CHAMP: BURNLEY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WREXHAM  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WOLVERHAMPTON WANDERERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WEST HAM UNITED  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WEST BROMWICH ALBION  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: WATFORD  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SWANSEA CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: STOKE CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SOUTHAMPTON  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: SHEFFIELD UNITED  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: QUEENS PARK RANGERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: PRESTON NORTH END  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: PORTSMOUTH  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: NORWICH CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: MILLWALL  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: MIDDLESBROUGH  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: LINCOLN CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: DERBY COUNTY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: CHARLTON ATHLETIC  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: CARDIFF CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BRISTOL CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BOLTON WANDERERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BLACKBURN ROVERS  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: CHAMP: BIRMINGHAM CITY  [UK| CHAMPIONSHIP PPV]  ·  0 programmes
+  UK: L1: WYCOMBE WANDERERS  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: WIGAN ATHLETIC  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: STOCKPORT COUNTY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: STEVENAGE  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: SHEFFIELD WEDNESDAY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: READING  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: PLYMOUTH ARGYLE  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: PETERBOROUGH UNITED  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: OXFORD UNITED  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: NOTTS COUNTY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: MK DONS  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: MANSFIELD TOWN  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: LUTON TOWN  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: LEYTON ORIENT  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: LEICESTER CITY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: HUDDERSFIELD TOWN  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: DONCASTER ROVERS  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: CAMBRIDGE UNITED  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: BURTON ALBION  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: BROMLEY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: BRADFORD CITY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: BLACKPOOL  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: BARNSLEY  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L1: AFC WIMBLEDON  [UK| LEAGUE ONE PPV]  ·  0 programmes
+  UK: L2: YORK CITY  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: WALSALL  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: TRANMERE ROVERS  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: SWINDON TOWN  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: SHREWSBURY TOWN  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: SALFORD CITY  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: ROTHERHAM UNITED  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: ROCHDALE  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: PORT VALE  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: OLDHAM ATHLETIC  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: NORTHAMPTON TOWN  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: NEWPORT COUNTY  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: GRIMSBY TOWN  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: GILLINGHAM  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: L2: FLEETWOOD TOWN  [UK| LEAGUE TWO PPV]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+
+Learning (1)
+  eflcup: learnt UK: SKY SPORTS MAIN EVENTS HEVC 4K
+
+Today's games and where they were found
+  19:30  Crystal Palace v Sunderland  (eflcup)
+      1 broadcaster guide: Sky Sports+ HEVC 4K  — Live EFL Cup: C. Palace v Sun'land
+  20:00  Liverpool v AFC Bournemouth  (eflcup)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL Cup: Liverpool v B'mouth
+      1 broadcaster guide: ITV1 4K  — Liverpool v Bournemouth: EFL Carabao Cup Live
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL Cup: Liverpool v B'mouth
+      4 event: UK: SKY SPORTS MAIN EVENTS HEVC 4K
+
+Shown: 2 games on your channels (finished 1), 0 goals shows

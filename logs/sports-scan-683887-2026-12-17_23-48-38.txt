@@ -1,0 +1,119 @@
+JPTV Live Sports scan · Thu 17 Dec 2026, 23:48
+
+Games found per category
+  0  UK| UEFA PPV   [PPV / event category read]
+  17  UEFA PPV
+  3  Sport
+  1  General /
+  1  UK| SPORT ᴴᴰ
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 19 (on now 0, still to come 0, finished 19)
+Channels looked at: 1836 (radio stations left out: 63)
+
+Learnt groups read for eflcup, uecl (plus the broadcasters' and clubs' channels, always) (3)
+  UK| UEFA PPV
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+Step 1: 328 sports channels, their guide read once: 41 listings around today's kick-offs
+
+Goals shows (their own entry, never a game's channel) (0)
+Step 1, sports channels: 3 of 19 games found so far
+Provider groups: 38 could be read; 1 read (what's been learnt), 37 left out
+Step 2, competition groups: 18 of 19 games found so far
+Step 3, club channels: 18 of 19 games found so far
+
+Provider groups read (1)
+  UK| UEFA PPV  ·  38 channels
+
+Event channels read (their own short guide) (41)
+  UK: UEFA | 01 - Ajax vs Getafe 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 02 - Atalanta vs Mjällby 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 03 - Borac Banja Luka vs Riga 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 04 - CSKA Sofia vs Thun 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 05 - Gent vs Brann 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 06 - Inter Club d’Escaldes vs AGF 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 07 - Jablonec vs Iberia 1999 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 08 - Kauno Žalgiris vs Freiburg 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 09 - Lugano vs Sint-Truiden 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 10 - Midtjylland vs Hajduk Split 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 11 - Monaco vs Lincoln Red Imps 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 12 - Nordsjælland vs KuPS 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 13 - Pafos vs Heart of Midlothian 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 14 - Panathinaikos vs Brighton & Hove Albion 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 15 - Red Star Belgrade vs Trabzonspor 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 16 - Sporting Braga vs Egnatia Rrogozhinë 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 17 - Twente vs Kairat 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 18 - Universitatea Craiova vs Copenhagen 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 19 Kairat vs Universitatea Craiova 3:30 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 20 Brann vs Sporting Braga 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 21 Copenhagen vs Lugano 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 22 Freiburg vs Panathinaikos 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 23 Getafe vs Inter Club d'Escaldes 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 24 Iberia 1999 vs Red Star Belgrade 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 25 KuPS vs CSKA Sofia 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 26 - Lille v KÍ Klaksvík 20.00  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 27 Riga vs Atalanta 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 28 Trabzonspor vs Jablonec 5:45 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 29 AGF vs Twente 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 30 Brighton & Hove Albion vs Monaco 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 31 Egnatia Rrogozhinë vs Kauno Žalgiris 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 32 Hajduk Split vs Nordsjælland 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 33 Heart of Midlothian vs Borac Banja Luka 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 34 Mjällby vs Pafos 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 35 Sint-Truiden vs Ajax 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA - 36 Thun vs Gent 8:00 PM  [UK| UEFA PPV]  ·  0 programmes
+  UK: UEFA | 37 -  [UK| UEFA PPV]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+Step 4: the whole guide searched for 1 game(s) not found by then
+
+Today's games and where they were found
+  20:00  Fleetwood Town v Everton  (eflcup)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL Cup: Fleetwood v Everton
+      1 broadcaster guide: ITV1 4K  — Fleetwood Town v Everton: EFL Carabao Cup Live
+      4 event: UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+      4 event: UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  20:00  Ajax Amsterdam v Getafe  (uecl)
+      2 competition group: UK: UEFA | 01 - Ajax vs Getafe 8:00 PM  [UK| UEFA PPV]
+  20:00  AS Monaco v Lincoln Red Imps  (uecl)
+      2 competition group: UK: UEFA | 11 - Monaco vs Lincoln Red Imps 8:00 PM  [UK| UEFA PPV]
+  20:00  Atalanta v Mjällby AIF  (uecl)
+      2 competition group: UK: UEFA | 02 - Atalanta vs Mjällby 8:00 PM  [UK| UEFA PPV]
+  20:00  Borac Banja Luka v Riga FC  (uecl)
+      2 competition group: UK: UEFA | 03 - Borac Banja Luka vs Riga 8:00 PM  [UK| UEFA PPV]
+  20:00  Braga v Egnatia  (uecl)
+      2 competition group: UK: UEFA | 16 - Sporting Braga vs Egnatia Rrogozhinë 8:00 PM  [UK| UEFA PPV]
+  20:00  CSKA Sofia v FC Thun  (uecl)
+      2 competition group: UK: UEFA | 04 - CSKA Sofia vs Thun 8:00 PM  [UK| UEFA PPV]
+  20:00  FC Lugano v Sint-Truidense  (uecl)
+      2 competition group: UK: UEFA | 09 - Lugano vs Sint-Truiden 8:00 PM  [UK| UEFA PPV]
+  20:00  FC Midtjylland v Hajduk Split  (uecl)
+      2 competition group: UK: UEFA | 10 - Midtjylland vs Hajduk Split 8:00 PM  [UK| UEFA PPV]
+  20:00  FC Nordsjælland v KuPS Kuopio  (uecl)
+      2 competition group: UK: UEFA | 12 - Nordsjælland vs KuPS 8:00 PM  [UK| UEFA PPV]
+  20:00  FC Twente v Kairat Almaty  (uecl)
+      2 competition group: UK: UEFA | 17 - Twente vs Kairat 8:00 PM  [UK| UEFA PPV]
+  20:00  Inter D'Escaldes v AGF  (uecl)
+      2 competition group: UK: UEFA | 06 - Inter Club d’Escaldes vs AGF 8:00 PM  [UK| UEFA PPV]
+  20:00  Jablonec v Iberia 1999  (uecl)
+      2 competition group: UK: UEFA | 07 - Jablonec vs Iberia 1999 8:00 PM  [UK| UEFA PPV]
+  20:00  KAA Gent v SK Brann  (uecl)
+      2 competition group: UK: UEFA | 05 - Gent vs Brann 8:00 PM  [UK| UEFA PPV]
+  20:00  Kauno Zalgiris v SC Freiburg  (uecl)
+      2 competition group: UK: UEFA | 08 - Kauno Žalgiris vs Freiburg 8:00 PM  [UK| UEFA PPV]
+  20:00  Pafos v Heart of Midlothian  (uecl)
+      1 broadcaster guide: Premier Sports 2 Ireland HEVC 4K  — Live UEFA Europa Conference League: Pafos v Hearts
+      1 broadcaster guide: TNT Sports 2 HEVC 4K  — Live UCoL: Pafos v Hearts
+      2 competition group: UK: UEFA | 13 - Pafos vs Heart of Midlothian 8:00 PM  [UK| UEFA PPV]
+  20:00  Panathinaikos v Brighton & Hove Albion  (uecl)
+      1 broadcaster guide: Premier Sports 1 Ireland HEVC 4K  — Live UEFA Europa Conference...
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live UCoL Panathinaikos v Brighton
+      2 competition group: UK: UEFA | 14 - Panathinaikos vs Brighton & Hove Albion 8:00 PM  [UK| UEFA PPV]
+  20:00  Red Star Belgrade v Trabzonspor  (uecl)
+      2 competition group: UK: UEFA | 15 - Red Star Belgrade vs Trabzonspor 8:00 PM  [UK| UEFA PPV]
+  20:00  Universitatea Craiova v F.C. København  (uecl)
+      not found on any of your channels
+
+Shown: 18 games on your channels (finished 18), 0 goals shows

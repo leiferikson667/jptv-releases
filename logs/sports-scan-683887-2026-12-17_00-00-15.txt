@@ -1,0 +1,32 @@
+JPTV Live Sports scan · Thu 17 Dec 2026, 00:00
+
+Games found per category
+  1  Sport
+  1  General /
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup · today's fixtures: 1 (on now 0, still to come 1, finished 0)
+Channels looked at: 1836 (radio stations left out: 63)
+
+Learnt groups read for eflcup (plus the broadcasters' and clubs' channels, always) (2)
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+Step 1: 328 sports channels, their guide read once: 112 listings around today's kick-offs
+Step 1, sports channels: 1 of 1 games found so far
+Provider groups: 38 could be read; 0 read (what's been learnt), 38 left out
+Step 2, competition groups: 1 of 1 games found so far
+Step 3, club channels: 1 of 1 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (4)
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+
+Today's games and where they were found
+  20:00  Fleetwood Town v Everton  (eflcup)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL Cup: Fleetwood v Everton
+      1 broadcaster guide: ITV1 4K  — Fleetwood Town v Everton: EFL Carabao Cup Live
+
+Shown: 1 games on your channels (finished 0), 0 goals shows

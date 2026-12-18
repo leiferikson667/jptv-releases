@@ -1,0 +1,107 @@
+JPTV Live Sports scan · Fri 18 Dec 2026, 20:35
+
+Games found per category
+  0  IE| CLUBBER PPV   [PPV / event category read]
+  0  IE| LOI PPV   [PPV / event category read]
+  0  IE| NIFL PREMIERSHIP PPV   [PPV / event category read]
+  0  IE| SETANTA PPV   [PPV / event category read]
+  0  UK| AMAZON PRIME PPV   [PPV / event category read]
+  0  UK| BBC STREAM PPV   [PPV / event category read]
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| CYMRU FOOTBALL PPV   [PPV / event category read]
+  0  UK| DAZN PPV   [PPV / event category read]
+  0  UK| DAZN PPV VIP   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| ESPN+ PPV   [PPV / event category read]
+  0  UK| EU GAME PASS PPV   [PPV / event category read]
+  0  UK| FA PLAYER PPV   [PPV / event category read]
+  0  UK| HBO MAX PPV   [PPV / event category read]
+  0  UK| HUB PREMIER PPV   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| LEAGUE ONE PPV   [PPV / event category read]
+  0  UK| LEAGUE TWO PPV   [PPV / event category read]
+  0  UK| LIGUE 1 PPV   [PPV / event category read]
+  0  UK| LIVE FOOTBALL PPV   [PPV / event category read]
+  0  UK| MAX PPV   [PPV / event category read]
+  0  UK| MONO MAX PPV   [PPV / event category read]
+  0  UK| NATIONAL LEAGUE PPV   [PPV / event category read]
+  0  UK| NETFLIX PPV   [PPV / event category read]
+  0  UK| PPV EVENT   [PPV / event category read]
+  0  UK| PPV EVENT ⁽ᴮᴷ⁾   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| PSF PPV   [PPV / event category read]
+  0  UK| SCOTTISH CUP PPV   [PPV / event category read]
+  0  UK| SERIE A TEAM PPV   [PPV / event category read]
+  0  UK| SKY SPORT+ PPV ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SOCCER REPLAY ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SPFL/SCOTTISH PPV   [PPV / event category read]
+  0  UK| TNT SPORT EVENT   [PPV / event category read]
+  0  UK| UEFA PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  2  Sport
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 4 (on now 3, still to come 0, finished 1)
+Channels looked at: 1836 (radio stations left out: 63)
+Full scan (every candidate group): bundes: no group has had its games yet
+Step 1: 328 sports channels, their guide read once: 178 listings around today's kick-offs
+Step 1, sports channels: 2 of 4 games found so far
+Provider groups: 38 could be read; all of them read (a full scan)
+Step 2, competition groups: 2 of 4 games found so far
+Step 3, club channels: 2 of 4 games found so far
+
+Provider groups read (38)
+  UK| VIDIO EPL PPV  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  0 channels
+  UK| PREMIER LEAGUE+ PPV  ·  0 channels
+  UK| SPFL/SCOTTISH PPV  ·  0 channels
+  UK| UEFA PPV  ·  0 channels
+  UK| SCOTTISH CUP PPV  ·  0 channels
+  UK| CHAMPIONSHIP PPV  ·  0 channels
+  UK| LEAGUE ONE PPV  ·  0 channels
+  UK| LEAGUE TWO PPV  ·  0 channels
+  UK| LA LIGA TEAM PPV  ·  0 channels
+  UK| LIGUE 1 PPV  ·  0 channels
+  UK| SERIE A TEAM PPV  ·  0 channels
+  UK| SOCCER REPLAY ᴿᴬᵂ  ·  0 channels
+  UK| LIVE FOOTBALL PPV  ·  0 channels
+  UK| CYMRU FOOTBALL PPV  ·  0 channels
+  UK| SKY SPORT+ PPV ᴿᴬᵂ  ·  0 channels
+  UK| TNT SPORT EVENT  ·  0 channels
+  UK| MAX PPV  ·  0 channels
+  UK| HBO MAX PPV  ·  0 channels
+  UK| DAZN PPV VIP  ·  0 channels
+  UK| DAZN PPV  ·  0 channels
+  UK| AMAZON PRIME PPV  ·  0 channels
+  UK| NATIONAL LEAGUE PPV  ·  0 channels
+  UK| HUB PREMIER PPV  ·  0 channels
+  UK| EU GAME PASS PPV  ·  0 channels
+  UK| PPV EVENT  ·  0 channels
+  UK| PPV EVENT ⁽ᴮᴷ⁾  ·  0 channels
+  UK| NETFLIX PPV  ·  0 channels
+  UK| ESPN+ PPV  ·  0 channels
+  UK| FA PLAYER PPV  ·  0 channels
+  UK| MONO MAX PPV  ·  0 channels
+  UK| BBC STREAM PPV  ·  0 channels
+  UK| PSF PPV  ·  0 channels
+  IE| LOI PPV  ·  0 channels
+  IE| SETANTA PPV  ·  0 channels
+  IE| NIFL PREMIERSHIP PPV  ·  0 channels
+  IE| CLUBBER PPV  ·  0 channels
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 2 game(s) not found by then
+
+Today's games and where they were found
+  17:30  Frosinone v Lazio  (seriea)
+      not found on any of your channels
+  19:30  Bayern Munich v Werder Bremen  (bundes)
+      not found on any of your channels
+  19:45  Lecce v Internazionale  (seriea)
+      1 broadcaster guide (one team named): TNT Sports 3 HEVC 4K  — Live Serie A: Lecce v Inter
+  20:00  West Bromwich Albion v Sheffield United  (champ)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL: West Brom v Sheff Utd
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: West Brom v Sheff Utd
+
+Shown: 2 games on your channels (finished 0), 0 goals shows

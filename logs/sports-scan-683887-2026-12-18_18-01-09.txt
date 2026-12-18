@@ -1,0 +1,31 @@
+JPTV Live Sports scan · Fri 18 Dec 2026, 18:01
+
+Games found per category
+  2  Sport
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 4 (on now 1, still to come 3, finished 0)
+Channels looked at: 1836 (radio stations left out: 63)
+Full scan (every candidate group): bundes: no group has had its games yet
+Step 1: 328 sports channels, their guide read once: 178 listings around today's kick-offs
+Step 1, sports channels: 2 of 4 games found so far
+Provider groups: 0 could be read; all of them read (a full scan)
+Step 2, competition groups: 2 of 4 games found so far
+Step 3, club channels: 2 of 4 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 2 game(s) not found by then
+
+Today's games and where they were found
+  17:30  Frosinone v Lazio  (seriea)
+      not found on any of your channels
+  19:30  Bayern Munich v Werder Bremen  (bundes)
+      not found on any of your channels
+  19:45  Lecce v Internazionale  (seriea)
+      1 broadcaster guide (one team named): TNT Sports 3 HEVC 4K  — Live Serie A: Lecce v Inter
+  20:00  West Bromwich Albion v Sheffield United  (champ)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL: West Brom v Sheff Utd
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: West Brom v Sheff Utd
+
+Shown: 2 games on your channels (finished 0), 0 goals shows

@@ -1,0 +1,166 @@
+JPTV Live Sports scan · Sat 19 Dec 2026, 19:41
+
+Games found per category
+  0  IE| CLUBBER PPV   [PPV / event category read]
+  0  IE| LOI PPV   [PPV / event category read]
+  0  IE| NIFL PREMIERSHIP PPV   [PPV / event category read]
+  0  IE| SETANTA PPV   [PPV / event category read]
+  0  UK| AMAZON PRIME PPV   [PPV / event category read]
+  0  UK| BBC STREAM PPV   [PPV / event category read]
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| CYMRU FOOTBALL PPV   [PPV / event category read]
+  0  UK| DAZN PPV   [PPV / event category read]
+  0  UK| DAZN PPV VIP   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| ESPN+ PPV   [PPV / event category read]
+  0  UK| EU GAME PASS PPV   [PPV / event category read]
+  0  UK| FA PLAYER PPV   [PPV / event category read]
+  0  UK| HBO MAX PPV   [PPV / event category read]
+  0  UK| HUB PREMIER PPV   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| LEAGUE ONE PPV   [PPV / event category read]
+  0  UK| LEAGUE TWO PPV   [PPV / event category read]
+  0  UK| LIGUE 1 PPV   [PPV / event category read]
+  0  UK| LIVE FOOTBALL PPV   [PPV / event category read]
+  0  UK| MAX PPV   [PPV / event category read]
+  0  UK| MONO MAX PPV   [PPV / event category read]
+  0  UK| NATIONAL LEAGUE PPV   [PPV / event category read]
+  0  UK| NETFLIX PPV   [PPV / event category read]
+  0  UK| PPV EVENT   [PPV / event category read]
+  0  UK| PPV EVENT ⁽ᴮᴷ⁾   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| PSF PPV   [PPV / event category read]
+  0  UK| SCOTTISH CUP PPV   [PPV / event category read]
+  0  UK| SERIE A TEAM PPV   [PPV / event category read]
+  0  UK| SKY SPORT+ PPV ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SOCCER REPLAY ᴿᴬᵂ   [PPV / event category read]
+  0  UK| SPFL/SCOTTISH PPV   [PPV / event category read]
+  0  UK| TNT SPORT EVENT   [PPV / event category read]
+  0  UK| UEFA PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  4  Sport
+  1  Spfl/scottish PPV
+  1  Prime
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 32 (on now 0, still to come 2, finished 30)
+Channels looked at: 1836 (radio stations left out: 63)
+Full scan (every candidate group): bundes: no group has had its games yet
+Step 1: 328 sports channels, their guide read once: 102 listings around today's kick-offs
+Step 1, sports channels: 4 of 32 games found so far
+Provider groups: 38 could be read; all of them read (a full scan)
+Step 2, competition groups: 4 of 32 games found so far
+Step 3, club channels: 5 of 32 games found so far
+
+Provider groups read (38)
+  UK| VIDIO EPL PPV  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  0 channels
+  UK| PREMIER LEAGUE+ PPV  ·  0 channels
+  UK| SPFL/SCOTTISH PPV  ·  0 channels
+  UK| UEFA PPV  ·  0 channels
+  UK| SCOTTISH CUP PPV  ·  0 channels
+  UK| CHAMPIONSHIP PPV  ·  0 channels
+  UK| LEAGUE ONE PPV  ·  0 channels
+  UK| LEAGUE TWO PPV  ·  0 channels
+  UK| LA LIGA TEAM PPV  ·  0 channels
+  UK| LIGUE 1 PPV  ·  0 channels
+  UK| SERIE A TEAM PPV  ·  0 channels
+  UK| SOCCER REPLAY ᴿᴬᵂ  ·  0 channels
+  UK| LIVE FOOTBALL PPV  ·  0 channels
+  UK| CYMRU FOOTBALL PPV  ·  0 channels
+  UK| SKY SPORT+ PPV ᴿᴬᵂ  ·  0 channels
+  UK| TNT SPORT EVENT  ·  0 channels
+  UK| MAX PPV  ·  0 channels
+  UK| HBO MAX PPV  ·  0 channels
+  UK| DAZN PPV VIP  ·  0 channels
+  UK| DAZN PPV  ·  0 channels
+  UK| AMAZON PRIME PPV  ·  0 channels
+  UK| NATIONAL LEAGUE PPV  ·  0 channels
+  UK| HUB PREMIER PPV  ·  0 channels
+  UK| EU GAME PASS PPV  ·  0 channels
+  UK| PPV EVENT  ·  0 channels
+  UK| PPV EVENT ⁽ᴮᴷ⁾  ·  0 channels
+  UK| NETFLIX PPV  ·  0 channels
+  UK| ESPN+ PPV  ·  0 channels
+  UK| FA PLAYER PPV  ·  0 channels
+  UK| MONO MAX PPV  ·  0 channels
+  UK| BBC STREAM PPV  ·  0 channels
+  UK| PSF PPV  ·  0 channels
+  IE| LOI PPV  ·  0 channels
+  IE| SETANTA PPV  ·  0 channels
+  IE| NIFL PREMIERSHIP PPV  ·  0 channels
+  IE| CLUBBER PPV  ·  0 channels
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 27 game(s) not found by then
+
+Today's games and where they were found
+  12:30  Brentford v Newcastle United  (epl)
+      not taken: Sky Sports Racing HEVC 4K — Raceday Live · Live Racing: Alex Hammond, Jamie Lynch and Hayley Moore bring the G1 Long Walk Hurdle live from
+  12:30  Birmingham City v West Ham United  (champ)
+      not found on any of your channels
+  12:30  Bristol City v Cardiff City  (champ)
+      not found on any of your channels
+  12:30  Millwall v Charlton Athletic  (champ)
+      not found on any of your channels
+  12:30  Swansea City v Preston North End  (champ)
+      not found on any of your channels
+  12:30  Watford v Bolton Wanderers  (champ)
+      not found on any of your channels
+  13:00  Sevilla v Racing Santander  (laliga)
+      not taken: Sky Sports Racing HEVC 4K — Raceday Live · Live Racing: Alex Hammond, Jamie Lynch and Hayley Moore bring the G1 Long Walk Hurdle live from
+  14:00  Sassuolo v Parma  (seriea)
+      not found on any of your channels
+  14:30  Bayer Leverkusen v Eintracht Frankfurt  (bundes)
+      not found on any of your channels
+  14:30  FC Augsburg v SC Paderborn 07  (bundes)
+      not found on any of your channels
+  14:30  Mainz v FC Cologne  (bundes)
+      not found on any of your channels
+  14:30  SV Elversberg v Hamburg SV  (bundes)
+      not found on any of your channels
+  15:00  AFC Bournemouth v Coventry City  (epl)
+      not found on any of your channels
+  15:00  Leeds United v Fulham  (epl)
+      not found on any of your channels
+  15:00  Manchester City v Hull City  (epl)
+      1 broadcaster guide: Premier Sports 1 Ireland HEVC 4K  — Live Premier League: Man City v Hull
+  15:00  Dundee United v Kilmarnock  (spfl)
+      3 club TV: SPFL 02:
+  15:00  Hibernian v St Johnstone  (spfl)
+      not found on any of your channels
+  15:00  Motherwell v Dundee  (spfl)
+      not found on any of your channels
+  15:00  St Mirren v Falkirk  (spfl)
+      not found on any of your channels
+  15:00  Burnley v Stoke City  (champ)
+      not found on any of your channels
+  15:00  Derby County v Lincoln City  (champ)
+      not found on any of your channels
+  15:00  Middlesbrough v Portsmouth  (champ)
+      not found on any of your channels
+  15:00  Norwich City v Wolverhampton Wanderers  (champ)
+      not found on any of your channels
+  15:00  Southampton v Blackburn Rovers  (champ)
+      not found on any of your channels
+  15:00  Wrexham v Queens Park Rangers  (champ)
+      not found on any of your channels
+  15:15  Valencia v Espanyol  (laliga)
+      not found on any of your channels
+  17:00  AC Milan v Como  (seriea)
+      not found on any of your channels
+  17:30  Liverpool v Tottenham Hotspur  (epl)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live SNF: Liverpool v Spurs
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live SNF: Liverpool v Spurs
+  17:30  Osasuna v Villarreal  (laliga)
+      1 broadcaster guide: Premier Sports 2 RAW  — Live LALIGA: Osasuna v Villarreal
+      1 broadcaster guide: Premier Sports 2 Ireland HEVC 4K  — Live LALIGA: Osasuna v Villarreal
+  17:30  RB Leipzig v Borussia Dortmund  (bundes)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live B'Liga: RB Leipzig v Dortmund
+  19:45  AS Roma v Juventus  (seriea)
+      not found on any of your channels
+  20:00  Barcelona v Real Sociedad  (laliga)
+      not found on any of your channels
+
+Shown: 5 games on your channels (finished 5), 0 goals shows

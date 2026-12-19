@@ -1,0 +1,94 @@
+JPTV Live Sports scan · Sat 19 Dec 2026, 16:10
+
+Games found per category
+  7  Sport
+  1  General /
+  1  Spfl/scottish PPV
+  1  Prime
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 32 (on now 18, still to come 6, finished 8)
+Channels looked at: 1836 (radio stations left out: 63)
+Full scan (every candidate group): bundes: no group has had its games yet
+Step 1: 328 sports channels, their guide read once: 202 listings around today's kick-offs
+Step 1, sports channels: 7 of 32 games found so far
+Provider groups: 0 could be read; all of them read (a full scan)
+Step 2, competition groups: 7 of 32 games found so far
+Step 3, club channels: 8 of 32 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 24 game(s) not found by then
+
+Today's games and where they were found
+  12:30  Brentford v Newcastle United  (epl)
+      1 broadcaster guide: TNT Sports 1 HEVC 4K  — Live PL: Brentford v Newcastle
+  12:30  Birmingham City v West Ham United  (champ)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live EFL: Birmingham v West Ham
+      1 broadcaster guide: ITV1 4K  — EFL Live: Birmingham City v West Ham United
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: Birmingham v West Ham
+  12:30  Bristol City v Cardiff City  (champ)
+      not found on any of your channels
+  12:30  Millwall v Charlton Athletic  (champ)
+      not found on any of your channels
+  12:30  Swansea City v Preston North End  (champ)
+      not found on any of your channels
+  12:30  Watford v Bolton Wanderers  (champ)
+      1 broadcaster guide: Sky Sports+ HEVC 4K  — Live EFL: Watford v Bolton
+  13:00  Sevilla v Racing Santander  (laliga)
+      not taken: Sky Sports Racing HEVC 4K — Raceday Live · Live Racing: Alex Hammond, Jamie Lynch and Hayley Moore bring the G1 Long Walk Hurdle live from
+      not taken: Racing TV VIP HD — The Full SP: Live Racing · Today's live racing action from Aintree, Sandown, Wetherby and Navan.
+  14:00  Sassuolo v Parma  (seriea)
+      not found on any of your channels
+  14:30  Bayer Leverkusen v Eintracht Frankfurt  (bundes)
+      not found on any of your channels
+  14:30  FC Augsburg v SC Paderborn 07  (bundes)
+      not found on any of your channels
+  14:30  Mainz v FC Cologne  (bundes)
+      not found on any of your channels
+  14:30  SV Elversberg v Hamburg SV  (bundes)
+      not found on any of your channels
+  15:00  AFC Bournemouth v Coventry City  (epl)
+      not found on any of your channels
+  15:00  Leeds United v Fulham  (epl)
+      not found on any of your channels
+  15:00  Manchester City v Hull City  (epl)
+      1 broadcaster guide: Premier Sports 1 Ireland HEVC 4K  — Live Premier League: Man City v Hull
+  15:00  Dundee United v Kilmarnock  (spfl)
+      3 club TV: SPFL 02:
+  15:00  Hibernian v St Johnstone  (spfl)
+      not found on any of your channels
+  15:00  Motherwell v Dundee  (spfl)
+      not found on any of your channels
+  15:00  St Mirren v Falkirk  (spfl)
+      not found on any of your channels
+  15:00  Burnley v Stoke City  (champ)
+      not found on any of your channels
+  15:00  Derby County v Lincoln City  (champ)
+      not found on any of your channels
+  15:00  Middlesbrough v Portsmouth  (champ)
+      not found on any of your channels
+  15:00  Norwich City v Wolverhampton Wanderers  (champ)
+      not found on any of your channels
+  15:00  Southampton v Blackburn Rovers  (champ)
+      not found on any of your channels
+  15:00  Wrexham v Queens Park Rangers  (champ)
+      not found on any of your channels
+  15:15  Valencia v Espanyol  (laliga)
+      not found on any of your channels
+  17:00  AC Milan v Como  (seriea)
+      not found on any of your channels
+  17:30  Liverpool v Tottenham Hotspur  (epl)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live SNF: Liverpool v Spurs
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live SNF: Liverpool v Spurs
+  17:30  Osasuna v Villarreal  (laliga)
+      1 broadcaster guide: Premier Sports 2 RAW  — Live LALIGA: Osasuna v Villarreal
+      1 broadcaster guide: Premier Sports 2 Ireland HEVC 4K  — Live LALIGA: Osasuna v Villarreal
+  17:30  RB Leipzig v Borussia Dortmund  (bundes)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live B'Liga: RB Leipzig v Dortmund
+  19:45  AS Roma v Juventus  (seriea)
+      not found on any of your channels
+  20:00  Barcelona v Real Sociedad  (laliga)
+      not found on any of your channels
+
+Shown: 8 games on your channels (finished 3), 0 goals shows

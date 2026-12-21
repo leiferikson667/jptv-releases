@@ -1,0 +1,68 @@
+JPTV Live Sports scan · Mon 21 Dec 2026, 21:04
+
+Games found per category
+  1  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| LA LIGA TEAM PPV   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  2  Sport
+  1  EPL Premier League PPV
+  1  Prime
+  1  LA Liga Team PPV
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, laliga, seriea, bundes, ligue1, scocup, scolcup, uecl · today's fixtures: 2 (on now 2, still to come 0, finished 0)
+Channels looked at: 1836 (radio stations left out: 63)
+
+Learnt groups read for epl, laliga (plus the broadcasters' and clubs' channels, always) (3)
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ
+  UK| EPL PREMIER LEAGUE PPV
+  UK| LA LIGA TEAM PPV
+Step 1: 328 sports channels, their guide read once: 93 listings around today's kick-offs
+Step 1, sports channels: 2 of 2 games found so far
+Provider groups: 38 could be read; 5 read (what's been learnt), 33 left out
+Step 2, competition groups: 2 of 2 games found so far
+Step 3, club channels: 2 of 2 games found so far
+
+Provider groups read (5)
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  37 channels
+  UK| PREMIER LEAGUE+ PPV  ·  11 channels
+  UK| LA LIGA TEAM PPV  ·  23 channels
+  UK| VIDIO EPL PPV  ·  0 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  0 channels
+Event channels not read in time (20 s): 50 of 68
+
+Event channels read (their own short guide) (18)
+  UK: EPL 01: 20:00 Chelsea vs Aston Villa  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 01: 20:00 Chelsea vs Aston Villa  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+
+Today's games and where they were found
+  20:00  Chelsea v Aston Villa  (epl)
+      1 broadcaster guide: Sky Sports Main Event UHD 3840P  — Live MNF: Chelsea v Aston Villa
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live MNF: Chelsea v Aston Villa
+      2 competition group: UK: EPL 01: 20:00 Chelsea vs Aston Villa  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]
+      3 club TV: UK: CHELSEA TV ᴴᴰ ◉
+      4 event: UK: EPL 01: 20:00 Chelsea vs Aston Villa
+  20:00  Athletic Club v Real Betis  (laliga)
+      1 broadcaster guide: Premier Sports 1 Ireland HEVC 4K  — Live LALIGA: Athletic Club v Real Betis
+      1 broadcaster guide: Premier Sports 1 RAW  — Live LALIGA: Athletic Club v Real Betis
+      2 competition group: UK: LA LIGA - ATHLETIC BILBAO  [UK| LA LIGA TEAM PPV]
+      2 competition group: UK: LA LIGA - REAL BETIS  [UK| LA LIGA TEAM PPV]
+
+Shown: 2 games on your channels (finished 0), 0 goals shows

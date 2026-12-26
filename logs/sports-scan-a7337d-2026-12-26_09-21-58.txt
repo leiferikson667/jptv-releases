@@ -1,0 +1,294 @@
+JPTV Live Sports scan · Sat 26 Dec 2026, 09:21
+
+Games found per category
+  5  UK ~ Scottish Football   [PPV / event category read]
+  4  UK ~ Scottish Football Clubs   [PPV / event category read]
+  0  LIVE ~ AMAZON EVENTS   [PPV / event category read]
+  0  LIVE ~ EPL   [PPV / event category read]
+  0  Live ~ France Ligue 1 ⚽️   [PPV / event category read]
+  0  Live ~ La Liga   [PPV / event category read]
+  0  Live ~ PPV Special Events   [PPV / event category read]
+  0  Live ~ PPV Supplier 1 (Times are US EASTERN TIME'S)   [PPV / event category read]
+  0  Live ~ PPV Supplier 2   [PPV / event category read]
+  0  Live ~ PPV Supplier 3   [PPV / event category read]
+  0  Live ~ PPV Supplier 4   [PPV / event category read]
+  0  Live ~ Serie A   [PPV / event category read]
+  0  LIVE~ Cymru Football   [PPV / event category read]
+  0  UK ~ CUP FOOTBALL & FRIENDLIES   [PPV / event category read]
+  0  UK ~ EFL CHAMPIONSHIP TEAMS   [PPV / event category read]
+  0  UK ~ EFL I FOLLOW   [PPV / event category read]
+  0  UK ~ EFL LEAGUE 1 TEAMS   [PPV / event category read]
+  0  UK ~ EFL LEAGUE 2 TEAMS   [PPV / event category read]
+  0  UK ~ EPL CLUBS   [PPV / event category read]
+  0  US ~ MLS   [PPV / event category read]
+  12  UK ~ EFL Championship Teams
+  11  UK ~ EFL I Follow
+  7  UK ~ EPL Clubs
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, scocup, scolcup · today's fixtures: 24 (on now 0, still to come 24, finished 0)
+Channels looked at: 9751 (radio stations left out: 33)
+Full scan (every candidate group): epl: nothing learnt yet; champ: nothing learnt yet; spfl: nothing learnt yet
+Step 1: 297 sports channels, their guide read once: 0 listings around today's kick-offs
+Step 1, sports channels: 0 of 24 games found so far
+Provider groups: 20 could be read; all of them read (a full scan)
+Step 2, competition groups: 19 of 24 games found so far
+Step 3, club channels: 24 of 24 games found so far
+
+Provider groups read (20)
+  UK ~ EPL CLUBS  ·  23 channels
+  UK ~ EFL I FOLLOW  ·  35 channels
+  UK ~ EFL CHAMPIONSHIP TEAMS  ·  24 channels
+  UK ~ EFL LEAGUE 1 TEAMS  ·  24 channels
+  UK ~ EFL LEAGUE 2 TEAMS  ·  24 channels
+  LIVE ~ EPL  ·  22 channels
+  US ~ MLS  ·  7 channels
+  Live ~ France Ligue 1 ⚽️  ·  6 channels
+  Live ~ La Liga  ·  20 channels
+  Live ~ Serie A  ·  20 channels
+  UK ~ CUP FOOTBALL & FRIENDLIES  ·  116 channels
+  UK ~ Scottish Football  ·  55 channels
+  UK ~ Scottish Football Clubs  ·  33 channels
+  LIVE~ Cymru Football  ·  10 channels
+  Live ~ PPV Special Events  ·  52 channels
+  Live ~ PPV Supplier 1 (Times are US EASTERN TIME'S)  ·  25 channels
+  Live ~ PPV Supplier 2  ·  22 channels
+  Live ~ PPV Supplier 3  ·  10 channels
+  Live ~ PPV Supplier 4  ·  16 channels
+  LIVE ~ AMAZON EVENTS  ·  10 channels
+
+Event channels read (their own short guide) (140)
+  EPL : AFC Bournemouth  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Arsenal  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Aston Villa  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brentford  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brighton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Chelsea  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Coventry City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Crystal Palace  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Everton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Fulham  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Hull City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Ipswich  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Leeds United  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Liverpool  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester Utd  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Newcastle United FC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Nottingham Forest  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Sunderland AFC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Tottenham  [UK ~ EPL CLUBS]  ·  0 programmes
+  LFCTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV SD  [UK ~ EPL CLUBS]  ·  12 programmes
+  EFL/ I Follow will show here on game day  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL01: Bolton Wanderers 12:30 Burnley (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL02: Blackburn Rovers 15:00 Birmingham City (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL03: Cardiff City 15:00 Millwall (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL04: Charlton Athletic 15:00 Southampton (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL05: Lincoln City 15:00 West Bromwich Albion (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL06: Portsmouth 15:00 Watford (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL07: Preston North End 15:00 Derby County (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL08: Queens Park Rangers 15:00 Bristol City (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL09: Stoke City 15:00 Wrexham (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL10: West Ham United 15:00 Norwich City (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL11: Wolverhampton Wanderers 15:00 Swansea City (CH) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL12: Bradford City 15:00 Stockport County (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL13: Burton Albion 15:00 Sheffield Wednesday (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL14: Doncaster Rovers 15:00 Wigan Athletic (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL15: Huddersfield Town 15:00 Blackpool (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL16: Leicester City 15:00 AFC Wimbledon (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL17: Luton Town 15:00 Bromley (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL18: Mansfield Town 15:00 Barnsley (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL19: MK Dons 15:00 Leyton Orient (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL20: Notts County 15:00 Cambridge United (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL21: Oxford United 15:00 Plymouth Argyle (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL22: Stevenage 15:00 Reading (L1) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL23: Barnet 15:00 Colchester United (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL24: Bristol Rovers 15:00 Walsall (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL25: Cheltenham Town 15:00 Port Vale (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL26: Chesterfield 15:00 Northampton Town (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL27: Crawley Town 15:00 Gillingham (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL28: Exeter City 15:00 Newport County (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL29: Fleetwood Town 15:00 Crewe Alexandra (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL30: Oldham Athletic 15:00 York City (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL31: Rotherham United 15:00 Rochdale (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL32: Salford City 15:00 Grimsby Town (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL33: Shrewsbury Town 15:00 Swindon Town (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL34: Tranmere Rovers 15:00 Accrington Stanley (L2) 26/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  CHAMP | Birmingham City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Blackburn Rovers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Bolton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Bristol City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Burnley  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Cardiff City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Charlton Athletic  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Derby County  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Lincoln City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Middlesbrough  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Millwall  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Norwich City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Portsmouth  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Preston North End  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Queens Park Rangers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Sheffield United  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Southampton  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Stoke City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Swansea City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Watford  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | West Bromwich Albion  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | West Ham United  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Wolverhampton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Wrexham  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  L1 | AFC Wimbledon  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Barnsley  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Blackpool  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Bradford City  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Bromley  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Burton Albion  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Cambridge United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Doncaster Rovers  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Huddersfield Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Leicester City  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Leyton Orient  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Luton Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Mansfield Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | MK Dons  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Notts County  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Oxford United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Peterborough United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Plymouth Argyle  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  Sky Sports Plus Event 1  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 2  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 3  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 4  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 5  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 6  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 7  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 8  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 9  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 10  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 11  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 12  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 13  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 14  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 15  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 16  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 17  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 18  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 19  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 20  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 21  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 22  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 23  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 24  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 25  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 26  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 27  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 28  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 29  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 30  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 31  [UK ~ Sky Sports+]  ·  0 programmes
+  Sky Sports Plus Event 32  [UK ~ Sky Sports+]  ·  0 programmes
+  TNT Sports | Event 1  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 2  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 3  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 4  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 5  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 6  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 7  [UK ~ TNT Sports]  ·  0 programmes
+  TNT Sports | Event 8  [UK ~ TNT Sports]  ·  0 programmes
+
+Learning (4)
+  epl: learnt UK ~ EPL CLUBS
+  champ: learnt UK ~ EFL I FOLLOW
+  champ: learnt UK ~ EFL CHAMPIONSHIP TEAMS
+  spfl: learnt UK ~ Scottish Football
+
+Today's games and where they were found
+  12:30  Aston Villa v Leeds United  (epl)
+      2 competition group: EPL : Aston Villa  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Leeds United  [UK ~ EPL CLUBS]
+  12:30  Bolton Wanderers v Burnley  (champ)
+      2 competition group: CHAMP | Bolton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Burnley  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL01: Bolton Wanderers 12:30 Burnley (CH) 26/12
+  12:30  Sheffield United v Middlesbrough  (champ)
+      2 competition group: CHAMP | Middlesbrough  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Sheffield United  [UK ~ EFL CHAMPIONSHIP TEAMS]
+  15:00  Everton v Sunderland  (epl)
+      2 competition group: EPL : Everton  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Sunderland AFC  [UK ~ EPL CLUBS]
+  15:00  Fulham v Brighton & Hove Albion  (epl)
+      2 competition group: EPL : Brighton  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Fulham  [UK ~ EPL CLUBS]
+  15:00  Ipswich Town v Brentford  (epl)
+      2 competition group: EPL : Brentford  [UK ~ EPL CLUBS]
+      2 competition group: EPL | Ipswich  [UK ~ EPL CLUBS]
+  15:00  Tottenham Hotspur v AFC Bournemouth  (epl)
+      2 competition group: EPL : AFC Bournemouth  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Tottenham  [UK ~ EPL CLUBS]
+  15:00  Celtic v Motherwell  (spfl)
+      3 club TV: Motherwell TV
+      4 PPV / event group: SF Fixture 01: 15:00 Celtic vs Motherwell 26/12  [UK ~ Scottish Football]
+  15:00  Dundee v St Mirren  (spfl)
+      3 club TV: DUNDEE FC TV
+      3 club TV: ST MIRREN TV
+      4 PPV / event group: SF Fixture 02: 15:00 Dundee vs St. Mirren 26/12  [UK ~ Scottish Football]
+  15:00  Falkirk v Dundee United  (spfl)
+      3 club TV: SPFL 02:
+      4 PPV / event group: SF Fixture 03: 15:00 Falkirk vs Dundee United 26/12  [UK ~ Scottish Football]
+  15:00  St Johnstone v Aberdeen  (spfl)
+      3 club TV: ABERDEEN TV
+      4 PPV / event group: SF Fixture 04: 15:00 St. Johnstone vs Aberdeen 26/12  [UK ~ Scottish Football]
+  15:00  Blackburn Rovers v Birmingham City  (champ)
+      2 competition group: CHAMP | Birmingham City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Blackburn Rovers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL02: Blackburn Rovers 15:00 Birmingham City (CH) 26/12
+  15:00  Cardiff City v Millwall  (champ)
+      2 competition group: CHAMP | Cardiff City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Millwall  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL03: Cardiff City 15:00 Millwall (CH) 26/12
+  15:00  Charlton Athletic v Southampton  (champ)
+      2 competition group: CHAMP | Charlton Athletic  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Southampton  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL04: Charlton Athletic 15:00 Southampton (CH) 26/12
+  15:00  Lincoln City v West Bromwich Albion  (champ)
+      2 competition group: CHAMP | Lincoln City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | West Bromwich Albion  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL05: Lincoln City 15:00 West Bromwich Albion (CH) 26/12
+  15:00  Portsmouth v Watford  (champ)
+      2 competition group: CHAMP | Portsmouth  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Watford  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL06: Portsmouth 15:00 Watford (CH) 26/12
+  15:00  Preston North End v Derby County  (champ)
+      2 competition group: CHAMP | Derby County  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Preston North End  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL07: Preston North End 15:00 Derby County (CH) 26/12
+  15:00  Queens Park Rangers v Bristol City  (champ)
+      2 competition group: CHAMP | Bristol City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Queens Park Rangers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL08: Queens Park Rangers 15:00 Bristol City (CH) 26/12
+  15:00  Stoke City v Wrexham  (champ)
+      2 competition group: CHAMP | Stoke City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Wrexham  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL09: Stoke City 15:00 Wrexham (CH) 26/12
+  15:00  West Ham United v Norwich City  (champ)
+      2 competition group: CHAMP | Norwich City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | West Ham United  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL10: West Ham United 15:00 Norwich City (CH) 26/12
+  15:00  Wolverhampton Wanderers v Swansea City  (champ)
+      2 competition group: CHAMP | Swansea City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Wolverhampton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL11: Wolverhampton Wanderers 15:00 Swansea City (CH) 26/12
+  17:30  Hull City v Liverpool  (epl)
+      2 competition group: EPL | Hull City  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Liverpool  [UK ~ EPL CLUBS]
+  17:45  Kilmarnock v Rangers  (spfl)
+      3 club TV: KILMARNOCK TV
+      3 club TV: Rangers TV HD
+      4 PPV / event group: SF Fixture 05: 17:45 Kilmarnock vs Rangers 26/12  [UK ~ Scottish Football]
+  20:00  Newcastle United v Manchester City  (epl)
+      2 competition group: EPL : Manchester City  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Newcastle United FC  [UK ~ EPL CLUBS]
+
+Shown: 24 games on your channels (finished 0), 0 goals shows

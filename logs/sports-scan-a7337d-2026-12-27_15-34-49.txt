@@ -1,0 +1,156 @@
+JPTV Live Sports scan · Sun 27 Dec 2026, 15:34
+
+Games found per category
+  1  UK ~ Scottish Football   [PPV / event category read]
+  0  LIVE ~ EPL   [PPV / event category read]
+  0  UK ~ EPL CLUBS   [PPV / event category read]
+  4  UK ~ Sky Sports
+  3  UK ~ EPL Clubs
+  2  Live ~ EPL
+  1  UK ~ Scottish Football Clubs
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, scocup, scolcup, laliga, seriea, bundes, uecl, intl, unl, wcq · today's fixtures: 4 (on now 1, still to come 2, finished 1)
+Channels looked at: 1687 (radio stations left out: 1)
+
+Learnt groups read for spfl, epl (plus the broadcasters' and clubs' channels, always) (3)
+  UK ~ Scottish Football
+  UK ~ EPL CLUBS
+  LIVE ~ EPL
+Step 1: 275 sports channels, their guide read once: 105 listings around today's kick-offs
+Step 1, sports channels: 4 of 4 games found so far
+Provider groups: 20 could be read; 3 read (what's been learnt), 17 left out
+Step 2, competition groups: 4 of 4 games found so far
+Step 3, club channels: 4 of 4 games found so far
+
+Provider groups read (3)
+  UK ~ EPL CLUBS  ·  23 channels
+  LIVE ~ EPL  ·  22 channels
+  UK ~ Scottish Football  ·  55 channels
+
+Event channels read (their own short guide) (100)
+  EPL : AFC Bournemouth  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Arsenal  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Aston Villa  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brentford  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brighton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Chelsea  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Coventry City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Crystal Palace  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Everton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Fulham  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Hull City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Ipswich  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Leeds United  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Liverpool  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester Utd  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Newcastle United FC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Nottingham Forest  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Sunderland AFC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Tottenham  [UK ~ EPL CLUBS]  ·  0 programmes
+  LFCTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV SD  [UK ~ EPL CLUBS]  ·  12 programmes
+  EPL01:  [LIVE ~ EPL]  ·  12 programmes
+  EPL02:  [LIVE ~ EPL]  ·  12 programmes
+  EPL03:  [LIVE ~ EPL]  ·  12 programmes
+  EPL04:  [LIVE ~ EPL]  ·  12 programmes
+  EPL05:  [LIVE ~ EPL]  ·  12 programmes
+  EPL06:  [LIVE ~ EPL]  ·  12 programmes
+  EPL07:  [LIVE ~ EPL]  ·  12 programmes
+  EPL08: Coventry 14:00 Chelsea 27/12  [LIVE ~ EPL]  ·  12 programmes
+  EPL09: Man Utd 16:30 Nottingham Forest 27/12  [LIVE ~ EPL]  ·  12 programmes
+  EPL10: Crystal Palace 19:00 Arsenal 27/12  [LIVE ~ EPL]  ·  12 programmes
+  CA | Fubo Sports 1  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 2  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 3  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 4  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 5  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 6  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 1  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 2  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 3  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 4  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 5  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 6  [LIVE ~ EPL]  ·  0 programmes
+  SF Fixture 01: 12:00 Hearts vs Hibernian  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 02:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 03:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 04:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 05:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 06:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 07:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 08:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 01:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 02:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 03:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 04:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 05:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 06:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 07:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 08:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 09:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 10:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 11:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 12:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 00:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 01: Queens P 19:30 Raith 18/12  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 02:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 03:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 4:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 5:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 06:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 07:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 08:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Championship 09:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 00:  [UK ~ Scottish Football]  ·  0 programmes
+  SPL01: Celtic 15:00 Motherwell 26/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPL02: Dundee 15:00 St. Mirren 26/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPL03: Falkirk 15:00 Dundee United 26/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPL04: St. Johnstone 15:00 Aberdeen 26/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPL05: Kilmarnock 17:45 Rangers 26/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPL06: Hearts 12:00 Hibernian 27/12  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 07:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 07:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 09:  [UK ~ Scottish Football]  ·  0 programmes
+  SPL 09:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 1:  Ross County  vs Hibernian  3:00pm  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 2:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 3:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 4:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 5:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 6:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 7:  [UK ~ Scottish Football]  ·  0 programmes
+  Scottish Cup 8:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 15:  [UK ~ Scottish Football]  ·  0 programmes
+  Spare:  [UK ~ Scottish Football]  ·  0 programmes
+  Spare:  [UK ~ Scottish Football]  ·  0 programmes
+  Spare:  [UK ~ Scottish Football]  ·  0 programmes
+  Spare:  [UK ~ Scottish Football]  ·  0 programmes
+  SL06:  [UK ~ Scottish Football]  ·  0 programmes
+
+Today's games and where they were found
+  12:00  Heart of Midlothian v Hibernian  (spfl)
+      1 broadcaster guide: Sky Sports Football UHD  — Live SPFL: Hearts v Hibernian
+      3 club TV: HEARTS TV
+      3 club TV: HIBS TV
+      4 PPV / event group: SF Fixture 01: 12:00 Hearts vs Hibernian  [UK ~ Scottish Football]
+  14:00  Coventry City v Chelsea  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live PL: Coventry City v Chelsea
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live PL: Coventry City v Chelsea
+      2 competition group: EPL : Chelsea  [UK ~ EPL CLUBS]
+      2 competition group: EPL | Coventry City  [UK ~ EPL CLUBS]
+  16:30  Manchester United v Nottingham Forest  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live PL: Man Utd v Nott'm Forest
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live PL: Man Utd v Nott'm Forest
+      2 competition group: EPL : Manchester Utd  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Nottingham Forest  [UK ~ EPL CLUBS]
+      4 event: EPL09: Man Utd 16:30 Nottingham Forest 27/12
+  19:00  Crystal Palace v Arsenal  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live PL: Crystal Palace v Arsenal
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live PL: Crystal Palace v Arsenal
+      2 competition group: EPL : Arsenal  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Crystal Palace  [UK ~ EPL CLUBS]
+      4 event: EPL10: Crystal Palace 19:00 Arsenal 27/12
+
+Shown: 4 games on your channels (finished 1), 0 goals shows

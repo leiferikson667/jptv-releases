@@ -1,0 +1,234 @@
+JPTV Live Sports scan · Tue 29 Dec 2026, 11:20
+
+Games found per category
+  0  |IE| CLUBBER PPV   [PPV / event category read]
+  0  |IE| LOI PPV   [PPV / event category read]
+  0  |IE| SETANTA PPV   [PPV / event category read]
+  0  |UK| CYMRU FOOTBALL PPV   [PPV / event category read]
+  0  |UK| DISCOVERY+ PPV   [PPV / event category read]
+  0  |UK| EFL SOCCER   [PPV / event category read]
+  0  |UK| EPL SOCCER   [PPV / event category read]
+  0  |UK| EPL+ PPV   [PPV / event category read]
+  0  |UK| PPV EVENTS   [PPV / event category read]
+  0  |UK| SCOTTISH FOOTBALL   [PPV / event category read]
+  0  |UK| SOCCER REPLAY   [PPV / event category read]
+  0  |UK| VIAPLAY PPV   [PPV / event category read]
+
+Newly ticked competitions only (the others' games kept as they were)
+Leagues: l1, l2 · today's fixtures: 24 (on now 0, still to come 24, finished 0)
+Channels looked at: 1242 (radio stations left out: 1)
+Full scan (every candidate group): l1: nothing learnt yet; l2: nothing learnt yet
+Step 1: 78 sports channels, their guide read once: 85 listings around today's kick-offs
+Step 1, sports channels: 0 of 24 games found so far
+Provider groups: 12 could be read; all of them read (a full scan)
+Step 2, competition groups: 0 of 24 games found so far
+Step 3, club channels: 0 of 24 games found so far
+
+Provider groups read (12)
+  |UK| EFL SOCCER  ·  42 channels
+  |UK| EPL+ PPV  ·  10 channels
+  |UK| EPL SOCCER  ·  31 channels
+  |UK| SCOTTISH FOOTBALL  ·  16 channels
+  |UK| CYMRU FOOTBALL PPV  ·  16 channels
+  |UK| SOCCER REPLAY  ·  56 channels
+  |UK| PPV EVENTS  ·  141 channels
+  |UK| VIAPLAY PPV  ·  55 channels
+  |UK| DISCOVERY+ PPV  ·  100 channels
+  |IE| CLUBBER PPV  ·  20 channels
+  |IE| SETANTA PPV  ·  30 channels
+  |IE| LOI PPV  ·  15 channels
+
+Event channels read (their own short guide) (140)
+  UK: L2 | SWINDON TOWN  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 1 : Final Oldham vs Southend // UK Sun 1 Jun 3:00pm // ET Sun 1 Jun 10:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 2 : Boreham Wood vs Maidstone // UK Sun 18 May 11:30am // ET Sun 18 May 6:30am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 3 : Scunthorpe vs Chester // UK Sun 18 May 3:00pm // ET Sun 18 May 10:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 4 : Altrincham vs Tamworth // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 5 : Braintree vs Rochdale // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 6 : Eastleigh vs York // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 7 : Gateshead vs Southend // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 8 : Hartlepool vs Forest Green // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 9 : Maidenhead vs Boston // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 10 : Oldham vs Ebbsfleet // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: National League 11 : Solihull Moors vs Dagenham & Redbridge // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 12 : Sutton vs Woking // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 13 : Wealdstone vs FC Halifax Town // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 14 : WestonsuperMare vs Truro // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 15 : Worthing vs Dorking // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 16 : Kidderminster Harriers vs Hereford // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 17 : Scunthorpe vs Peterborough Sports // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League 18 : MultiMatch Live // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 19  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 20  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 21  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 22  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 23  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 24  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 25  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 26  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 27  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 28  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 29  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 30  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 31  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 32  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 33  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 34  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 35  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 36  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 37  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: UK - National League : Event 38  [|UK| EFL SOCCER]  ·  0 programmes
+  UK: Premier League+ 1  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 2  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 3  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 4  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 5  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 6  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 7  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 8  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 9  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: Premier League+ 10  [|UK| EPL+ PPV]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 1  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 2  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 3  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 4  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 5  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 6  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL -  PREMIERE LEAGUE 7  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 8  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 9  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: EPL - PREMIERE LEAGUE 10  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL ARSENAL  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL ASTON VILLA  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL AFC BOURNEMOUTH  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL BRENTFORD  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL BRIGHTON  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL CHELSEA  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL SUNDERLAND  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL LEEDS  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL EVERTON  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL COVENTRY  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL CRYSTAL PALACE  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL FULHAM  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL LIVERPOOL  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL MANCHESTER CITY  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL MANCHESTER UTD  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL NEWCASTLE UTD  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL NOTTINGHAM FOREST  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL TOTTENHAM  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL IPSWICH  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - EPL HULL  [|UK| EPL SOCCER]  ·  0 programmes
+  UK: UK - SPFL 1 CELTIC TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 2 RANGERS TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 3 ABERDEEN TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 4 HIBERNIAN TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 5 ST JOHNSTONE TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 6 MOTHERWELL TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 7 KILMARNOCK TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 8 ROSS COUNTY TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 9 ST MIRREN TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 10 DUNDEE UTD TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL DUNDEE  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 12 HAMILTON TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 13 HEARTS TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 14 QUEEN'S PARK TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: UK - SPFL 15 PARTICK THISTLE TV  [|UK| SCOTTISH FOOTBALL]  ·  0 programmes
+  UK: Cymru Football 1  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: Cymru Football 2  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: Cymru Football 3  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: Cymru Football 4  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: Cymru Football 5  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: Cymru Football 6  [|UK| CYMRU FOOTBALL PPV]  ·  0 programmes
+  UK: UK -  UFC  UHD [LIVE-EVENT]  [PPV Events]  ·  0 programmes
+  UK: UK -  UFC 2 UHD [LIVE-EVENT]  [PPV Events]  ·  0 programmes
+  UK: UK - BOXING FEED 1 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - BOXING FEED 2 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - PPV [ ALL-SPORTS ]  [PPV Events]  ·  0 programmes
+  UK: UK - PPV FIGHTING UHD  [PPV Events]  ·  0 programmes
+  UK: UK - ITV PPV UHD  [PPV Events]  ·  0 programmes
+  UK: UK - PPV MMA 1 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - PPV MMA 2 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - PPV MMA 3 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 1 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 2 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 3 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 4 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 5 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - TNT SPORTS EXTRA 6 UHD  [PPV Events]  ·  0 programmes
+  UK: UK - RUSH SPORTS EPL 1 [EVENT-ONLY]  [PPV Events]  ·  0 programmes
+  UK: UK - RUSH SPORTS EPL 2 [EVENT-ONLY]  [PPV Events]  ·  0 programmes
+  UK: UK - RUSH SPORTS EPL 3 [EVENT-ONLY]  [PPV Events]  ·  0 programmes
+  UK: UK - RUSH SPORTS EPL 4 [EVENT-ONLY]  [PPV Events]  ·  0 programmes
+  UK: UK - RUSH SPORTS EPL 5 [EVENT-ONLY]  [PPV Events]  ·  0 programmes
+  UK: UK - SKY SPORTS MAIN EVENTS UHD  [Sports]  ·  0 programmes
+  UK: UK - SKY SPORTS MAIN EVENT FHD  [Sports]  ·  4 programmes
+  UK: UK - PDC DARTS TV 1 (Event Only)  [Sports]  ·  0 programmes
+  UK: UK - SKY SPORTS MAIN EVENT  [|UK| SPORTS]  ·  4 programmes
+  UK: UK - DAZN EVENT 1  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 2  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 3  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 4  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 5  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 6  [World Sports]  ·  0 programmes
+  UK: UK - DAZN EVENT 7  [World Sports]  ·  0 programmes
+  UK: UK - PREMIER LEAGUE TOP EVENT FHD  [Viaplay PPV]  ·  0 programmes
+  UK: UK - PREMIER LEAGUE TOP EVENT HD  [|UK| VIAPLAY PPV]  ·  0 programmes
+  UK: D+ (UK) Events 1: Rugby | Northampton Saints _ Vodacom Bulls | Investec Champions Cup | Quarter_Final | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+  UK: D+ (UK) Events 2: Professional Wrestling | WWE Raw | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+  UK: D+ (UK) Events 4: MLB Classic | 2023 Top Finishes | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+  UK: D+ (UK) Events 5: Rugby | Northampton Saints _ Vodacom Bulls | Investec Champions Cup | Quarter_Final | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+  UK: D+ (UK) Events 6: Professional Wrestling | WWE Raw | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+  UK: D+ (UK) Events 8: MLB Classic | 2023 Top Finishes | Wed 31 Jul 08:00  [Discovery+ PPV]  ·  0 programmes
+Step 4: the whole guide searched for 24 game(s) not found by then
+
+Today's games and where they were found
+  19:45  AFC Wimbledon v Luton Town  (l1)
+      not found on any of your channels
+  19:45  Barnsley v Burton Albion  (l1)
+      not found on any of your channels
+  19:45  Blackpool v Bradford City  (l1)
+      not found on any of your channels
+  19:45  Bromley v Oxford United  (l1)
+      not found on any of your channels
+  19:45  Cambridge United v Doncaster Rovers  (l1)
+      not found on any of your channels
+  19:45  Leyton Orient v Leicester City  (l1)
+      not found on any of your channels
+  19:45  Plymouth Argyle v Milton Keynes Dons  (l1)
+      not found on any of your channels
+  19:45  Sheffield Wednesday v Mansfield Town  (l1)
+      not found on any of your channels
+  19:45  Stockport County v Huddersfield Town  (l1)
+      not found on any of your channels
+  19:45  Wigan Athletic v Notts County  (l1)
+      not found on any of your channels
+  19:45  Wycombe Wanderers v Stevenage  (l1)
+      not found on any of your channels
+  19:45  Accrington Stanley v Rotherham United  (l2)
+      not found on any of your channels
+  19:45  Colchester United v Crawley Town  (l2)
+      not found on any of your channels
+  19:45  Crewe Alexandra v Tranmere Rovers  (l2)
+      not found on any of your channels
+  19:45  Gillingham v Barnet  (l2)
+      not found on any of your channels
+  19:45  Grimsby Town v Oldham Athletic  (l2)
+      not found on any of your channels
+  19:45  Newport County v Shrewsbury Town  (l2)
+      not found on any of your channels
+  19:45  Northampton Town v Cheltenham Town  (l2)
+      not found on any of your channels
+  19:45  Port Vale v Bristol Rovers  (l2)
+      not found on any of your channels
+  19:45  Rochdale v Salford City  (l2)
+      not found on any of your channels
+  19:45  Swindon Town v Exeter City  (l2)
+      not found on any of your channels
+  19:45  Walsall v Chesterfield  (l2)
+      not found on any of your channels
+  19:45  York City v Fleetwood Town  (l2)
+      not found on any of your channels
+  20:00  Reading v Peterborough United  (l1)
+      not found on any of your channels
+
+Shown: 0 games on your channels (finished 0), 0 goals shows

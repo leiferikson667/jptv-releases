@@ -1,0 +1,75 @@
+JPTV Live Sports scan · Thu 31 Dec 2026, 22:00
+
+Games found per category
+  1  Ireland /
+  1  Sport
+
+Leagues: epl, champ, l1, l2, facup, eflcup, spfl, spfl2, scocup, scolcup, ucl, uel, uecl, laliga, seriea, bundes, ligue1, erediv, primeira, mls, intl, unl, wcq, nfl, nba, nhl, mlb · today's fixtures: 22 (on now 5, still to come 2, finished 15)
+Channels looked at: 2569 (radio stations left out: 63)
+
+Learnt groups read for nba, nhl (plus the broadcasters' and clubs' channels, always) (2)
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+Step 1: 328 sports channels, their guide read once: 66 listings around today's kick-offs
+Step 1, sports channels: 1 of 22 games found so far
+Provider groups: 38 could be read; 0 read (what's been learnt), 38 left out
+Step 2, competition groups: 1 of 22 games found so far
+Step 3, club channels: 1 of 22 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (4)
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+Step 4: the whole guide searched for 21 game(s) not found by then
+
+Today's games and where they were found
+  00:00  Detroit Pistons v New Orleans Pelicans  (nba)
+      not found on any of your channels
+  00:00  Florida Panthers v Buffalo Sabres  (nhl)
+      not found on any of your channels
+  00:30  Toronto Raptors v Washington Wizards  (nba)
+      not found on any of your channels
+  00:30  Boston Bruins v Edmonton Oilers  (nhl)
+      not found on any of your channels
+  01:00  Chicago Bulls v Boston Celtics  (nba)
+      not found on any of your channels
+  02:00  Phoenix Suns v Philadelphia 76ers  (nba)
+      not found on any of your channels
+  02:00  Utah Jazz v New York Knicks  (nba)
+      not found on any of your channels
+  02:30  Vancouver Canucks v Seattle Kraken  (nhl)
+      not found on any of your channels
+  03:00  Golden State Warriors v Houston Rockets  (nba)
+      not found on any of your channels
+  03:00  Los Angeles Kings v Toronto Maple Leafs  (nhl)
+      not found on any of your channels
+  18:00  Charlotte Hornets v San Antonio Spurs  (nba)
+      not found on any of your channels
+  19:00  Ottawa Senators v Pittsburgh Penguins  (nhl)
+      not found on any of your channels
+  19:00  Detroit Red Wings v Carolina Hurricanes  (nhl)
+      not found on any of your channels
+  19:00  Tampa Bay Lightning v Montreal Canadiens  (nhl)
+      not found on any of your channels
+  19:00  Columbus Blue Jackets v Washington Capitals  (nhl)
+      not found on any of your channels
+  20:00  Atlanta Hawks v Milwaukee Bucks  (nba)
+      not found on any of your channels
+  20:00  Cleveland Cavaliers v LA Clippers  (nba)
+      not found on any of your channels
+  20:00  Indiana Pacers v Orlando Magic  (nba)
+      not found on any of your channels
+  20:00  Vegas Golden Knights v St. Louis Blues  (nhl)
+      not found on any of your channels
+  21:00  Minnesota Timberwolves v Denver Nuggets  (nba)
+      not found on any of your channels
+  23:00  Sacramento Kings v Brooklyn Nets  (nba)
+      not found on any of your channels
+  23:00  Utah Mammoth v Colorado Avalanche  (nhl)
+      1 broadcaster guide: Premier Sports 2 4K  — Live NHL: Colorado at Utah
+      1 broadcaster guide: Premier Sports 2 Ireland HEVC 4K  — Live NHL: Colorado at Utah
+
+Shown: 1 games on your channels (finished 0), 0 goals shows

@@ -1,0 +1,42 @@
+JPTV Live Sports scan · Thu 31 Dec 2026, 12:29
+
+Games found per category
+  (none)
+
+Leagues: epl, champ, l1, l2, facup, eflcup, spfl, spfl2, scocup, scolcup, ucl, uel, uecl, laliga, seriea, bundes, ligue1, erediv, primeira, mls, intl, unl, wcq, nfl, nba, nhl, mlb · today's fixtures: 6 (on now 0, still to come 0, finished 6)
+Channels looked at: 2569 (radio stations left out: 63)
+
+Learnt groups read for nba (plus the broadcasters' and clubs' channels, always) (2)
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+Step 1: 328 sports channels, their guide read once: 0 listings around today's kick-offs
+Step 1, sports channels: 0 of 6 games found so far
+Provider groups: 38 could be read; 0 read (what's been learnt), 38 left out
+Step 2, competition groups: 0 of 6 games found so far
+Step 3, club channels: 0 of 6 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (4)
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+Step 4: the whole guide searched for 6 game(s) not found by then
+Step 4b: 6 game(s) still missing (nba): 38 more group(s) read, 0 channel(s) found
+
+Today's games and where they were found
+  00:00  Detroit Pistons v New Orleans Pelicans  (nba)
+      not found on any of your channels
+  00:30  Toronto Raptors v Washington Wizards  (nba)
+      not found on any of your channels
+  01:00  Chicago Bulls v Boston Celtics  (nba)
+      not found on any of your channels
+  02:00  Phoenix Suns v Philadelphia 76ers  (nba)
+      not found on any of your channels
+  02:00  Utah Jazz v New York Knicks  (nba)
+      not found on any of your channels
+  03:00  Golden State Warriors v Houston Rockets  (nba)
+      not found on any of your channels
+
+Shown: 0 games on your channels (finished 0), 0 goals shows

@@ -1,0 +1,196 @@
+JPTV Live Sports scan · Fri 1 Jan 2027, 00:31
+
+Games found per category
+  0  LIVE ~ EPL   [PPV / event category read]
+  0  UK ~ EFL CHAMPIONSHIP TEAMS   [PPV / event category read]
+  0  UK ~ EFL I FOLLOW   [PPV / event category read]
+  0  UK ~ EFL LEAGUE 1 TEAMS   [PPV / event category read]
+  0  UK ~ EFL LEAGUE 2 TEAMS   [PPV / event category read]
+  0  UK ~ EPL CLUBS   [PPV / event category read]
+  12  UK ~ EFL Championship Teams
+  10  UK ~ EFL I Follow
+  4  UK ~ Sky Sports
+  1  UK ~ EPL Clubs
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, scocup, scolcup, laliga, seriea, bundes, uecl, intl, unl, wcq · today's fixtures: 13 (on now 0, still to come 13, finished 0)
+Channels looked at: 1687 (radio stations left out: 1)
+
+Learnt groups read for champ, epl (plus the broadcasters' and clubs' channels, always) (4)
+  UK ~ EFL I FOLLOW
+  UK ~ EFL CHAMPIONSHIP TEAMS
+  UK ~ EPL CLUBS
+  LIVE ~ EPL
+Step 1: 275 sports channels, their guide read once: 210 listings around today's kick-offs
+Step 1, sports channels: 4 of 13 games found so far
+Provider groups: 20 could be read; 6 read (what's been learnt), 14 left out
+Step 2, competition groups: 13 of 13 games found so far
+Step 3, club channels: 13 of 13 games found so far
+
+Provider groups read (6)
+  UK ~ EPL CLUBS  ·  23 channels
+  UK ~ EFL I FOLLOW  ·  35 channels
+  UK ~ EFL CHAMPIONSHIP TEAMS  ·  24 channels
+  UK ~ EFL LEAGUE 1 TEAMS  ·  24 channels
+  UK ~ EFL LEAGUE 2 TEAMS  ·  24 channels
+  LIVE ~ EPL  ·  22 channels
+
+Event channels read (their own short guide) (100)
+  EPL : AFC Bournemouth  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Arsenal  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Aston Villa  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brentford  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brighton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Chelsea  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Coventry City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Crystal Palace  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Everton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Fulham  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Hull City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Ipswich  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Leeds United  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Liverpool  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester Utd  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Newcastle United FC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Nottingham Forest  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Sunderland AFC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Tottenham  [UK ~ EPL CLUBS]  ·  0 programmes
+  LFCTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV SD  [UK ~ EPL CLUBS]  ·  12 programmes
+  EFL/ I Follow will show here on game day  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL01: Birmingham City 15:00 Portsmouth (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL02: Bristol City 15:00 West Ham United (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL03: Derby County 15:00 Blackburn Rovers (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL04: Middlesbrough 15:00 Preston North End (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL05: Norwich City 15:00 Lincoln City (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL06: Southampton 15:00 Cardiff City (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL07: Swansea City 15:00 Charlton Athletic (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL08: Watford 15:00 Queens Park Rangers (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL09: West Bromwich Albion 15:00 Stoke City (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL10: Wrexham 15:00 Bolton Wanderers (CH) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL11: AFC Wimbledon 15:00 Peterborough United (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL12: Barnsley 15:00 Notts County (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL13: Blackpool 15:00 Doncaster Rovers (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL14: Bromley 15:00 Stevenage (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL15: Leyton Orient 15:00 Oxford United (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL16: Reading 15:00 MK Dons (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL17: Sheffield Wednesday 15:00 Huddersfield Town (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL18: Wigan Athletic 15:00 Bradford City (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL19: Wycombe Wanderers 15:00 Leicester City (L1) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL20: Cambridge United 15:00 Mansfield Town (L1) 02/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL21: Plymouth Argyle 15:00 Luton Town (L1) 02/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL22: Stockport County 15:00 Burton Albion (L1) 02/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL23: Colchester United 15:00 Rotherham United (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL24: Crewe Alexandra 15:00 Oldham Athletic (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL25: Grimsby Town 15:00 Tranmere Rovers (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL26: Newport County 15:00 Barnet (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL27: Port Vale 15:00 Fleetwood Town (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL28: Rochdale 15:00 Chesterfield (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL29: Swindon Town 15:00 Crawley Town (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL30: Walsall 15:00 Cheltenham Town (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL31: York City 15:00 Salford City (L2) 01/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL32: Gillingham 15:00 Exeter City (L2) 02/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL33: Northampton Town 15:00 Bristol Rovers (L2) 02/01  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  EFL34: York City 19:45 Fleetwood Town (L2) 29/12  [UK ~ EFL I FOLLOW]  ·  0 programmes
+  CHAMP | Birmingham City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Blackburn Rovers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Bolton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Bristol City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Burnley  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Cardiff City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Charlton Athletic  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Derby County  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Lincoln City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Middlesbrough  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Millwall  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Norwich City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Portsmouth  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Preston North End  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Queens Park Rangers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Sheffield United  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Southampton  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Stoke City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Swansea City  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Watford  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | West Bromwich Albion  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | West Ham United  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Wolverhampton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  CHAMP | Wrexham  [UK ~ EFL CHAMPIONSHIP TEAMS]  ·  0 programmes
+  L1 | AFC Wimbledon  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Barnsley  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Blackpool  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Bradford City  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Bromley  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Burton Albion  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Cambridge United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Doncaster Rovers  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Huddersfield Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Leicester City  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Leyton Orient  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Luton Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Mansfield Town  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | MK Dons  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Notts County  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Oxford United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Peterborough United  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+  L1 | Plymouth Argyle  [UK ~ EFL LEAGUE 1 TEAMS]  ·  0 programmes
+
+Today's games and where they were found
+  12:30  Millwall v Wolverhampton Wanderers  (champ)
+      1 broadcaster guide: Sky Sports Football UHD  — Live EFL: Millwall v Wolves
+      2 competition group: CHAMP | Millwall  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Wolverhampton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+  15:00  Birmingham City v Portsmouth  (champ)
+      2 competition group: CHAMP | Birmingham City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Portsmouth  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL01: Birmingham City 15:00 Portsmouth (CH) 01/01
+  15:00  Bristol City v West Ham United  (champ)
+      2 competition group: CHAMP | Bristol City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | West Ham United  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL02: Bristol City 15:00 West Ham United (CH) 01/01
+  15:00  Derby County v Blackburn Rovers  (champ)
+      2 competition group: CHAMP | Blackburn Rovers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Derby County  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL03: Derby County 15:00 Blackburn Rovers (CH) 01/01
+  15:00  Middlesbrough v Preston North End  (champ)
+      2 competition group: CHAMP | Middlesbrough  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Preston North End  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL04: Middlesbrough 15:00 Preston North End (CH) 01/01
+  15:00  Norwich City v Lincoln City  (champ)
+      2 competition group: CHAMP | Lincoln City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Norwich City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL05: Norwich City 15:00 Lincoln City (CH) 01/01
+  15:00  Southampton v Cardiff City  (champ)
+      2 competition group: CHAMP | Cardiff City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Southampton  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL06: Southampton 15:00 Cardiff City (CH) 01/01
+  15:00  Swansea City v Charlton Athletic  (champ)
+      2 competition group: CHAMP | Charlton Athletic  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Swansea City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL07: Swansea City 15:00 Charlton Athletic (CH) 01/01
+  15:00  Watford v Queens Park Rangers  (champ)
+      2 competition group: CHAMP | Queens Park Rangers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Watford  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL08: Watford 15:00 Queens Park Rangers (CH) 01/01
+  15:00  West Bromwich Albion v Stoke City  (champ)
+      1 broadcaster guide: Sky Sports+ UHD  — Live EFL: West Brom v Stoke City
+      2 competition group: CHAMP | Stoke City  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | West Bromwich Albion  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL09: West Bromwich Albion 15:00 Stoke City (CH) 01/01
+  15:00  Wrexham v Bolton Wanderers  (champ)
+      2 competition group: CHAMP | Bolton Wanderers  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Wrexham  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      4 event: EFL10: Wrexham 15:00 Bolton Wanderers (CH) 01/01
+  17:30  Burnley v Sheffield United  (champ)
+      1 broadcaster guide: Sky Sports Football UHD  — Live EFL: Burnley v Sheff Utd
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live EFL: Burnley v Sheff Utd
+      2 competition group: CHAMP | Burnley  [UK ~ EFL CHAMPIONSHIP TEAMS]
+      2 competition group: CHAMP | Sheffield United  [UK ~ EFL CHAMPIONSHIP TEAMS]
+  20:00  Leeds United v Everton  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live FNF: Leeds United v Everton
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live FNF: Leeds United v Everton
+      2 competition group: EPL : Everton  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Leeds United  [UK ~ EPL CLUBS]
+
+Shown: 13 games on your channels (finished 0), 0 goals shows

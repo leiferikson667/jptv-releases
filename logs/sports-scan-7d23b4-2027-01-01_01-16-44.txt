@@ -1,0 +1,297 @@
+JPTV Live Sports scan · Fri 1 Jan 2027, 01:16
+
+Games found per category
+  1  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ   [PPV / event category read]
+  0  UK| CHAMPIONSHIP PPV   [PPV / event category read]
+  0  UK| EPL PREMIER LEAGUE PPV   [PPV / event category read]
+  0  UK| LEAGUE ONE PPV   [PPV / event category read]
+  0  UK| LEAGUE TWO PPV   [PPV / event category read]
+  0  UK| PREMIER LEAGUE+ PPV   [PPV / event category read]
+  0  UK| VIDIO EPL PPV   [PPV / event category read]
+  12  Championship PPV
+  10  League Two PPV
+  9  League One PPV
+  7  Sport
+  2  Ireland /
+  1  UK| SPORT ᴴᴰ
+  1  Spfl/scottish PPV
+  1  EPL Premier League PPV
+
+Leagues: epl, champ, l1, l2, facup, eflcup, spfl, spfl2, scocup, scolcup, ucl, uel, uecl, laliga, seriea, bundes, ligue1, erediv, primeira, mls, intl, unl, wcq, nfl, nba, nhl, mlb · today's fixtures: 46 (on now 6, still to come 40, finished 0)
+Channels looked at: 2569 (radio stations left out: 63)
+
+Learnt groups read for nba, nhl, nfl, champ, l1, l2, epl (plus the broadcasters' and clubs' channels, always) (10)
+  UK| CHAMPIONSHIP PPV
+  UK ~ EFL I FOLLOW
+  UK ~ EFL CHAMPIONSHIP TEAMS
+  UK| LEAGUE ONE PPV
+  UK| LEAGUE TWO PPV
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ
+  UK| EPL PREMIER LEAGUE PPV
+  UK ~ EPL CLUBS
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  (missed 1 day(s))
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  (missed 1 day(s))
+Step 1: 328 sports channels, their guide read once: 593 listings around today's kick-offs
+Step 1, sports channels: 8 of 46 games found so far
+Provider groups: 38 could be read; 7 read (what's been learnt), 31 left out
+Step 2, competition groups: 35 of 46 games found so far
+Step 3, club channels: 36 of 46 games found so far
+
+Provider groups read (7)
+  UK| VIDIO EPL PPV  ·  36 channels
+  UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ  ·  37 channels
+  UK| EPL PREMIER LEAGUE PPV  ·  32 channels
+  UK| PREMIER LEAGUE+ PPV  ·  11 channels
+  UK| CHAMPIONSHIP PPV  ·  25 channels
+  UK| LEAGUE ONE PPV  ·  25 channels
+  UK| LEAGUE TWO PPV  ·  25 channels
+
+Event channels read (their own short guide) (104)
+  UK: VIDIO EVENT 1  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 2  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 3  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 4  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 5  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 6  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 7  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 8  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 9  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 10  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 11  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 12  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 13  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 14  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 15  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 16  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 17  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 18  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 19  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 20  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 21  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 22  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 23  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 24  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 25  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 26  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 27  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 28  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 29  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 30  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 31  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 32  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 33  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 34  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: VIDIO EVENT 35  [UK| VIDIO EPL PPV]  ·  0 programmes
+  UK: EPL 01: 20:00 Leeds United vs Everton 01/01  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 01: 20:00 Leeds United vs Everton 01/01  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 01: 20:00 Leeds United vs Everton 01/01  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 02:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 03:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 04:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 05:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 06:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 07:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 08:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 09:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 10:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 11:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL 12:  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]  ·  0 programmes
+  UK: EPL beIN ENGLISH 1 STABLE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL beIN ENGLISH 2 STABLE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL MANCHESTER UTD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL MANCHESTER CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LIVERPOOL  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL TOTTENHAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL ARSENAL  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL FULHAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL WEST HAM  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL EVERTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL CRYSTAL PALACE  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL CHELSEA  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LEICESTER CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SOUTHAMPTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL IPSWICH  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL WOLVERHAMPTON WANDERERS  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL NOTTINGHAM FOREST  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL NEWCASTLE UTD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LUTON TOWN  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BURNLEY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL COVENTRY CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SHEFFIELD UNITED  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BRIGHTON  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL BRENTFORD  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL AFC BOURNEMOUTH  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL ASTON VILLA  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL SUNDERLAND  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL LEEDS  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: EPL HULL CITY  [UK| EPL PREMIER LEAGUE PPV]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉  [UK| SPORT ᴴᴰ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ  [UK| SPORT ᴿᴬᵂ]  ·  0 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC HD  [UK| SPORT ʰᵉᵛᶜ]  ·  4 programmes
+  UK: SKY SPORTS MAIN EVENTS HEVC 4K  [Sport]  ·  4 programmes
+Step 4: the whole guide searched for 10 game(s) not found by then
+Step 4b: 10 game(s) still missing (nba, nhl): 31 more group(s) read, 0 channel(s) found
+
+Today's games and where they were found
+  23:00  Sacramento Kings v Brooklyn Nets  (nba)
+      not found on any of your channels
+  23:00  Utah Mammoth v Colorado Avalanche  (nhl)
+      1 broadcaster guide: Premier Sports 2 4K  — Live NHL: Colorado at Utah
+      1 broadcaster guide: Premier Sports 2 Ireland HEVC 4K  — Live NHL: Colorado at Utah
+  01:00  New Orleans Pelicans v Los Angeles Lakers  (nba)
+      not found on any of your channels
+  01:00  Oklahoma City Thunder v Miami Heat  (nba)
+      not found on any of your channels
+  01:00  Calgary Flames v Winnipeg Jets  (nhl)
+      not found on any of your channels
+  01:15  Cincinnati Bengals v Baltimore Ravens  (nfl)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live: NFL Ravens @ Bengals
+      1 broadcaster guide: Sky Sports NFL HEVC 4K  — Live NFL Ravens @ Bengals
+      4 event: UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉
+      4 event: UK: SKY SPORTS MAIN EVENTS HEVC 4K
+  02:00  Phoenix Suns v New York Knicks  (nba)
+      not found on any of your channels
+  02:00  Dallas Stars v New York Rangers  (nhl)
+      3 club TV: SPFL: RANGERS TV
+      not taken: Sky Sports Cricket HEVC 4K — BBL Adelaide.S v Melbourne.S · Peter Siddle's Melbourne Stars visit Adelaide for a match with the Strikers - b
+  12:30  Millwall v Wolverhampton Wanderers  (champ)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: Millwall v Wolves
+      2 competition group: UK: CHAMP: WOLVERHAMPTON WANDERERS  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: MILLWALL  [UK| CHAMPIONSHIP PPV]
+  15:00  Birmingham City v Portsmouth  (champ)
+      2 competition group: UK: CHAMP: PORTSMOUTH  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BIRMINGHAM CITY  [UK| CHAMPIONSHIP PPV]
+  15:00  Bristol City v West Ham United  (champ)
+      2 competition group: UK: CHAMP: WEST HAM UNITED  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BRISTOL CITY  [UK| CHAMPIONSHIP PPV]
+  15:00  Derby County v Blackburn Rovers  (champ)
+      2 competition group: UK: CHAMP: DERBY COUNTY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BLACKBURN ROVERS  [UK| CHAMPIONSHIP PPV]
+  15:00  Middlesbrough v Preston North End  (champ)
+      2 competition group: UK: CHAMP: PRESTON NORTH END  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: MIDDLESBROUGH  [UK| CHAMPIONSHIP PPV]
+  15:00  Norwich City v Lincoln City  (champ)
+      2 competition group: UK: CHAMP: NORWICH CITY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: LINCOLN CITY  [UK| CHAMPIONSHIP PPV]
+  15:00  Southampton v Cardiff City  (champ)
+      2 competition group: UK: CHAMP: SOUTHAMPTON  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: CARDIFF CITY  [UK| CHAMPIONSHIP PPV]
+  15:00  Swansea City v Charlton Athletic  (champ)
+      2 competition group: UK: CHAMP: SWANSEA CITY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: CHARLTON ATHLETIC  [UK| CHAMPIONSHIP PPV]
+  15:00  Watford v Queens Park Rangers  (champ)
+      2 competition group: UK: CHAMP: WATFORD  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: QUEENS PARK RANGERS  [UK| CHAMPIONSHIP PPV]
+  15:00  West Bromwich Albion v Stoke City  (champ)
+      1 broadcaster guide: Sky Sports+ HEVC 4K  — Live EFL: West Brom v Stoke City
+      2 competition group: UK: CHAMP: WEST BROMWICH ALBION  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: STOKE CITY  [UK| CHAMPIONSHIP PPV]
+  15:00  Wrexham v Bolton Wanderers  (champ)
+      2 competition group: UK: CHAMP: WREXHAM  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: BOLTON WANDERERS  [UK| CHAMPIONSHIP PPV]
+  15:00  AFC Wimbledon v Peterborough United  (l1)
+      2 competition group: UK: L1: PETERBOROUGH UNITED  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: AFC WIMBLEDON  [UK| LEAGUE ONE PPV]
+  15:00  Barnsley v Notts County  (l1)
+      2 competition group: UK: L1: NOTTS COUNTY  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: BARNSLEY  [UK| LEAGUE ONE PPV]
+  15:00  Blackpool v Doncaster Rovers  (l1)
+      2 competition group: UK: L1: DONCASTER ROVERS  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: BLACKPOOL  [UK| LEAGUE ONE PPV]
+  15:00  Bromley v Stevenage  (l1)
+      2 competition group: UK: L1: STEVENAGE  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: BROMLEY  [UK| LEAGUE ONE PPV]
+  15:00  Leyton Orient v Oxford United  (l1)
+      2 competition group: UK: L1: OXFORD UNITED  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: LEYTON ORIENT  [UK| LEAGUE ONE PPV]
+  15:00  Reading v Milton Keynes Dons  (l1)
+      2 competition group: UK: L1: READING  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: MK DONS  [UK| LEAGUE ONE PPV]
+  15:00  Sheffield Wednesday v Huddersfield Town  (l1)
+      2 competition group: UK: L1: SHEFFIELD WEDNESDAY  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: HUDDERSFIELD TOWN  [UK| LEAGUE ONE PPV]
+  15:00  Wigan Athletic v Bradford City  (l1)
+      2 competition group: UK: L1: WIGAN ATHLETIC  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: BRADFORD CITY  [UK| LEAGUE ONE PPV]
+  15:00  Wycombe Wanderers v Leicester City  (l1)
+      2 competition group: UK: L1: WYCOMBE WANDERERS  [UK| LEAGUE ONE PPV]
+      2 competition group: UK: L1: LEICESTER CITY  [UK| LEAGUE ONE PPV]
+  15:00  Accrington Stanley v Shrewsbury Town  (l2)
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: Acc Stanley v Shrewsbury
+      2 competition group: UK: L2: SHREWSBURY TOWN  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: ACCRINGTON STANLEY  [UK| LEAGUE TWO PPV]
+  15:00  Colchester United v Rotherham United  (l2)
+      2 competition group: UK: L2: ROTHERHAM UNITED  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: COLCHESTER UNITED  [UK| LEAGUE TWO PPV]
+  15:00  Crewe Alexandra v Oldham Athletic  (l2)
+      2 competition group: UK: L2: OLDHAM ATHLETIC  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: CREWE ALEXANDRA  [UK| LEAGUE TWO PPV]
+  15:00  Grimsby Town v Tranmere Rovers  (l2)
+      2 competition group: UK: L2: TRANMERE ROVERS  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: GRIMSBY TOWN  [UK| LEAGUE TWO PPV]
+  15:00  Newport County v Barnet  (l2)
+      2 competition group: UK: L2: NEWPORT COUNTY  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: BARNET  [UK| LEAGUE TWO PPV]
+  15:00  Port Vale v Fleetwood Town  (l2)
+      2 competition group: UK: L2: PORT VALE  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: FLEETWOOD TOWN  [UK| LEAGUE TWO PPV]
+  15:00  Rochdale v Chesterfield  (l2)
+      2 competition group: UK: L2: ROCHDALE  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: CHESTERFIELD  [UK| LEAGUE TWO PPV]
+  15:00  Swindon Town v Crawley Town  (l2)
+      2 competition group: UK: L2: SWINDON TOWN  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: CRAWLEY TOWN  [UK| LEAGUE TWO PPV]
+  15:00  Walsall v Cheltenham Town  (l2)
+      2 competition group: UK: L2: WALSALL  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: CHELTENHAM TOWN  [UK| LEAGUE TWO PPV]
+  15:00  York City v Salford City  (l2)
+      2 competition group: UK: L2: YORK CITY  [UK| LEAGUE TWO PPV]
+      2 competition group: UK: L2: SALFORD CITY  [UK| LEAGUE TWO PPV]
+  17:30  Burnley v Sheffield United  (champ)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live EFL: Burnley v Sheff Utd
+      1 broadcaster guide: Sky Sports Football HEVC 4K  — Live EFL: Burnley v Sheff Utd
+      2 competition group: UK: CHAMP: BURNLEY  [UK| CHAMPIONSHIP PPV]
+      2 competition group: UK: CHAMP: SHEFFIELD UNITED  [UK| CHAMPIONSHIP PPV]
+  19:00  Nashville Predators v Florida Panthers  (nhl)
+      not found on any of your channels
+  20:00  Leeds United v Everton  (epl)
+      1 broadcaster guide: Sky Sports Main Event HEVC 4K  — Live FNF: Leeds United v Everton
+      1 broadcaster guide: Sky Sports Premier League HEVC 4K  — Live FNF: Leeds United v Everton
+      2 competition group: UK: EPL 01: 20:00 Leeds United vs Everton 01/01  [UK| EPL PREMIER LEAGUE PPV ⱽᴵᴾ]
+      2 competition group: UK: EPL EVERTON  [UK| EPL PREMIER LEAGUE PPV]
+      2 competition group: UK: EPL LEEDS  [UK| EPL PREMIER LEAGUE PPV]
+      4 event: UK: EPL 01: 20:00 Leeds United vs Everton 01/01
+  20:00  Chicago Blackhawks v Boston Bruins  (nhl)
+      not found on any of your channels
+  21:00  Anaheim Ducks v New Jersey Devils  (nhl)
+      not found on any of your channels
+  21:00  San Jose Sharks v Philadelphia Flyers  (nhl)
+      not found on any of your channels
+  22:00  Washington Wizards v San Antonio Spurs  (nba)
+      not found on any of your channels
+  23:00  Pittsburgh Penguins v Minnesota Wild  (nhl)
+      1 broadcaster guide: Premier Sports 1 4K  — Live NHL: Minnesota at Pittsburgh
+
+Shown: 36 games on your channels (finished 0), 0 goals shows

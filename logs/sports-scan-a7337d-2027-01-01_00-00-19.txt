@@ -1,0 +1,55 @@
+JPTV Live Sports scan · Fri 1 Jan 2027, 00:00
+
+Games found per category
+  4  UK ~ Sky Sports
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, scocup, scolcup, laliga, seriea, bundes, uecl, intl, unl, wcq · today's fixtures: 13 (on now 0, still to come 13, finished 0)
+Channels looked at: 1687 (radio stations left out: 1)
+
+Learnt groups read for champ, epl (plus the broadcasters' and clubs' channels, always) (4)
+  UK ~ EFL I FOLLOW
+  UK ~ EFL CHAMPIONSHIP TEAMS
+  UK ~ EPL CLUBS
+  LIVE ~ EPL
+Step 1: 275 sports channels, their guide read once: 210 listings around today's kick-offs
+Step 1, sports channels: 4 of 13 games found so far
+Provider groups: 0 could be read; 0 read (what's been learnt), 0 left out
+Step 2, competition groups: 4 of 13 games found so far
+Step 3, club channels: 4 of 13 games found so far
+
+Provider groups read (0)
+
+Event channels read (their own short guide) (0)
+Step 4: the whole guide searched for 9 game(s) not found by then
+
+Today's games and where they were found
+  12:30  Millwall v Wolverhampton Wanderers  (champ)
+      1 broadcaster guide: Sky Sports Football UHD  — Live EFL: Millwall v Wolves
+  15:00  Birmingham City v Portsmouth  (champ)
+      not found on any of your channels
+  15:00  Bristol City v West Ham United  (champ)
+      not found on any of your channels
+  15:00  Derby County v Blackburn Rovers  (champ)
+      not found on any of your channels
+  15:00  Middlesbrough v Preston North End  (champ)
+      not found on any of your channels
+  15:00  Norwich City v Lincoln City  (champ)
+      not found on any of your channels
+  15:00  Southampton v Cardiff City  (champ)
+      not found on any of your channels
+  15:00  Swansea City v Charlton Athletic  (champ)
+      not found on any of your channels
+  15:00  Watford v Queens Park Rangers  (champ)
+      not found on any of your channels
+  15:00  West Bromwich Albion v Stoke City  (champ)
+      1 broadcaster guide: Sky Sports+ UHD  — Live EFL: West Brom v Stoke City
+  15:00  Wrexham v Bolton Wanderers  (champ)
+      not found on any of your channels
+  17:30  Burnley v Sheffield United  (champ)
+      1 broadcaster guide: Sky Sports Football UHD  — Live EFL: Burnley v Sheff Utd
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live EFL: Burnley v Sheff Utd
+  20:00  Leeds United v Everton  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live FNF: Leeds United v Everton
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live FNF: Leeds United v Everton
+
+Shown: 4 games on your channels (finished 0), 0 goals shows

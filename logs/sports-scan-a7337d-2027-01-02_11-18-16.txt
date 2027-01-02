@@ -1,0 +1,222 @@
+JPTV Live Sports scan · Sat 2 Jan 2027, 11:18
+
+Games found per category
+  5  Live ~ Serie A   [PPV / event category read]
+  4  Live ~ La Liga   [PPV / event category read]
+  4  UK ~ Scottish Football   [PPV / event category read]
+  0  LIVE ~ EPL   [PPV / event category read]
+  0  UK ~ EPL CLUBS   [PPV / event category read]
+  7  UK ~ EPL Clubs
+  7  Live ~ EPL
+  4  UK ~ Scottish Football Clubs
+  2  UK ~ TNT Sports
+  2  UK ~ Sky Sports
+  1  UK ~ Sports
+
+Leagues: epl, spfl, ucl, uel, champ, facup, eflcup, scocup, scolcup, laliga, seriea, bundes, uecl, intl, unl, wcq · today's fixtures: 20 (on now 0, still to come 20, finished 0)
+Channels looked at: 1687 (radio stations left out: 1)
+
+Learnt groups read for seriea, epl, spfl, laliga (plus the broadcasters' and clubs' channels, always) (5)
+  Live ~ Serie A
+  UK ~ EPL CLUBS
+  LIVE ~ EPL
+  UK ~ Scottish Football
+  Live ~ La Liga
+Step 1: 275 sports channels, their guide read once: 200 listings around today's kick-offs
+Step 1, sports channels: 5 of 20 games found so far
+Provider groups: 20 could be read; 5 read (what's been learnt), 15 left out
+Step 2, competition groups: 17 of 20 games found so far
+Step 3, club channels: 20 of 20 games found so far
+
+Provider groups read (5)
+  UK ~ EPL CLUBS  ·  23 channels
+  LIVE ~ EPL  ·  22 channels
+  Live ~ La Liga  ·  20 channels
+  Live ~ Serie A  ·  20 channels
+  UK ~ Scottish Football  ·  55 channels
+
+Event channels read (their own short guide) (100)
+  EPL : AFC Bournemouth  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Arsenal  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Aston Villa  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brentford  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Brighton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Chelsea  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Coventry City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Crystal Palace  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Everton  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Fulham  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Hull City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL | Ipswich  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Leeds United  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Liverpool  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester City  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Manchester Utd  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Newcastle United FC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Nottingham Forest  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Sunderland AFC  [UK ~ EPL CLUBS]  ·  0 programmes
+  EPL : Tottenham  [UK ~ EPL CLUBS]  ·  0 programmes
+  LFCTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV HD  [UK ~ EPL CLUBS]  ·  12 programmes
+  MUTV SD  [UK ~ EPL CLUBS]  ·  12 programmes
+  EPL01:  [LIVE ~ EPL]  ·  12 programmes
+  EPL02: Brighton 12:30 Man Utd 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL03: Arsenal 15:00 Ipswich 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL04: Brentford 15:00 Crystal Palace 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL05: Liverpool 15:00 Coventry 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL06: Nottingham Forest 15:00 Fulham 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL07: Sunderland 15:00 Hull 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL08: Bournemouth 17:30 Aston Villa 02/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL09: Chelsea 14:00 Newcastle 03/01  [LIVE ~ EPL]  ·  12 programmes
+  EPL10: Man City 16:30 Tottenham 03/01  [LIVE ~ EPL]  ·  12 programmes
+  CA | Fubo Sports 1  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 2  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 3  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 4  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 5  [LIVE ~ EPL]  ·  0 programmes
+  CA | Fubo Sports 6  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 1  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 2  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 3  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 4  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 5  [LIVE ~ EPL]  ·  0 programmes
+  Premier League+ 6  [LIVE ~ EPL]  ·  0 programmes
+  LA LIGA - Alaves  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Athletic Bilbao  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Atletico Madrid  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Barcelona  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Cadiz  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Celta Vigo  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Espanyol  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Getafe  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Elche  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Levante  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Malaga  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Osasuna  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Rayo Vallecano  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Real Betis  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Real Madrid  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Real Sociedad  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Racing Santander  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Sevilla  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Valencia  [Live ~ La Liga]  ·  0 programmes
+  LA LIGA - Villareal  [Live ~ La Liga]  ·  0 programmes
+  Serie A - AC Milan  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Atalanta  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Bologna  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Cagliari  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Como  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Frosinone  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Fiorentina  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Genoa  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Inter Milan  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Juventus  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Lazio  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Lecce  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Monza  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Napoli  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Parma  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Roma  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Torino  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Udinese  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Sassuolo  [Live ~ Serie A]  ·  0 programmes
+  Serie A - Venezia  [Live ~ Serie A]  ·  0 programmes
+  SF Fixture 01: 12:30 Dundee vs Dundee United 02/01  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 02: 15:00 Falkirk vs Hibernian 02/01  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 03: 15:00 Hearts vs Kilmarnock 02/01  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 04: 15:00 Motherwell vs St. Johnstone 02/01  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 05:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 06:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 07:  [UK ~ Scottish Football]  ·  0 programmes
+  SF Fixture 08:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 01:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 02:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 03:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 04:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 05:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 06:  [UK ~ Scottish Football]  ·  0 programmes
+  SPFL 07:  [UK ~ Scottish Football]  ·  0 programmes
+
+Today's games and where they were found
+  11:30  Cagliari v Genoa  (seriea)
+      2 competition group: Serie A - Cagliari  [Live ~ Serie A]
+      2 competition group: Serie A - Genoa  [Live ~ Serie A]
+  12:30  Brighton & Hove Albion v Manchester United  (epl)
+      1 broadcaster guide: TNT Sports 1 FHD  — Live PL: Brighton v Man United
+      2 competition group: EPL : Brighton  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Manchester Utd  [UK ~ EPL CLUBS]
+      4 event: EPL02: Brighton 12:30 Man Utd 02/01
+  12:30  Dundee v Dundee United  (spfl)
+      1 broadcaster guide: Sky Sports Football UHD  — Live SPFL: Dundee v Dundee Utd
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live SPFL: Dundee v Dundee Utd
+      3 club TV: SPFL 02:
+      3 club TV: DUNDEE FC TV
+      4 PPV / event group: SF Fixture 01: 12:30 Dundee vs Dundee United 02/01  [UK ~ Scottish Football]
+      4 event: SF Fixture 01: 12:30 Dundee vs Dundee United 02/01
+  13:00  Rayo Vallecano v Atlético Madrid  (laliga)
+      2 competition group: LA LIGA - Atletico Madrid  [Live ~ La Liga]
+      2 competition group: LA LIGA - Rayo Vallecano  [Live ~ La Liga]
+  14:00  Fiorentina v Lazio  (seriea)
+      2 competition group: Serie A - Fiorentina  [Live ~ Serie A]
+      2 competition group: Serie A - Lazio  [Live ~ Serie A]
+  14:00  Torino v Venezia  (seriea)
+      2 competition group: Serie A - Torino  [Live ~ Serie A]
+      2 competition group: Serie A - Venezia  [Live ~ Serie A]
+  15:00  Arsenal v Ipswich Town  (epl)
+      2 competition group: EPL : Arsenal  [UK ~ EPL CLUBS]
+      2 competition group: EPL | Ipswich  [UK ~ EPL CLUBS]
+      4 event: EPL03: Arsenal 15:00 Ipswich 02/01
+  15:00  Brentford v Crystal Palace  (epl)
+      2 competition group: EPL : Brentford  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Crystal Palace  [UK ~ EPL CLUBS]
+      4 event: EPL04: Brentford 15:00 Crystal Palace 02/01
+  15:00  Liverpool v Coventry City  (epl)
+      2 competition group: EPL | Coventry City  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Liverpool  [UK ~ EPL CLUBS]
+      2 competition group guide: LFCTV HD  — Matchday Live
+      4 event: EPL05: Liverpool 15:00 Coventry 02/01
+  15:00  Nottingham Forest v Fulham  (epl)
+      2 competition group: EPL : Fulham  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Nottingham Forest  [UK ~ EPL CLUBS]
+      4 event: EPL06: Nottingham Forest 15:00 Fulham 02/01
+  15:00  Sunderland v Hull City  (epl)
+      2 competition group: EPL | Hull City  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Sunderland AFC  [UK ~ EPL CLUBS]
+      4 event: EPL07: Sunderland 15:00 Hull 02/01
+  15:00  Falkirk v Hibernian  (spfl)
+      3 club TV: HIBS TV
+      4 PPV / event group: SF Fixture 02: 15:00 Falkirk vs Hibernian 02/01  [UK ~ Scottish Football]
+      4 event: SF Fixture 02: 15:00 Falkirk vs Hibernian 02/01
+  15:00  Heart of Midlothian v Kilmarnock  (spfl)
+      3 club TV: HEARTS TV
+      3 club TV: KILMARNOCK TV
+      4 PPV / event group: SF Fixture 03: 15:00 Hearts vs Kilmarnock 02/01  [UK ~ Scottish Football]
+      4 event: SF Fixture 03: 15:00 Hearts vs Kilmarnock 02/01
+  15:00  Motherwell v St Johnstone  (spfl)
+      3 club TV: MOTHERWELL TV
+      4 PPV / event group: SF Fixture 04: 15:00 Motherwell vs St. Johnstone 02/01  [UK ~ Scottish Football]
+  15:15  Levante v Valencia  (laliga)
+      2 competition group: LA LIGA - Levante  [Live ~ La Liga]
+      2 competition group: LA LIGA - Valencia  [Live ~ La Liga]
+  17:00  AS Roma v Frosinone  (seriea)
+      2 competition group: Serie A - Frosinone  [Live ~ Serie A]
+      2 competition group: Serie A - Roma  [Live ~ Serie A]
+  17:30  AFC Bournemouth v Aston Villa  (epl)
+      1 broadcaster guide: Sky Sports Main Event FHD  — Live SNF: Bournemouth v A. Villa
+      1 broadcaster guide: Sky Sports Premier League FHD  — Live SNF: Bournemouth v A. Villa
+      2 competition group: EPL : AFC Bournemouth  [UK ~ EPL CLUBS]
+      2 competition group: EPL : Aston Villa  [UK ~ EPL CLUBS]
+      4 event: EPL08: Bournemouth 17:30 Aston Villa 02/01
+  17:30  Real Sociedad v Osasuna  (laliga)
+      2 competition group: LA LIGA - Osasuna  [Live ~ La Liga]
+      2 competition group: LA LIGA - Real Sociedad  [Live ~ La Liga]
+  19:45  Monza v AC Milan  (seriea)
+      1 broadcaster guide: TNT Sports 2 UHD  — Live Serie A: Monza v AC Milan
+      2 competition group: Serie A - AC Milan  [Live ~ Serie A]
+      2 competition group: Serie A - Monza  [Live ~ Serie A]
+  20:00  Espanyol v Barcelona  (laliga)
+      1 broadcaster guide: Premier Sports 2 UHD  — Live LALIGA: Espanyol v Barcelona
+      2 competition group: LA LIGA - Barcelona  [Live ~ La Liga]
+      2 competition group: LA LIGA - Espanyol  [Live ~ La Liga]
+
+Shown: 20 games on your channels (finished 0), 0 goals shows
